@@ -565,13 +565,91 @@ body[data-screen=game] { overflow: hidden; }
 .topic-note { margin: .4rem 0; }
 @media (max-width: 1000px) { .source-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .fx-layer { display: none; } .fx-shake { animation: none; } }
+/* ---------- sections (Bo'lim) on the Questions page ---------- */
+.sec-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 .8rem; }
+.sec-tab { display: inline-flex; align-items: center; gap: .5rem; padding: .55em 1.1em; border-radius: 999px; border: 3px solid var(--line); background: #fff; font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); }
+.sec-tab .sec-n { background: #eef2f8; border-radius: 999px; padding: .05em .6em; font-size: .85rem; }
+.sec-tab.on { border-color: var(--accent); background: #eef4ff; }
+.sec-tab.sec-current.on { border-color: #1d4ed8; background: #e8efff; }
+.sec-tab.sec-review-closed.on { border-color: #7b2cbf; background: #f3eafd; }
+.sec-tab.sec-review-open.on { border-color: #e8590c; background: #fff1e8; }
+.sec-move { width: auto; min-width: 0; max-width: 260px; font-weight: 600; border-width: 2px; padding: .35em .5em; }
+.sec-move.sec-current { border-color: #1d4ed8; color: #1d4ed8; }
+.sec-move.sec-review-closed { border-color: #7b2cbf; color: #7b2cbf; }
+.sec-move.sec-review-open { border-color: #e8590c; color: #c2410c; }
+.q-row-actions { flex-wrap: wrap; justify-content: flex-end; }
+.field-section .input { font-weight: 700; }
+.sec-counts { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 .2rem; }
+.sec-count { padding: .35em .9em; border-radius: 12px; background: #f1f5fb; border: 2px solid var(--line); }
+.sec-count.sec-current { border-color: #93b4f5; }
+.sec-count.sec-review-closed { border-color: #c9a7ef; }
+.sec-count.sec-review-open { border-color: #f7b58c; }
+.sec-count.empty { opacity: .55; }
+
+/* ---------- game: compact scoreboard while a question is open ---------- */
+.game.compact { grid-template-rows: auto auto minmax(0, 1fr); }
+.game.compact .team-panel { display: flex; align-items: center; gap: .7rem; padding: .3rem .8rem; border-width: 3px; border-radius: 16px; animation: fade .35s ease-out; }
+.game.compact .house-wrap { order: -1; height: 46px; flex: none; }
+.game.compact .team-head { flex: 1; min-width: 0; justify-content: flex-start; }
+.game.compact .team-name { font-size: 1.05rem; }
+.game.compact .team-foot { flex: none; gap: .5rem; }
+.game.compact .lines-count { font-size: .9rem; }
+.game.compact .lines-count b { font-size: 1.25rem; }
+.game.compact .progress i { width: 12px; height: 8px; }
+.game.compact .now-playing, .game.compact .team-next { display: none; }
+.game.compact .shield-badge, .game.compact .built-badge { font-size: .78rem; padding: .05em .5em; }
+.game.compact .house-line { stroke-width: 14; }
+.built-badge { background: #e8f5e9; color: #1b5e20; border: 2px solid #66bb6a; border-radius: 999px; padding: .1em .6em; font-weight: 700; font-size: .85rem; white-space: nowrap; }
+.team-panel.built { border-color: #66bb6a; }
+
+/* smooth transitions: new question / new turn */
+.stage-enter > * { animation: stageIn .45s ease-out both; }
+.stage-enter > *:nth-child(2) { animation-delay: .06s; }
+.stage-enter > *:nth-child(3) { animation-delay: .12s; }
+@keyframes stageIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.team-panel.turn-enter { animation: turnIn .6s ease-out; }
+@keyframes turnIn { 0% { transform: scale(.96); } 50% { transform: scale(1.03); } 100% { transform: none; } }
+
+/* last-chance round banner */
+.final-round { display: flex; flex-direction: column; gap: .15rem; text-align: center; font-weight: 800; font-size: 1.2rem; color: #7a4100; background: linear-gradient(90deg, #fff3cd, #ffe08a, #fff3cd); background-size: 200% 100%; border: 3px solid #ffb300; border-radius: 14px; padding: .5rem 1rem; margin-bottom: .7rem; animation: shimmerBg 2.5s linear infinite; }
+.final-round small { font-weight: 600; font-size: .9rem; }
+@keyframes shimmerBg { to { background-position: -200% 0; } }
+
+/* house lines draw themselves with a glow in the team colour */
+.house-line.draw-in { animation: draw .9s .15s ease-out forwards, lineGlow 1.8s .15s ease-out; }
+@keyframes lineGlow { 0% { filter: none; } 35% { filter: drop-shadow(0 0 6px currentColor) drop-shadow(0 0 14px currentColor); } 100% { filter: none; } }
+
+/* victory: several winners + tie-breaker */
+.victory-houses { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+.victory-houses .victory-house { display: flex; flex-direction: column; align-items: center; font-weight: 800; }
+.victory.joint .victory-house { width: 180px; }
+.victory-names { display: flex; justify-content: center; gap: 1.2rem; flex-wrap: wrap; font-size: 2rem; font-weight: 900; margin: .2rem 0; }
+.tie-teams { display: flex; gap: .8rem; flex-wrap: wrap; }
+.tie-box .q-text { font-size: 1.6rem; }
+
+/* special card animations */
+.fx-card { position: absolute; left: 50%; top: 50%; width: min(34vh, 300px); aspect-ratio: 330 / 484; margin: calc(min(34vh, 300px) * -0.733) 0 0 calc(min(34vh, 300px) * -0.5); background: #fff center / contain no-repeat; border-radius: 18px; overflow: hidden; box-shadow: 0 0 0 6px #ffd54f, 0 0 60px 20px rgba(255, 200, 40, .65); animation: cardSpin 2.1s ease-in-out forwards; transform-style: preserve-3d; }
+.fx-card i { position: absolute; inset: -40% -60%; background: linear-gradient(105deg, transparent 40%, rgba(255, 236, 150, .0) 42%, rgba(255, 245, 190, .9) 50%, rgba(255, 236, 150, 0) 58%, transparent 60%); animation: shimmer 1.1s .5s ease-in-out 2; }
+@keyframes cardSpin {
+  0% { opacity: 0; transform: perspective(900px) rotateY(-180deg) scale(.4); }
+  35% { opacity: 1; transform: perspective(900px) rotateY(0) scale(1.1); }
+  50% { transform: perspective(900px) rotateY(0) scale(1); }
+  80% { opacity: 1; transform: perspective(900px) rotateY(0) scale(1); }
+  100% { opacity: 0; transform: perspective(900px) rotateY(25deg) scale(.6) translateY(-30vh); }
+}
+@keyframes shimmer { from { transform: translateX(-60%); } to { transform: translateX(60%); } }
+.fx-swirl { position: absolute; left: 50%; top: 50%; width: 180vmax; height: 180vmax; margin: -90vmax 0 0 -90vmax; border-radius: 50%; background: repeating-conic-gradient(from 0deg, rgba(90, 100, 130, .28) 0 12deg, rgba(90, 100, 130, 0) 12deg 30deg); animation: swirl 1.6s ease-in-out forwards; }
+@keyframes swirl { 0% { opacity: 0; transform: rotate(0) scale(.3); } 30% { opacity: 1; } 100% { opacity: 0; transform: rotate(540deg) scale(1.2); } }
+.fx-confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 1000; }
+@media (prefers-reduced-motion: reduce) { .stage-enter > *, .team-panel.turn-enter, .final-round, .fx-card, .fx-swirl { animation: none !important; } }
+
 </style>
 </head>
 <body>
-  <main id="app" aria-live="polite"><p class="loading">Tornado…</p></main>
+  <main id="app" aria-live="polite"><p class="loading">🌪️ Tornado…</p></main>
   <div id="toasts" aria-live="assertive"></div>
 
-  <!-- Single-file build of Tornado (generated by scripts/build-single.js — edit the source files, not this one). -->
+  <!-- Single-file build of Math Team Battle (generated by scripts/build-single.js — edit the source files, not this one). -->
   <script>window.MTB_SINGLE_FILE = true;</script>
   <script>/* js/util.js */
 /* Tornado — shared helpers (no DOM). Works in browser and Node tests. */
@@ -677,8 +755,30 @@ body[data-screen=game] { overflow: hidden; }
   }
   function notes(list, gap, type, vol, dur) { list.forEach(function (f, i) { tone(f, i * gap, dur || 0.25, type || 'triangle', vol || 0.16); }); }
 
+  /** Snare-like roll that gets louder, then a cymbal: suspense before a special card. */
+  function drumroll(t0, dur) {
+    var hits = Math.round(dur / 0.045);
+    for (var i = 0; i < hits; i++) noise(t0 + i * 0.045, 0.05, 0.04 + 0.18 * i / hits, 1800, 2600, 1.5);
+    noise(t0 + dur, 0.9, 0.22, 7000, 4000, 0.7);   // cymbal
+    tone(98, t0 + dur, 0.35, 'sine', 0.3, 60);       // kick
+  }
+  /** Bell: a few partials with a long, soft decay. */
+  function bell(t0, f) {
+    [[1, 0.25, 1.6], [2.01, 0.12, 1.1], [2.76, 0.08, 0.9], [5.4, 0.04, 0.5]].forEach(function (p) { tone(f * p[0], t0, p[2], 'sine', p[1]); });
+  }
+  /** Crowd clapping: many short noise bursts at random times. */
+  function applause(t0, dur) {
+    for (var i = 0; i < dur * 38; i++) {
+      var at = t0 + Math.random() * dur, fade = 1 - (at - t0) / (dur * 1.15);
+      noise(at, 0.03, 0.05 + 0.1 * Math.random() * fade, 900 + Math.random() * 1600, 1400 + Math.random() * 2400, 1.2);
+    }
+  }
+
   var SOUNDS = {
     click: function () { tone(900, 0, 0.05, 'triangle', 0.07); },
+    // a crisp card flip + pop when a student taps one of the three question cards
+    select: function () { noise(0, 0.12, 0.22, 2500, 6000, 0.9); noise(0.05, 0.1, 0.16, 1200, 3000, 1); tone(620, 0.06, 0.14, 'sine', 0.22, 1240); },
+    house: function () { notes([523, 659, 784, 1047, 1319], 0.09, 'triangle', 0.2, 0.4); bell(0.5, 1047); },
     pop: function () { tone(500, 0, 0.12, 'sine', 0.18, 900); },
     deal: function () { for (var i = 0; i < 8; i++) { tone(420 + i * 45, i * 0.07, 0.06, 'triangle', 0.08); noise(i * 0.07, 0.05, 0.05, 2000, 3000, 2); } },
     flip: function () { noise(0, 0.3, 0.16, 400, 3000, 1); },
@@ -687,20 +787,28 @@ body[data-screen=game] { overflow: hidden; }
       noise(0, 1.5, 0.4, 180, 1100, 3); noise(0.2, 1.2, 0.25, 900, 250, 2);
       tone(75, 0, 1.4, 'sawtooth', 0.12, 38); tone(320, 0, 1.2, 'sawtooth', 0.05, 110);
     },
-    'card-double': function () { notes([660, 880, 1100, 1320, 1760], 0.08, 'triangle', 0.16, 0.3); },
+    'card-double': function () { drumroll(0, 0.75); notes([660, 880, 1100, 1320, 1760], 0.08, 'triangle', 0.18, 0.35); notes([1320, 1760, 2200], 0.85, 'sine', 0.1, 0.6); },
     'card-shield': function () { tone(520, 0, 0.7, 'triangle', 0.22); tone(783, 0, 0.6, 'triangle', 0.14); tone(260, 0, 0.8, 'sine', 0.22); noise(0, 0.1, 0.18, 3000, 4000, 4); },
     blocked: function () { noise(0, 0.5, 0.25, 1200, 300, 2); tone(520, 0.3, 0.8, 'triangle', 0.25); tone(260, 0.3, 0.9, 'sine', 0.25); tone(1040, 0.3, 0.3, 'square', 0.06); },
-    'card-bonus': function () { notes([784, 988, 1175, 1568], 0.11, 'sine', 0.2, 0.5); },
+    'card-bonus': function () { drumroll(0, 0.55); [784, 988, 1175, 1568].forEach(function (f, i) { tone(f, 0.6 + i * 0.11, 0.5, 'sine', 0.2); }); },
     'card-build': function () { [0, 0.2, 0.4].forEach(function (d) { tone(170, d, 0.12, 'square', 0.14, 70); noise(d, 0.08, 0.14, 1200, 600, 1); }); tone(1047, 0.6, 0.4, 'sine', 0.18); },
     'card-choice': function () { notes([523, 659, 784], 0.12, 'triangle', 0.2, 0.3); },
-    'card-mathmaster': function () { notes([523, 659, 784, 1047], 0.13, 'square', 0.09, 0.4); tone(1047, 0.55, 0.7, 'triangle', 0.18); },
-    correct: function () { tone(784, 0, 0.18, 'sine', 0.25); tone(1175, 0.13, 0.4, 'sine', 0.25); tone(1568, 0.26, 0.5, 'triangle', 0.1); },
-    wrong: function () { tone(220, 0, 0.35, 'sawtooth', 0.13, 110); tone(165, 0.18, 0.45, 'sawtooth', 0.13, 80); },
+    'card-mathmaster': function () { drumroll(0, 0.45); [523, 659, 784, 1047].forEach(function (f, i) { tone(f, 0.5 + i * 0.13, 0.4, 'square', 0.09); }); tone(1047, 1.05, 0.7, 'triangle', 0.18); },
+    // upbeat chime for a correct answer, a gentle low tone for a wrong one
+    correct: function () { notes([659, 784, 1047], 0.08, 'triangle', 0.22, 0.3); tone(1319, 0.24, 0.55, 'sine', 0.2); tone(2637, 0.24, 0.4, 'sine', 0.05); },
+    wrong: function () { tone(311, 0, 0.35, 'sine', 0.22, 294); tone(233, 0.28, 0.6, 'sine', 0.22, 220); tone(117, 0.28, 0.6, 'triangle', 0.08); },
     draw: function () { noise(0, 0.28, 0.14, 3200, 1500, 0.8); tone(1300, 0.26, 0.1, 'sine', 0.12); },
     next: function () { noise(0, 0.22, 0.1, 700, 1900, 1); tone(392, 0.05, 0.12, 'triangle', 0.1); },
-    tick: function () { tone(1000, 0, 0.04, 'square', 0.06); },
-    timeup: function () { [0, 0.25, 0.5].forEach(function (d) { tone(660, d, 0.2, 'square', 0.12); }); },
-    win: function () { notes([523, 659, 784, 1047, 784, 1047, 1319, 1568], 0.15, 'square', 0.1, 0.35); notes([523, 659, 784, 1047, 784, 1047, 1319, 1568], 0.15, 'triangle', 0.14, 0.45); }
+    // soft clock tick in the last 5 seconds, a clear bell when time is up
+    tick: function () { noise(0, 0.03, 0.12, 3000, 4500, 3); tone(1800, 0, 0.03, 'sine', 0.06); },
+    timeup: function () { bell(0, 880); bell(0.45, 880); bell(0.9, 1175); },
+    // fanfare and applause when a team (or several) win
+    win: function () {
+      notes([523, 659, 784, 1047, 784, 1047, 1319, 1568], 0.15, 'square', 0.08, 0.35);
+      notes([523, 659, 784, 1047, 784, 1047, 1319, 1568], 0.15, 'triangle', 0.14, 0.45);
+      [262, 330, 392, 523].forEach(function (f) { tone(f, 1.2, 1.4, 'triangle', 0.08); });
+      applause(0.9, 3.2);
+    }
   };
 
   function play(name) {
@@ -758,8 +866,67 @@ body[data-screen=game] { overflow: hidden; }
     l.appendChild(t);
     shake();
   }
+  /** A big copy of the card spins in 3D with a golden shimmer (Double, Bonus). */
+  function special(kind) {
+    var art = MTB.CARD_ART && MTB.CARD_ART[kind];
+    if (!art) return;
+    var l = layer(), c = root.document.createElement('div');
+    c.className = 'fx-card fx-card-' + kind;
+    c.style.backgroundImage = 'url(' + art + ')';
+    c.appendChild(root.document.createElement('i'));     // the shimmer stripe
+    l.appendChild(c);
+  }
+  /** Grey swirl over the whole screen when a Tornado hits. */
+  function swirl() {
+    var l = layer(), s = root.document.createElement('div');
+    s.className = 'fx-swirl';
+    l.appendChild(s);
+  }
+
+  /** Lightweight canvas confetti across the whole screen. */
+  function confetti(ms, colors) {
+    var d = root.document;
+    if (!d || (root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var cv = d.createElement('canvas');
+    cv.className = 'fx-confetti';
+    d.body.appendChild(cv);
+    var g = cv.getContext('2d'), W, H;
+    function size() { W = cv.width = root.innerWidth; H = cv.height = root.innerHeight; }
+    size();
+    var pal = (colors || []).concat(['#ffd54f', '#ff7043', '#4dd0e1', '#ab47bc', '#66bb6a', '#ffffff']);
+    var parts = [], start = Date.now(), end = start + (ms || 4000);
+    function spawn(n, fromSides) {
+      for (var i = 0; i < n; i++) {
+        var left = Math.random() < 0.5;
+        parts.push({
+          x: fromSides ? (left ? 0 : W) : Math.random() * W, y: fromSides ? H * 0.7 : -20,
+          vx: fromSides ? (left ? 1 : -1) * (4 + Math.random() * 9) : (Math.random() - 0.5) * 3,
+          vy: fromSides ? -(9 + Math.random() * 10) : 2 + Math.random() * 3,
+          w: 7 + Math.random() * 8, h: 10 + Math.random() * 10, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.3,
+          c: pal[Math.floor(Math.random() * pal.length)]
+        });
+      }
+    }
+    spawn(160, true);
+    (function frame() {
+      var now = Date.now();
+      if (now < end - 1500 && parts.length < 420) spawn(6, false);
+      g.clearRect(0, 0, W, H);
+      parts = parts.filter(function (p) { return p.y < H + 40; });
+      parts.forEach(function (p) {
+        p.vy += 0.25; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        g.save(); g.translate(p.x, p.y); g.rotate(p.r);
+        g.fillStyle = p.c; g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2)));
+        g.restore();
+      });
+      if (now < end || parts.length) root.requestAnimationFrame(frame); else cv.remove();
+    })();
+    root.addEventListener('resize', size);
+  }
+
   function card(kind, blocked) {
-    if (kind === 'tornado') { if (blocked) burst('shield', 16); else tornado(); }
+    if (kind === 'tornado') { if (blocked) burst('shield', 16); else { swirl(); tornado(); } }
+    else if (kind === 'double' || kind === 'bonus') { special(kind); burst('magic', 24); }
     else if (kind === 'shield') burst('shield', 18);
     else if (kind === 'build') burst('build', 14);
     else burst('magic', 18);
@@ -769,7 +936,7 @@ body[data-screen=game] { overflow: hidden; }
     if (!b || b.disabled || b.matches('.btn-correct, .btn-wrong, .game-card, .lang-btn, .source-btn')) return;
     play('click');
   });
-  MTB.Fx = { burst: burst, shake: shake, tornado: tornado, card: card };
+  MTB.Fx = { burst: burst, shake: shake, tornado: tornado, card: card, special: special, swirl: swirl, confetti: confetti };
 })(typeof window !== 'undefined' ? window : globalThis);
 
 </script>
@@ -1345,7 +1512,31 @@ body[data-screen=game] { overflow: hidden; }
     'Select them together with the JSON file.': 'Ularni JSON fayl bilan birga tanlang.',
     'Import {n} questions': '{n} ta savolni import qilish',
     '{n} questions imported ✓': '{n} ta savol import qilindi ✓',
-    'Language': 'Til'
+    'Language': 'Til',
+    '{team} completed the house!': '{team} uyini qurib bo‘ldi!',
+    'Last chance — the game goes on until the round is over!': 'Oxirgi imkoniyat — raund tugaguncha o‘yin davom etadi!',
+    'Joint victory: {teams}!': 'Birgalikdagi g‘alaba: {teams}!',
+    '{team} wins the tie-breaker question!': '{team} hal qiluvchi savolda g‘olib bo‘ldi!',
+    'The game is not finished yet.': 'O‘yin hali tugamagan.',
+    'There is no tie to break.': 'Teng natija yo‘q.',
+    'Only a tied team can win the tie-breaker.': 'Hal qiluvchi savolda faqat teng jamoalar qatnashadi.',
+    'Section': 'Bo‘lim',
+    'Section for the imported questions': 'Import qilinadigan savollar bo‘limi',
+    'A question may also name its own section in the JSON: "section": "current", "review-closed" or "review-open".': 'JSON ichida har bir savolga o‘z bo‘limini ham yozish mumkin: "section": "current" (joriy), "review-closed" (yopiq) yoki "review-open" (ochiq).',
+    'Move to another section': 'Boshqa bo‘limga o‘tkazish',
+    'Moved to: {s}': 'O‘tkazildi: {s}',
+    'All sections': 'Barcha bo‘limlar',
+    'All grades': 'Barcha sinflar',
+    'All difficulties': 'Barcha qiyinliklar',
+    'Questions are put into these sections on the Questions page. The grade and difficulty chosen above apply to all three.': 'Savollar bo‘limlarga «Savollar» sahifasida joylanadi. Yuqorida tanlangan sinf va qiyinlik uchala bo‘limga ham qo‘llanadi.',
+    'House complete': 'Uy tayyor',
+    'Houses complete: {teams}': 'Uyi tayyor: {teams}',
+    'Joint victory!': 'Birgalikdagi g‘alaba!',
+    'Every team had the same number of turns: {n} turns in total.': 'Har bir jamoa teng navbat o‘ynadi: jami {n} navbat.',
+    'Decided by a tie-breaker question.': 'G‘olib hal qiluvchi savol bilan aniqlandi.',
+    'Tie-breaker question': 'Hal qiluvchi savol',
+    'Ask the question to all tied teams. The first team to answer correctly wins.': 'Savolni teng kelgan barcha jamoalarga bering. Birinchi bo‘lib to‘g‘ri javob bergan jamoa g‘olib.',
+    'Who answered first and correctly?': 'Kim birinchi bo‘lib to‘g‘ri javob berdi?'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -1859,7 +2050,31 @@ body[data-screen=game] { overflow: hidden; }
     'Select them together with the JSON file.': 'Выберите их вместе с JSON-файлом.',
     'Import {n} questions': 'Импортировать вопросов: {n}',
     '{n} questions imported ✓': 'Импортировано вопросов: {n} ✓',
-    'Language': 'Язык'
+    'Language': 'Язык',
+    '{team} completed the house!': '{team} достроила дом!',
+    'Last chance — the game goes on until the round is over!': 'Последний шанс — игра продолжается до конца раунда!',
+    'Joint victory: {teams}!': 'Общая победа: {teams}!',
+    '{team} wins the tie-breaker question!': '{team} побеждает в решающем вопросе!',
+    'The game is not finished yet.': 'Игра ещё не закончена.',
+    'There is no tie to break.': 'Ничьей нет.',
+    'Only a tied team can win the tie-breaker.': 'В решающем вопросе участвуют только команды с равным счётом.',
+    'Section': 'Раздел',
+    'Section for the imported questions': 'Раздел для импортируемых вопросов',
+    'A question may also name its own section in the JSON: "section": "current", "review-closed" or "review-open".': 'В JSON у вопроса можно указать свой раздел: "section": "current", "review-closed" или "review-open".',
+    'Move to another section': 'Перенести в другой раздел',
+    'Moved to: {s}': 'Перенесено: {s}',
+    'All sections': 'Все разделы',
+    'All grades': 'Все классы',
+    'All difficulties': 'Любая сложность',
+    'Questions are put into these sections on the Questions page. The grade and difficulty chosen above apply to all three.': 'Вопросы распределяются по разделам на странице «Вопросы». Выбранные выше класс и сложность действуют для всех трёх.',
+    'House complete': 'Дом готов',
+    'Houses complete: {teams}': 'Дом готов: {teams}',
+    'Joint victory!': 'Общая победа!',
+    'Every team had the same number of turns: {n} turns in total.': 'У всех команд было одинаковое число ходов: всего {n}.',
+    'Decided by a tie-breaker question.': 'Победитель определён решающим вопросом.',
+    'Tie-breaker question': 'Решающий вопрос',
+    'Ask the question to all tied teams. The first team to answer correctly wins.': 'Задайте вопрос всем командам с равным счётом. Побеждает первая, кто ответит верно.',
+    'Who answered first and correctly?': 'Кто первым ответил верно?'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -2220,46 +2435,126 @@ body[data-screen=game] { overflow: hidden; }
   /** 'closed' = multiple choice, 'open' = the answer is typed or said. */
   function formatOf(q) { return MTB.Checker && MTB.Checker.answerKind(q) === 'mc' ? 'closed' : 'open'; }
 
-  /** Splits the game's question pool into the current topic and the review (earlier) topics. */
-  function splitPool(all, settings) {
-    settings = settings || {};
-    var cur = settings.currentTopics || [];
-    var f = Object.assign({}, settings.questionFilter || {});
-    if (f.topics && f.topics.length) f.topics = f.topics.concat(cur);   // the current topic is always in play
-    var base = applyFilter(all, f);
-    var isCur = function (q) { return cur.indexOf(q.topic) >= 0; };
-    return {
-      base: base,
-      current: cur.length ? base.filter(isCur) : base,
-      review: cur.length ? base.filter(function (q) { return !isCur(q); }) : base
-    };
+  /* ---------- the three sections (Bo'lim) a question belongs to ----------
+   * The teacher puts every question into one section on the Questions page; the three choice
+   * cards at the board draw from exactly these sections. */
+  var SECTIONS = ['current', 'review-closed', 'review-open'];
+  var SECTION_NAMES = { current: 'Current topic', 'review-closed': 'Review test — closed', 'review-open': 'Review test — open' };
+  var SECTION_ICONS = { current: '📖', 'review-closed': '📚', 'review-open': '📝' };
+
+  /** The question's section; questions saved before sections existed go to review by their format. */
+  function sectionOf(q) {
+    if (q && SECTIONS.indexOf(q.section) >= 0) return q.section;
+    return formatOf(q) === 'closed' ? 'review-closed' : 'review-open';
   }
 
-  /** Questions that match what the student chose for this turn (falls back to a wider pool rather than none). */
+  /** The section a student's choice at the board stands for (null = any question). */
+  function sectionForSource(src) {
+    if (!src || src.mode === 'any') return null;
+    if (src.mode === 'current') return 'current';
+    return src.format === 'open' ? 'review-open' : 'review-closed';
+  }
+
+  /** Questions that match what the student chose for this turn (the game's grade/difficulty filter applies). */
   function poolFor(all, game) {
-    var p = splitPool(all, game.settings);
-    var src = game.turn && game.turn.source;
-    if (!src || src.mode === 'any') return p.base;
-    var pool;
-    if (src.mode === 'current') pool = p.current;
-    else {
-      var want = src.format === 'open' ? 'open' : 'closed';
-      var same = p.review.filter(function (q) { return formatOf(q) === want; });
-      pool = same.length ? same : p.review;
-    }
-    return pool.length ? pool : p.base;
+    var base = applyFilter(all, (game.settings && game.settings.questionFilter) || {});
+    var sec = sectionForSource(game.turn && game.turn.source);
+    if (!sec) return base;
+    var pool = base.filter(function (q) { return sectionOf(q) === sec; });
+    return pool.length ? pool : base;  // never leave the class without a question
   }
 
+  /** How many questions each choice card offers, with the game's filter. */
   function sourceCounts(all, settings) {
-    var p = splitPool(all, settings);
-    return {
-      current: p.current.length,
-      closed: p.review.filter(function (q) { return formatOf(q) === 'closed'; }).length,
-      open: p.review.filter(function (q) { return formatOf(q) === 'open'; }).length
-    };
+    var base = applyFilter(all, (settings && settings.questionFilter) || {});
+    var c = { current: 0, closed: 0, open: 0 };
+    base.forEach(function (q) {
+      var s = sectionOf(q);
+      if (s === 'current') c.current++; else if (s === 'review-closed') c.closed++; else c.open++;
+    });
+    return c;
+  }
+
+  /* ---------- closed test: answer options for numeric questions ---------- */
+
+  function kindOf(q) { return q.type === 'image' ? (q.answerKind || 'text') : q.type; }
+
+  /** Can this question be shown as a closed test (with options)? */
+  function closable(q) {
+    var k = kindOf(q);
+    if (k === 'mc') return !!(q.options && q.options.length >= 2);
+    if (k !== 'numeric') return false;
+    var first = String(q.answer || '').split('|')[0].trim();
+    return !!first && !isNaN(MTB.Checker.parseNumber(first));
+  }
+
+  function fmtNum(v, decimals) {
+    var s = decimals ? v.toFixed(decimals) : String(Math.round(v));
+    return s.replace(/^-0$/, '0');
+  }
+
+  function shuffleWith(a, rng) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor((rng || Math.random)() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+
+  /** Wrong but believable answers near the right one, written in the same form. */
+  function distractors(ans, rng) {
+    var C = MTB.Checker, out = [], seen = {};
+    var pct = /%$/.test(ans);
+    var core = pct ? ans.slice(0, -1).trim() : ans;
+    var right = C.parseNumber(ans);
+    function add(str) {
+      str = String(str).trim();
+      if (!str || seen[str]) return;
+      var v = C.parseNumber(str);
+      if (isNaN(v) || Math.abs(v - right) < 1e-9) return; // never another correct answer
+      seen[str] = 1; out.push(str);
+    }
+    var m = core.match(/^(-?\d+)\/(\d+)$/);
+    if (m) {                                   // a fraction such as 3/4
+      var a = Number(m[1]), b = Number(m[2]);
+      [[a + 1, b], [a, b + 1], [b, a], [a - 1, b], [a + 2, b], [a, b + 2], [a * 2, b + 1]].forEach(function (f) {
+        if (f[1] > 0 && f[0] !== 0) add(f[0] + '/' + f[1] + (pct ? '%' : ''));
+      });
+    } else {
+      var v = Number(core.replace(',', '.'));
+      var dec = (core.split(/[.,]/)[1] || '').length;
+      var unit = Math.pow(10, -dec);
+      var steps = [1, -1, 2, -2, 10, -10, 5, -5, 3, -3].map(function (k) { return v + k * unit; });
+      if (!dec && Math.abs(v) >= 10) steps = steps.concat([v + 10, v - 10, v * 2, Math.round(v / 2), Number(String(Math.abs(v)).split('').reverse().join('')) * (v < 0 ? -1 : 1)]);
+      if (dec) steps = steps.concat([v * 10, v / 10]);
+      steps.forEach(function (x) {
+        if (v >= 0 && x < 0) return;           // keep the sign believable
+        add(fmtNum(x, dec) + (pct ? '%' : ''));
+      });
+    }
+    for (var k = 1; out.length < 3 && k < 50; k++) add(fmtNum(right + k * 7, 0)); // rare: too few candidates
+    return shuffleWith(out.slice(0, 6), rng).slice(0, 3);
+  }
+
+  /** A question snapshot shown as a closed test. mc → unchanged; numeric → 4 options; anything else → null. */
+  function makeClosed(snap, rng) {
+    if (!snap) return null;
+    if (kindOf(snap) === 'mc') return snap;
+    if (!closable(snap)) return null;
+    var right = String(snap.answer).split('|')[0].trim();
+    var opts = shuffleWith([right].concat(distractors(right, rng)), rng);
+    var out = JSON.parse(JSON.stringify(snap));
+    if (out.type === 'image') out.answerKind = 'mc'; else out.type = 'mc';
+    out.options = opts;
+    out.correctOption = opts.indexOf(right);
+    out.closed = true;
+    // translated copies must not replace these options
+    if (out.i18n) Object.keys(out.i18n).forEach(function (l) { delete out.i18n[l].options; delete out.i18n[l].answer; });
+    return out;
   }
 
   MTB.QuestionBank = {
+    SECTIONS: SECTIONS, SECTION_NAMES: SECTION_NAMES, SECTION_ICONS: SECTION_ICONS,
+    sectionOf: sectionOf, sectionForSource: sectionForSource,
+    closable: closable, makeClosed: makeClosed,
     poolFor: poolFor, sourceCounts: sourceCounts, formatOf: formatOf,
     localize: localize,
     TYPES: TYPES,
@@ -2607,6 +2902,7 @@ body[data-screen=game] { overflow: hidden; }
     var students = {};
     (opts.students || []).forEach(function (s) { students[s.id] = s.name; });
     var t = now(ctx);
+    var first = typeof opts.startTeamIdx === 'number' && opts.startTeamIdx >= 0 && opts.startTeamIdx < opts.teams.length ? opts.startTeamIdx : 0;
     var game = {
       id: opts.id || util.uid('game'),
       version: 1,
@@ -2628,8 +2924,11 @@ body[data-screen=game] { overflow: hidden; }
       }),
       settings: Object.assign({ answerMode: 'teacher', questionFilter: {} }, opts.settings || {}),
       status: 'active',            // 'active' | 'finished'
-      winnerTeamIdx: null,
-      currentTeamIdx: typeof opts.startTeamIdx === 'number' && opts.startTeamIdx >= 0 && opts.startTeamIdx < opts.teams.length ? opts.startTeamIdx : 0,
+      winnerTeamIdx: null,         // the first winner (kept for older code and saves)
+      winnerTeamIdxs: [],          // all winners — several when teams finish in the same round
+      firstTeamIdx: first,         // a round ends with the team just before this one
+      finalRound: false,           // true once a house is complete: the round is played to the end
+      currentTeamIdx: first,
       turnNumber: 1,
       turn: null,
       turns: [],                   // completed turn records
@@ -2971,20 +3270,71 @@ body[data-screen=game] { overflow: hidden; }
     }
 
     if (team.lines >= MAX_LINES) {
-      // Victory is immediate; any remaining question in this turn is skipped.
+      // The house is complete; any remaining question in this turn is skipped.
       t.questions.forEach(function (e) { if (e.result === null) e.skipped = true; });
       t.phase = 'resolved';
-      game.status = 'finished';
-      game.winnerTeamIdx = t.teamIdx;
-      game.endedAt = now(ctx);
-      log(game, ctx, 'win', '{team} completed the house and WINS!', { team: team.name });
-      finalizeTurn(game, ctx);
+      team.completedTurn = t.number;
+      log(game, ctx, 'house', '{team} completed the house!', { team: team.name });
+      // Equal turns: the round is finished so the teams after this one still get their turn.
+      if (!game.finalRound && t.teamIdx !== lastOfRound(game)) {
+        game.finalRound = true;
+        log(game, ctx, 'final-round', 'Last chance — the game goes on until the round is over!', {});
+      }
+      if (t.teamIdx === lastOfRound(game)) endGame(game, ctx);
       return entry;
     }
 
     var open = t.questions.some(function (e) { return e.result === null && !e.skipped; });
-    if (!open) t.phase = 'resolved';
+    if (!open) {
+      t.phase = 'resolved';
+      if (game.finalRound && t.teamIdx === lastOfRound(game)) endGame(game, ctx);
+    }
     return entry;
+  }
+
+  /* ---------- end of the game: equal turns, joint winners ---------- */
+
+  /** The team that plays last in every round (the one just before the team that started). */
+  function lastOfRound(game) {
+    var n = game.teams.length;
+    var first = typeof game.firstTeamIdx === 'number' ? game.firstTeamIdx : (game.turns && game.turns.length ? game.turns[0].teamIdx : 0);
+    return (first - 1 + n) % n;
+  }
+
+  /** Ends the game after the final round: every team with the most lines wins (a joint victory when tied). */
+  function endGame(game, ctx) {
+    var best = Math.max.apply(null, game.teams.map(function (x) { return x.lines; }));
+    var winners = [];
+    game.teams.forEach(function (x, i) { if (x.lines === best) winners.push(i); });
+    game.status = 'finished';
+    game.finalRound = false;
+    game.winnerTeamIdxs = winners;
+    game.winnerTeamIdx = winners[0];
+    game.endedAt = now(ctx);
+    if (winners.length > 1) {
+      log(game, ctx, 'win', 'Joint victory: {teams}!', { teams: winners.map(function (i) { return game.teams[i].name; }).join(', ') }, { teamIdx: winners[0] });
+    } else {
+      log(game, ctx, 'win', '{team} completed the house and WINS!', { team: game.teams[winners[0]].name }, { teamIdx: winners[0] });
+    }
+    finalizeTurn(game, ctx);
+  }
+
+  /** All winners of a finished game (older saves only have winnerTeamIdx). */
+  function winnersOf(game) {
+    if (game.winnerTeamIdxs && game.winnerTeamIdxs.length) return game.winnerTeamIdxs.slice();
+    return typeof game.winnerTeamIdx === 'number' ? [game.winnerTeamIdx] : [];
+  }
+
+  /** Tie-breaker: after a sudden-death question the teacher names the single winner. */
+  function breakTie(game, teamIdx, ctx) {
+    if (game.status !== 'finished') fail('The game is not finished yet.');
+    var w = winnersOf(game);
+    if (w.length < 2) fail('There is no tie to break.');
+    if (w.indexOf(teamIdx) < 0) fail('Only a tied team can win the tie-breaker.');
+    game.tiedTeamIdxs = w;
+    game.winnerTeamIdxs = [teamIdx];
+    game.winnerTeamIdx = teamIdx;
+    log(game, ctx, 'win', '{team} wins the tie-breaker question!', { team: game.teams[teamIdx].name }, { teamIdx: teamIdx });
   }
 
   function finalizeTurn(game, ctx) {
@@ -3043,6 +3393,9 @@ body[data-screen=game] { overflow: hidden; }
     pickCard: pickCard,
     chooseOption: chooseOption,
     chooseSource: chooseSource,
+    lastOfRound: lastOfRound,
+    winnersOf: winnersOf,
+    breakTie: breakTie,
     sourceName: sourceName,
     setHelper: setHelper,
     replaceQuestion: replaceQuestion,
@@ -3133,6 +3486,7 @@ body[data-screen=game] { overflow: hidden; }
       totals: totals,
       durationMs: game.elapsedMs || 0,
       winnerTeamIdx: game.winnerTeamIdx,
+      winnerTeamIdxs: MTB.Engine && MTB.Engine.winnersOf ? MTB.Engine.winnersOf(game) : (typeof game.winnerTeamIdx === 'number' ? [game.winnerTeamIdx] : []),
       questionsUsed: (game.usedQuestionIds || []).length
     };
   }
@@ -3451,6 +3805,7 @@ body[data-screen=game] { overflow: hidden; }
         stroke: color
       });
       line.style.setProperty('--len', len(c).toFixed(1));
+      line.style.color = color;   // the glow of a new line uses the team colour
       svg.appendChild(line);
     });
     return svg;
@@ -3647,7 +4002,7 @@ body[data-screen=game] { overflow: hidden; }
       return Promise.all([S.getAll('classes'), S.getAll('questions')]);
     }).then(function (r) {
       App.classes = (r[0] || []).sort(byName);
-      App.questions = (r[1] || []).sort(function (a, b) { return (b.updatedAt || 0) - (a.updatedAt || 0); });
+      setQuestions(r[1]);
       if (MTB.Sync) MTB.Sync.start();
       MTB.UI.go('home');
       if (S.isFallback()) MTB.UI.toast(MTB.t('This browser blocked the database, using simpler local storage. Make regular backups.'), 'warn');
@@ -3660,7 +4015,37 @@ body[data-screen=game] { overflow: hidden; }
   function byName(a, b) { return String(a.name).localeCompare(String(b.name)); }
 
   /* ---------- questions ---------- */
-  App.allQuestions = function () { return MTB.BUILTIN_QUESTIONS.concat(App.questions); };
+  /* The questions store holds the teacher's questions and, for built-in questions the teacher
+   * moved to another section, small records { id: 'b-…', overrideOf: 'b-…', section }.
+   * Keeping them in the same store means they are backed up and synced like everything else. */
+  App.overrides = {};
+  function setQuestions(list) {
+    list = list || [];
+    App.overrides = {};
+    list.forEach(function (q) { if (q.overrideOf) App.overrides[q.overrideOf] = q; });
+    App.questions = list.filter(function (q) { return !q.overrideOf; })
+      .sort(function (a, b) { return (b.updatedAt || 0) - (a.updatedAt || 0); });
+  }
+
+  App.allQuestions = function () {
+    return MTB.BUILTIN_QUESTIONS.map(function (b) {
+      var o = App.overrides[b.id];
+      return o && o.section ? Object.assign({}, b, { section: o.section }) : b;
+    }).concat(App.questions);
+  };
+
+  /** Move a question to another section (Bo'lim) in one step. */
+  App.setSection = function (q, section) {
+    if (MTB.QuestionBank.SECTIONS.indexOf(section) < 0) return Promise.reject(new Error('Unknown section.'));
+    if (q.source === 'builtin') {
+      var o = { id: q.id, overrideOf: q.id, section: section, updatedAt: Date.now() };
+      App.overrides[q.id] = o;
+      return S.put('questions', o);
+    }
+    var mine = App.questions.filter(function (x) { return x.id === q.id; })[0] || q;
+    mine.section = section;
+    return App.saveQuestion(mine);
+  };
 
   App.questionsFor = function (filter) { return MTB.QuestionBank.applyFilter(App.allQuestions(), filter); };
 
@@ -3717,7 +4102,11 @@ body[data-screen=game] { overflow: hidden; }
       rng: Math.random,
       now: Date.now,
       drawQuestion: function (g) {
-        return MTB.QuestionBank.draw(MTB.QuestionBank.poolFor(App.allQuestions(), g), g, Math.random);
+        var QB = MTB.QuestionBank;
+        var q = QB.draw(QB.poolFor(App.allQuestions(), g), g, Math.random);
+        // a closed review test shows answer options: numeric questions get them automatically
+        if (q && QB.sectionForSource(g.turn && g.turn.source) === 'review-closed') q = QB.makeClosed(q, Math.random) || q;
+        return q;
       }
     };
   };
@@ -3782,7 +4171,7 @@ body[data-screen=game] { overflow: hidden; }
   App.reloadData = function () {
     return Promise.all([S.getAll('classes'), S.getAll('questions')]).then(function (r) {
       App.classes = (r[0] || []).sort(byName);
-      App.questions = r[1] || [];
+      setQuestions(r[1]);
     });
   };
 
@@ -4318,6 +4707,24 @@ body[data-screen=game] { overflow: hidden; }
     });
   }
 
+  /** <select> with the three sections (Bo'lim). */
+  function sectionSelect(value, cls) {
+    return h('select', { class: cls || 'input' }, QB.SECTIONS.map(function (k) {
+      return h('option', { value: k, selected: value === k }, QB.SECTION_ICONS[k] + ' ' + T(QB.SECTION_NAMES[k]));
+    }));
+  }
+
+  /** Accepts "current", "review-closed", "review-open" or the Uzbek / Russian / English names. */
+  function parseSection(v) {
+    if (v === undefined || v === null || v === '') return null;
+    var x = String(v).toLowerCase().replace(/[‘’ʻʼ`']/g, '');
+    if (QB.SECTIONS.indexOf(x) >= 0) return x;
+    if (/joriy|current|текущ/.test(x)) return 'current';
+    if (/yopiq|closed|закрыт/.test(x)) return 'review-closed';
+    if (/ochiq|open|открыт/.test(x)) return 'review-open';
+    return null;
+  }
+
   function datalist(id, values) {
     return h('datalist', { id: id }, values.map(function (v) { return h('option', { value: v }); }));
   }
@@ -4346,6 +4753,7 @@ body[data-screen=game] { overflow: hidden; }
       var topic = h('input', { class: 'input', value: q.topic || '', list: 'dl-topics', placeholder: T('e.g. Fractions') });
       var grade = h('input', { class: 'input', value: q.grade || '', list: 'dl-grades', placeholder: T('e.g. 6') });
       var diff = h('select', { class: 'input' }, QB.DIFFICULTIES.map(function (d) { return h('option', { value: d, selected: q.difficulty === d }, T(d)); }));
+      var section = sectionSelect(base ? QB.sectionOf(base) : (q.section || 'current'), 'input input-section');
       var optionsHost = h('div', { class: 'mc-editor' });
       var imageHost = h('div', { class: 'image-editor' });
       var errorsHost = h('div', { class: 'form-errors' });
@@ -4418,6 +4826,7 @@ body[data-screen=game] { overflow: hidden; }
         q.topic = topic.value.trim() || 'General';
         q.grade = grade.value.trim();
         q.difficulty = diff.value;
+        q.section = section.value;
         var k = q.type === 'image' ? q.answerKind : q.type;
         if (k === 'mc') {
           // drop empty options (no text and no picture) but keep the correct index pointing at the same option
@@ -4445,6 +4854,7 @@ body[data-screen=game] { overflow: hidden; }
         body: h('div', { class: 'form' },
           datalist('dl-topics', QB.distinct(all, 'topic')),
           datalist('dl-grades', QB.distinct(all, 'grade')),
+          h('label', { class: 'field field-section' }, h('span', null, T('Section')), section),
           h('label', { class: 'field' }, h('span', null, T('Question')), text),
           h('div', { class: 'form-row' },
             h('label', { class: 'field' }, h('span', null, T('Question type')), type),
@@ -4508,7 +4918,7 @@ body[data-screen=game] { overflow: hidden; }
   /* ---------- JSON import: teacher's own questions, with pictures placed automatically ---------- */
   var TEMPLATE = {
     format: 'tornado-questions',
-    topic: 'Fractions', grade: '5', difficulty: 'easy',
+    topic: 'Fractions', grade: '5', difficulty: 'easy', section: 'current',
     questions: [
       { type: 'mc', text: 'What is 1/2 + 1/4?', options: ['1/4', '3/4', '2/6', '1'], correct: 'B', explanation: '2/4 + 1/4 = 3/4.' },
       { type: 'mc', text: 'Which picture shows a triangle?', image: 'question1.png', options: [{ image: 'a.png' }, { text: 'B', image: 'b.png' }, { text: 'Neither' }], correct: 2 },
@@ -4583,6 +4993,7 @@ body[data-screen=game] { overflow: hidden; }
     var imgFiles = {}, missing = [];
     var file = h('input', { type: 'file', accept: '.json,application/json,image/*', multiple: true, class: 'visually-hidden' });
     var result = h('div', null);
+    var impSection = sectionSelect(filterState.section || 'current');
 
     function resolveImg(ref, pool, max) {
       if (ref === undefined || ref === null || ref === '') return Promise.resolve('');
@@ -4609,7 +5020,12 @@ body[data-screen=game] { overflow: hidden; }
           try { data = JSON.parse(txt); } catch (e) { UI.toast(T('This file is not valid JSON.'), 'error'); return; }
           var pool = Array.isArray(data) ? {} : data;
           var list = Array.isArray(data) ? data : (data.questions || []);
-          list.forEach(function (raw) { jobs.push(buildQuestion(raw, pool, resolveImg)); });
+          list.forEach(function (raw) {
+            jobs.push(buildQuestion(raw, pool, resolveImg).then(function (r) {
+              r.q.section = parseSection(raw && raw.section) || parseSection(pool.section) || impSection.value;
+              return r;
+            }));
+          });
         });
         return Promise.all(jobs);
       }).then(function (res) {
@@ -4619,7 +5035,7 @@ body[data-screen=game] { overflow: hidden; }
         result.appendChild(h('p', { class: 'lead' }, T('{ok} questions are ready to import, {bad} have problems.', { ok: ok.length, bad: res.length - ok.length })));
         if (missing.length) result.appendChild(h('p', { class: 'warn-note' }, T('Pictures not found: {list}', { list: missing.join(', ') }) + ' ' + T('Select them together with the JSON file.')));
         result.appendChild(h('ul', { class: 'imp-list' }, res.map(function (r, i) {
-          return h('li', { class: r.problems.length ? 'bad' : '' }, '#' + (i + 1) + ' ' + (r.q.text || '—').slice(0, 90) + (r.problems.length ? ' — ' + r.problems.join(' ') : ''));
+          return h('li', { class: r.problems.length ? 'bad' : '' }, QB.SECTION_ICONS[r.q.section] + ' #' + (i + 1) + ' ' + (r.q.text || '—').slice(0, 90) + (r.problems.length ? ' — ' + r.problems.join(' ') : ''));
         })));
         if (ok.length) {
           result.appendChild(h('button', {
@@ -4639,6 +5055,8 @@ body[data-screen=game] { overflow: hidden; }
       body: h('div', null,
         h('p', null, T('Choose a .json file with your questions. If the questions use pictures from files (for example "image": "fig1.png"), select the picture files together with the JSON — they are matched by file name and placed automatically.')),
         h('p', { class: 'muted imp-help' }, T('Pictures may also be written inside the JSON (data:image/… text, web links or inline <svg>). Answer options can have pictures too: { "text": "A", "image": "a.png" }. The correct option: "correct": "B" (letter) or a number starting from 1.')),
+        h('label', { class: 'field field-section' }, h('span', null, T('Section for the imported questions')), impSection),
+        h('p', { class: 'muted small' }, T('A question may also name its own section in the JSON: "section": "current", "review-closed" or "review-open".')),
         h('div', { class: 'form-row' },
           h('label', { class: 'btn btn-primary' }, '\uD83D\uDCC4 ' + T('Choose JSON file and pictures…'), file),
           h('button', { class: 'btn', onclick: function () { App.downloadJson(TEMPLATE, 'tornado-questions-template.json'); } }, '\u2B07 ' + T('Download JSON template'))),
@@ -4648,7 +5066,7 @@ body[data-screen=game] { overflow: hidden; }
   }
 
   /* ---------- list screen ---------- */
-  var filterState = { search: '', topic: '', source: '', type: '' };
+  var filterState = { search: '', topic: '', source: '', type: '', section: '', grade: '', difficulty: '' };
 
   function render() {
     var listHost = h('div', { class: 'q-list' });
@@ -4668,25 +5086,40 @@ body[data-screen=game] { overflow: hidden; }
     function draw() {
       UI.clear(listHost);
       var term = filterState.search.trim().toLowerCase();
-      var rows = App.allQuestions().map(L).filter(function (q) {
+      // counts on the section tabs follow the other filters
+      var others = App.allQuestions().map(L).filter(function (q) {
         if (filterState.topic && q.topic !== filterState.topic) return false;
+        if (filterState.grade && String(q.grade) !== filterState.grade) return false;
+        if (filterState.difficulty && q.difficulty !== filterState.difficulty) return false;
         if (filterState.type && q.type !== filterState.type) return false;
         if (filterState.source === 'builtin' && q.source !== 'builtin') return false;
         if (filterState.source === 'teacher' && q.source === 'builtin') return false;
         if (term && (q.text + ' ' + T(q.topic || '')).toLowerCase().indexOf(term) < 0) return false;
         return true;
       });
+      drawTabs(others);
+      var rows = others.filter(function (q) { return !filterState.section || QB.sectionOf(q) === filterState.section; });
       rows.sort(function (a, b) { return (a.source === 'builtin') - (b.source === 'builtin'); });
       countEl.textContent = T('{n} of {total} questions', { n: rows.length, total: App.allQuestions().length });
       if (!rows.length) { listHost.appendChild(h('p', { class: 'empty muted' }, T('No questions match.'))); return; }
       rows.forEach(function (q) {
         var mine = q.source !== 'builtin';
+        var sec = QB.sectionOf(q);
+        var move = sectionSelect(sec, 'input sec-move sec-' + sec);
+        move.title = T('Move to another section');
+        move.addEventListener('change', function () {
+          App.setSection(q, move.value).then(function () {
+            UI.toast(T('Moved to: {s}', { s: T(QB.SECTION_NAMES[move.value]) }));
+            draw();
+          }).catch(function (e) { UI.toast(T('Could not save:') + ' ' + e.message, 'error'); });
+        });
         listHost.appendChild(h('div', { class: 'q-row' },
           q.image ? h('img', { class: 'q-thumb', src: q.image, alt: '' }) : h('div', { class: 'q-thumb q-thumb-empty' }, '?'),
           h('div', { class: 'q-row-main', onclick: function () { preview(q); } },
             h('div', { class: 'q-row-text' }, q.text),
             questionMeta(q)),
           h('div', { class: 'q-row-actions' },
+            move,
             mine ? h('button', { class: 'btn', onclick: function () { editQuestion(q).then(function (r) { if (r) draw(); }); } }, T('Edit')) :
               h('button', { class: 'btn btn-ghost', title: T('Make an editable copy'), onclick: function () { editQuestion(q).then(function (r) { if (r) draw(); }); } }, T('Copy & edit')),
             mine ? h('button', {
@@ -4698,13 +5131,28 @@ body[data-screen=game] { overflow: hidden; }
             }, '🗑') : null)));
       });
     }
+    var tabsHost = h('div', { class: 'sec-tabs', role: 'tablist' });
+    function drawTabs(list) {
+      UI.clear(tabsHost);
+      var n = { '': list.length };
+      list.forEach(function (q) { var k = QB.sectionOf(q); n[k] = (n[k] || 0) + 1; });
+      [''].concat(QB.SECTIONS).forEach(function (k) {
+        tabsHost.appendChild(h('button', {
+          class: 'sec-tab' + (filterState.section === k ? ' on' : '') + (k ? ' sec-' + k : ''), role: 'tab',
+          onclick: function () { filterState.section = k; draw(); }
+        }, (k ? QB.SECTION_ICONS[k] + ' ' + T(QB.SECTION_NAMES[k]) : T('All sections')), h('span', { class: 'sec-n' }, String(n[k] || 0))));
+      });
+    }
     draw();
 
     return h('div', { class: 'page' },
       UI.pageHeader(T('Questions'), [h('button', { class: 'btn', onclick: function () { importJson(draw); } }, '\uD83D\uDCE5 ' + T('Import JSON')),
         h('button', { class: 'btn btn-primary', onclick: function () { editQuestion(null).then(function (r) { if (r) draw(); }); } }, '+ ' + T('New question'))]),
+      tabsHost,
       h('div', { class: 'filter-bar' },
         search,
+        sel('grade', 'All grades', QB.distinct(all, 'grade').map(function (g) { return [g, T('Grade {n}', { n: g })]; })),
+        sel('difficulty', 'All difficulties', QB.DIFFICULTIES),
         sel('topic', 'All topics', QB.distinct(all, 'topic')),
         sel('type', 'All types', Object.keys(QB.TYPES).map(function (k) { return [k, QB.TYPES[k]]; })),
         sel('source', 'All sources', [['builtin', 'Built-in'], ['teacher', 'My questions']]),
@@ -4745,7 +5193,6 @@ body[data-screen=game] { overflow: hidden; }
       timerSeconds: typeof remembered.timerSeconds === 'number' ? remembered.timerSeconds : 90,
       mathMasterHelp: remembered.mathMasterHelp || 'teammate',
       sourceChoice: remembered.sourceChoice !== false,
-      currentTopics: (remembered.currentTopics || []).slice(),
       filter: Object.assign({ topics: [], grades: [], difficulties: [], includeBuiltin: true, includeTeacher: true }, remembered.filter || {}),
       startLines: teams.map(function () { return 0; }),
       startShield: teams.map(function () { return false; }),
@@ -4897,19 +5344,17 @@ body[data-screen=game] { overflow: hidden; }
     }
     var available = QB.applyFilter(all, f).length;
     function sourceBlock() {
-      var cnt = QB.sourceCounts(all, { questionFilter: f, currentTopics: st.currentTopics });
+      var cnt = QB.sourceCounts(all, { questionFilter: f });
       return h('div', { class: 'source-setup' },
         h('label', { class: 'toggle' }, h('input', { type: 'checkbox', checked: st.sourceChoice, onchange: function (e) { st.sourceChoice = e.target.checked; redraw(); } }),
           T('The student chooses the question type at the board (review test or current topic)')),
-        st.sourceChoice ? h('div', { class: 'chip-group' },
-          h('span', { class: 'field-label' }, '\uD83D\uDCD6 ' + T('Current topic (the rest = review topics)')),
-          QB.distinct(all, 'topic').map(function (v) {
-            var on = st.currentTopics.indexOf(v) >= 0;
-            return h('button', { class: 'chip-btn' + (on ? ' on' : ''), onclick: function () { if (on) st.currentTopics.splice(st.currentTopics.indexOf(v), 1); else st.currentTopics.push(v); redraw(); } }, T(v));
+        st.sourceChoice ? h('div', { class: 'sec-counts' },
+          [['current', cnt.current], ['review-closed', cnt.closed], ['review-open', cnt.open]].map(function (x) {
+            return h('span', { class: 'sec-count sec-' + x[0] + (x[1] ? '' : ' empty') }, QB.SECTION_ICONS[x[0]] + ' ' + T(QB.SECTION_NAMES[x[0]]) + ': ', h('b', null, String(x[1])));
           })) : null,
         st.sourceChoice ? h('p', { class: 'muted small topic-note' },
-          T('Review closed: {a} · Review open: {b} · Current topic: {c}', { a: cnt.closed, b: cnt.open, c: cnt.current }) +
-          (st.currentTopics.length ? '' : ' — ' + T('Pick the current topic to separate it from review topics.'))) : null);
+          T('Questions are put into these sections on the Questions page. The grade and difficulty chosen above apply to all three.'), ' ',
+          h('a', { href: '#', onclick: function (e) { e.preventDefault(); UI.go('questions'); } }, T('Questions') + ' →')) : null);
     }
     host.appendChild(h('section', { class: 'panel' },
       h('h2', null, h('span', { class: 'step' }, '3'), T('Questions')),
@@ -4997,12 +5442,12 @@ body[data-screen=game] { overflow: hidden; }
         }),
         settings: {
           answerMode: st.answerMode, timerSeconds: st.timerSeconds, mathMasterHelp: st.mathMasterHelp,
-          sourceChoice: st.sourceChoice, currentTopics: st.currentTopics.slice(),
+          sourceChoice: st.sourceChoice,
           questionFilter: JSON.parse(JSON.stringify(st.filter))
         }
       }, { rng: Math.random, now: Date.now });
       S.setSetting('lastSetup', {
-        answerMode: st.answerMode, filter: st.filter, timerSeconds: st.timerSeconds, mathMasterHelp: st.mathMasterHelp, sourceChoice: st.sourceChoice, currentTopics: st.currentTopics,
+        answerMode: st.answerMode, filter: st.filter, timerSeconds: st.timerSeconds, mathMasterHelp: st.mathMasterHelp, sourceChoice: st.sourceChoice,
         teams: st.teams.map(function (t) { return { name: t.name, color: t.color }; })
       });
       App.saveGame(game).then(function () { state = null; UI.go('game', { id: game.id, game: game }); });
@@ -5090,6 +5535,7 @@ body[data-screen=game] { overflow: hidden; }
       if (correct) MTB.Fx.burst('good', 14); else MTB.Fx.burst('bad', 8);
       if (tmx.lines > linesBefore) setTimeout(function () { MTB.Sfx.play('draw'); }, 450);
       if (G.game.status === 'finished') setTimeout(function () { MTB.Sfx.play('win'); MTB.Fx.burst('good', 40); }, 900);
+      else if (tmx.lines >= E.MAX_LINES && linesBefore < E.MAX_LINES) setTimeout(function () { MTB.Sfx.play('house'); MTB.Fx.burst('good', 30); }, 700);
     }
     if (G.game.status === 'finished') setTimeout(draw, 50);
   }
@@ -5107,13 +5553,25 @@ body[data-screen=game] { overflow: hidden; }
     var keep = scrollStage ? scrollStage.scrollTop : 0;
     UI.clear(G.root);
     var game = G.game;
+    var t0 = game.turn;
+    // while a question is open the houses shrink to a scoreboard bar, so the question is never cut off
+    var compact = game.status === 'active' && t0 && !G.revealing && (t0.phase === 'question' || t0.phase === 'choose');
+    G.root.classList.toggle('compact', !!compact);
+    var stageKey = t0 ? t0.number + ':' + t0.phase + ':' + (G.revealing ? 'r' : '') + ':' + (G.changeSource ? 'c' : '') : '';
+    var newStage = stageKey !== G.stageKey;
+    G.stageKey = stageKey;
     syncTimer(game);
     G.root.appendChild(topBar(game));
     G.root.appendChild(teamsRow(game));
     G.root.appendChild(h('div', { class: 'play' }, stage(game), turnPanel(game)));
     if (game.status === 'finished' && !G.victoryDismissed) G.root.appendChild(victory(game));
     var st = G.root.querySelector('.stage');
-    if (st && !G.revealing) st.scrollTop = keep;
+    if (st && !G.revealing) st.scrollTop = newStage ? 0 : keep;
+    if (st && newStage) st.classList.add('stage-enter');
+    if (game.status === 'finished' && !G.victoryDismissed && G.confettiFor !== game.id + ':' + game.endedAt) {
+      G.confettiFor = game.id + ':' + game.endedAt;
+      MTB.Fx.confetti(5000, E.winnersOf(game).map(function (i) { return game.teams[i].color; }));
+    }
     // trigger CSS transitions after insertion
     updateTimer();
     var flip = G.root.querySelector('.game-card.to-flip');
@@ -5159,11 +5617,15 @@ body[data-screen=game] { overflow: hidden; }
       }
       G.prevLines[i] = t.lines;
       var isCur = i === cur && game.status === 'active';
-      var won = game.winnerTeamIdx === i;
+      var won = game.status === 'finished' && E.winnersOf(game).indexOf(i) >= 0;
       var next = nextStudentName(game, i);
-      return h('div', { class: 'team-panel' + (isCur ? ' current' : '') + (won ? ' winner' : ''), style: { '--team': t.color } },
+      var built = game.status === 'active' && t.lines >= E.MAX_LINES;
+      var turnIn = isCur && G.turnShown !== game.turn.number;
+      if (isCur) G.turnShown = game.turn.number;
+      return h('div', { class: 'team-panel' + (isCur ? ' current' : '') + (won ? ' winner' : '') + (built ? ' built' : '') + (turnIn ? ' turn-enter' : ''), style: { '--team': t.color } },
         h('div', { class: 'team-head' },
           h('span', { class: 'team-name' }, t.name),
+          built ? h('span', { class: 'built-badge' }, '✅ ' + T('House complete')) : null,
           t.shield ? h('span', { class: 'shield-badge', title: T('Shield active: blocks the next Tornado') }, '🛡️ ' + T('Shield')) : null),
         h('div', { class: 'house-wrap' + (anim.removed && anim.removed.length ? ' shake' : '') }, MTB.House.render(t.lines, t.color, anim)),
         h('div', { class: 'team-foot' },
@@ -5186,6 +5648,10 @@ body[data-screen=game] { overflow: hidden; }
     var t = game.turn;
     var box = h('section', { class: 'stage' });
     if (!t) return box;
+    if (game.finalRound && game.status === 'active') {
+      box.appendChild(h('div', { class: 'final-round' }, '⏳ ' + T('Last chance — the game goes on until the round is over!'),
+        h('small', null, T('Houses complete: {teams}', { teams: game.teams.filter(function (x) { return x.lines >= E.MAX_LINES; }).map(function (x) { return x.name; }).join(', ') }))));
+    }
     if (!G.revealing && (t.phase === 'source' || (t.phase === 'pick' && G.changeSource))) { box.appendChild(sourcePanel(game)); return box; }
     if (t.phase === 'pick' || G.revealing) { box.appendChild(cardGrid(game)); return box; }
 
@@ -5230,7 +5696,7 @@ body[data-screen=game] { overflow: hidden; }
   function sourceLabel(src) {
     if (!src) return '';
     if (src.mode === 'current') return '\uD83D\uDCD6 ' + T('Current topic');
-    if (src.mode === 'review') return '\uD83D\uDCDA ' + T(src.format === 'open' ? 'Review test — open' : 'Review test — closed');
+    if (src.mode === 'review') return MTB.QuestionBank.SECTION_ICONS[MTB.QuestionBank.sectionForSource(src)] + ' ' + T(src.format === 'open' ? 'Review test — open' : 'Review test — closed');
     return '\uD83C\uDFB2 ' + T('Any question');
   }
 
@@ -5243,10 +5709,9 @@ body[data-screen=game] { overflow: hidden; }
   function sourcePanel(game) {
     var t = game.turn, team = game.teams[t.teamIdx], student = E.studentName(game, t.studentId);
     var cnt = MTB.QuestionBank.sourceCounts(App.allQuestions(), game.settings);
-    var cur = game.settings.currentTopics || [];
     function choose(src) {
       G.changeSource = false;
-      MTB.Sfx.play('pop');
+      MTB.Sfx.play('select');
       act(function () { E.chooseSource(G.game, src, ctx()); });
     }
     function opt(icon, title, sub, n, color, src) {
@@ -5256,7 +5721,6 @@ body[data-screen=game] { overflow: hidden; }
     }
     return h('div', { class: 'source-panel' },
       h('h2', { class: 'source-title', style: { color: team.color } }, T('{name}, choose your questions!', { name: student || team.name })),
-      cur.length ? h('p', { class: 'source-sub muted' }, T('Current topic') + ': ' + cur.map(function (x) { return T(x); }).join(', ')) : null,
       h('div', { class: 'source-grid' },
         opt('\uD83D\uDCDA', T('Review test — closed'), T('Earlier topics, pick the right option'), cnt.closed, '#7b2cbf', { mode: 'review', format: 'closed' }),
         opt('\uD83D\uDCDD', T('Review test — open'), T('Earlier topics, write or say the answer'), cnt.open, '#e8590c', { mode: 'review', format: 'open' }),
@@ -5676,23 +6140,61 @@ body[data-screen=game] { overflow: hidden; }
 
   /* ----- victory ----- */
   function victory(game) {
-    var team = game.teams[game.winnerTeamIdx];
-    var confetti = h('div', { class: 'confetti' });
-    for (var i = 0; i < 60; i++) {
-      confetti.appendChild(h('i', { style: { left: (Math.random() * 100) + '%', animationDelay: (Math.random() * 2) + 's', background: [team.color, '#ffd54f', '#ffffff', '#4dd0e1'][i % 4] } }));
-    }
-    return h('div', { class: 'victory', style: { '--team': team.color } },
-      confetti,
+    var winners = E.winnersOf(game).map(function (i) { return game.teams[i]; });
+    var team = winners[0];
+    var joint = winners.length > 1;
+    return h('div', { class: 'victory' + (joint ? ' joint' : ''), style: { '--team': team.color } },
       h('div', { class: 'victory-box' },
-        h('div', { class: 'victory-trophy' }, '🏆'),
-        h('h1', null, T('{team} wins!', { team: team.name })),
-        h('div', { class: 'victory-house' }, MTB.House.render(6, team.color)),
-        h('p', { class: 'lead' }, T('The house is complete after {n} turns.', { n: game.turnNumber })),
+        h('div', { class: 'victory-trophy' }, joint ? '🏆🏆' : '🏆'),
+        h('h1', null, joint ? T('Joint victory!') : T('{team} wins!', { team: team.name })),
+        joint ? h('p', { class: 'victory-names' }, winners.map(function (w) { return h('span', { style: { color: w.color } }, w.name); })) : null,
+        h('div', { class: 'victory-houses' }, winners.map(function (w) {
+          return h('div', { class: 'victory-house' }, MTB.House.render(w.lines, w.color), joint ? h('span', { style: { color: w.color } }, w.lines + '/6') : null);
+        })),
+        h('p', { class: 'lead' }, T('Every team had the same number of turns: {n} turns in total.', { n: game.turnNumber })),
+        game.tiedTeamIdxs ? h('p', { class: 'muted' }, T('Decided by a tie-breaker question.')) : null,
         h('div', { class: 'victory-actions' },
+          joint ? h('button', { class: 'btn btn-primary btn-lg', onclick: function () { tieBreaker(game); } }, '⚡ ' + T('Tie-breaker question')) : null,
           h('button', { class: 'btn btn-primary btn-lg', onclick: function () { leaveTo('stats', { id: game.id }); } }, '📊 ' + T('Statistics')),
           h('button', { class: 'btn btn-lg', onclick: function () { G.victoryDismissed = true; draw(); } }, T('View board')),
           G.undo.length ? h('button', { class: 'btn btn-ghost', onclick: undo }, '↶ ' + T('Undo last step')) : null,
           h('button', { class: 'btn btn-ghost btn-lg', onclick: function () { leaveTo('home'); } }, T('Home')))));
+  }
+
+  /** Sudden-death question for the tied teams; the teacher names who answered first and correctly. */
+  function tieBreaker(game) {
+    var tied = E.winnersOf(game);
+    var body = h('div', { class: 'tie-box' });
+    var close;
+    function show() {
+      UI.clear(body);
+      var q = L(App.ctxFor(game).drawQuestion(Object.assign({}, game, { turn: null })));
+      var shown = false;
+      var ans = h('div', { class: 'q-solution', style: { display: 'none' } }, h('strong', null, T('Answer:') + ' '), q ? (Checker.displayAnswer(q) || '—') : '—');
+      body.appendChild(h('p', { class: 'muted' }, T('Ask the question to all tied teams. The first team to answer correctly wins.')));
+      if (q) {
+        body.appendChild(h('p', { class: 'q-text' }, q.text));
+        var img = App.questionImage(q);
+        if (img) body.appendChild(h('img', { class: 'q-image', src: img, alt: '' }));
+        if (Checker.answerKind(q) === 'mc') body.appendChild(h('ol', { class: 'mc-preview', type: 'A' }, q.options.map(function (o) { return h('li', null, o); })));
+      } else body.appendChild(h('p', { class: 'q-text q-oral' }, T('No question in the selected bank — ask a question out loud, or tap “Choose…”.')));
+      body.appendChild(ans);
+      body.appendChild(h('div', { class: 'form-row' },
+        h('button', { class: 'btn', onclick: function () { shown = !shown; ans.style.display = shown ? '' : 'none'; } }, '👁 ' + T('Teacher: show answer')),
+        h('button', { class: 'btn btn-ghost', onclick: show }, '↻ ' + T('Other question'))));
+      body.appendChild(h('p', { class: 'field-label' }, T('Who answered first and correctly?')));
+      body.appendChild(h('div', { class: 'tie-teams' }, tied.map(function (i) {
+        var tm = game.teams[i];
+        return h('button', { class: 'btn btn-lg', style: { background: tm.color, color: '#fff' }, onclick: function () {
+          if (close) close();
+          G.confettiFor = null;
+          act(function () { E.breakTie(G.game, i, ctx()); });
+          MTB.Sfx.play('win');
+        } }, '🏆 ' + tm.name);
+      })));
+    }
+    show();
+    close = UI.modal({ title: '⚡ ' + T('Tie-breaker question'), wide: true, body: body, actions: [{ label: T('Close'), class: 'btn-ghost' }] });
   }
 
   /** One history line: card events get the card's emoji in front. */
@@ -5902,13 +6404,13 @@ body[data-screen=game] { overflow: hidden; }
           if (!games.length) { list.appendChild(h('div', { class: 'empty' }, h('p', { class: 'lead' }, T('No saved games yet.')))); return; }
           games.forEach(function (g) {
             var finished = g.status === 'finished';
-            var winner = finished ? g.teams[g.winnerTeamIdx] : null;
+            var wins = finished ? MTB.Engine.winnersOf(g).map(function (i) { return g.teams[i]; }) : [];
             list.appendChild(h('div', { class: 'list-card game-row' },
               h('div', { class: 'mini-houses' }, g.teams.map(function (t) {
                 return h('div', { class: 'mini-house', title: t.name + ': ' + t.lines + '/6' }, MTB.House.render(t.lines, t.color));
               })),
               h('div', { class: 'list-card-main' },
-                h('h3', null, g.name, ' ', finished ? h('span', { class: 'chip chip-win', style: { background: winner.color } }, '🏆 ' + winner.name) : h('span', { class: 'chip chip-accent' }, T('In progress'))),
+                h('h3', null, g.name, ' ', finished ? wins.map(function (w) { return h('span', { class: 'chip chip-win', style: { background: w.color } }, '🏆 ' + w.name); }) : h('span', { class: 'chip chip-accent' }, T('In progress'))),
                 h('p', { class: 'muted' },
                   (g.className ? g.className + ' · ' : '') + T('Turn {n}', { n: g.turnNumber }) + ' · ' +
                   g.teams.map(function (t) { return t.name + ' ' + t.lines + '/6'; }).join(' · ')),
@@ -5955,7 +6457,7 @@ body[data-screen=game] { overflow: hidden; }
       var maxCard = Math.max.apply(null, cardKinds.map(function (k) { return s.cards[k] || 0; }).concat([1]));
       return h('div', null,
         h('div', { class: 'stat-tiles' },
-          tile('Winner', winner ? winner.name : T('Not decided')),
+          tile('Winner', winner ? (s.winnerTeamIdxs && s.winnerTeamIdxs.length > 1 ? s.winnerTeamIdxs.map(function (i) { return game.teams[i].name; }).join(', ') : winner.name) : T('Not decided')),
           tile('Turns played', String(s.totals.turns)),
           tile('Questions attempted', String(s.totals.attempted)),
           tile('Correct answers', s.totals.correct + ' (' + util.pct(s.totals.correct, s.totals.attempted) + ')'),
@@ -5966,7 +6468,7 @@ body[data-screen=game] { overflow: hidden; }
           thead(['Team', 'House', 'Turns', 'Questions', 'Correct', 'Correct rate', 'Lines +', 'Lines −', 'Restored', 'Shields got / used']),
           h('tbody', null, s.teams.map(function (t, i) {
             return h('tr', null,
-              h('td', null, h('span', { class: 'dot', style: { background: t.color } }), t.name, s.winnerTeamIdx === i ? ' 🏆' : ''),
+              h('td', null, h('span', { class: 'dot', style: { background: t.color } }), t.name, (s.winnerTeamIdxs || [s.winnerTeamIdx]).indexOf(i) >= 0 ? ' 🏆' : ''),
               h('td', null, t.lines + '/6' + (t.shield ? ' 🛡️' : '')),
               h('td', null, t.turns), h('td', null, t.attempted), h('td', null, t.correct),
               h('td', null, rateBar(t.correct, t.attempted, t.color)),
