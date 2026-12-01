@@ -643,6 +643,234 @@ body[data-screen=game] { overflow: hidden; }
 .fx-confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 1000; }
 @media (prefers-reduced-motion: reduce) { .stage-enter > *, .team-panel.turn-enter, .final-round, .fx-card, .fx-swirl { animation: none !important; } }
 
+/* =====================================================================
+   Release 1.1 — responsive layout, readability, Focus & Presentation modes
+   (phones 360–430px, tablets, 1366px laptops, 1920px projectors)
+   ===================================================================== */
+body { overflow-x: hidden; }
+.game { max-width: 100vw; }
+
+/* readable question text that scales with the screen */
+.q-text { font-size: clamp(1.3rem, .9rem + 1.2vw, 2.1rem); line-height: 1.4; overflow-wrap: anywhere; }
+.q-oral { font-size: clamp(1.05rem, .9rem + .5vw, 1.3rem); }
+.mc-option, .banner-msg, .feedback, .turn-summary { overflow-wrap: anywhere; }
+.mc-option { min-width: 0; }
+
+/* question picture: never distorted, tap to open full screen */
+.q-figure { position: relative; display: block; width: 100%; margin: .2rem 0 .8rem; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 12px; }
+.q-image { display: block; width: 100%; max-width: 100%; height: auto; max-height: 55vh; object-fit: contain; margin: 0 auto; border: 0; border-radius: 12px; background: #fff; }
+.game:not(.focus):not(.present) .q-image { max-height: 42vh; }
+.zoom-badge { position: absolute; right: .4rem; bottom: .4rem; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, .92); box-shadow: 0 2px 8px rgba(0, 0, 0, .25); font-size: 1.2rem; cursor: zoom-in; }
+.q-figure:hover .zoom-badge, .q-figure:focus-visible .zoom-badge { background: #ffd54f; }
+.mc-option .mc-body { flex: 1; }
+.mc-text { overflow-wrap: anywhere; }
+.mc-pic { position: relative; display: block; max-width: 100%; }
+.mc-img { display: block; width: auto; max-width: 100%; height: auto; max-height: 22vh; object-fit: contain; }
+.mc-pic .zoom-badge { width: 40px; height: 40px; right: .2rem; bottom: .2rem; font-size: 1rem; }
+
+/* full-screen picture viewer */
+.zoom-full { position: fixed; inset: 0; z-index: 950; background: #f3f6fb; display: flex; align-items: center; justify-content: center; animation: fade .2s; }
+.zoom-stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; padding: 3.5rem .6rem 2.5rem; overflow: hidden; }
+.zoom-full-img { display: block; width: 100%; height: 100%; object-fit: contain; cursor: zoom-in; touch-action: pinch-zoom; }
+.zoom-full.zoomed .zoom-stage { overflow: auto; display: block; padding: 3.5rem 0 2.5rem; }
+.zoom-full.zoomed .zoom-full-img { width: 200%; height: auto; cursor: zoom-out; }
+.zoom-close { position: absolute; top: .6rem; right: .6rem; width: 56px; height: 56px; border-radius: 50%; border: 0; background: #16213a; color: #fff; font-size: 1.6rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 14px rgba(0, 0, 0, .3); z-index: 1; }
+.zoom-hint { position: absolute; bottom: .5rem; left: 0; right: 0; margin: 0; text-align: center; color: var(--muted); font-size: .85rem; pointer-events: none; }
+
+/* top bar: icon + text label; labels hide on narrow screens */
+.btn-top .ico { line-height: 1; }
+.btn-top.icon-only .lbl { display: none; }
+.game-nav { flex-wrap: wrap; justify-content: flex-end; }
+.game-top { flex-wrap: wrap; row-gap: .4rem; }
+@media (max-width: 1250px) { .btn-top .lbl { display: none; } .btn-top { min-width: 48px; padding: .3em .6em; } .btn-top .ico { font-size: 1.15rem; } }
+
+/* history: collapsible <details> */
+details.recent > summary { display: flex; align-items: center; gap: .4rem; min-height: 44px; cursor: pointer; list-style: none; user-select: none; }
+details.recent > summary::-webkit-details-marker { display: none; }
+details.recent > summary::after { content: '\25BE'; margin-left: auto; font-size: 1.1rem; transition: transform .2s; }
+details.recent:not([open]) > summary::after { transform: rotate(-90deg); }
+
+/* ---------- Question Focus mode ---------- */
+.focus-bar { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; background: var(--team); color: #fff; border-radius: 16px; padding: .35rem .5rem .35rem 1rem; box-shadow: 0 6px 20px color-mix(in srgb, var(--team) 35%, transparent); animation: fade .3s ease-out; }
+.focus-team { display: flex; align-items: center; gap: .6rem; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; font-weight: 800; }
+.focus-name { font-size: clamp(1.1rem, .9rem + .8vw, 1.6rem); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.focus-student, .focus-lines, .focus-shield { background: rgba(255, 255, 255, .22); border-radius: 999px; padding: .1em .7em; white-space: nowrap; font-size: .95rem; }
+.focus-actions { display: flex; gap: .4rem; margin-left: auto; flex-wrap: wrap; }
+.focus-bar .btn-top { background: #fff; border-color: transparent; color: var(--ink); font-weight: 700; }
+.focus-bar .btn-focus-next { box-shadow: 0 0 0 3px #ffd54f; animation: pulse 1.6s ease-in-out infinite; }
+.game.focus { grid-template-rows: auto minmax(0, 1fr); }
+.game.focus .play { grid-template-columns: minmax(0, 1fr); }
+.game.focus .stage { padding: clamp(.7rem, 1.6vw, 1.8rem) clamp(.7rem, 3vw, 3rem); }
+.game.focus .stage > * { max-width: 1500px; margin-left: auto; margin-right: auto; }
+.game.focus .q-text { font-size: clamp(1.4rem, 1rem + 1.6vw, 2.7rem); }
+.game.focus .mc-option { font-size: clamp(1.1rem, .9rem + .8vw, 1.9rem); min-height: 72px; }
+
+/* ---------- Presentation (projector) mode ---------- */
+.game.present { background: linear-gradient(180deg, #13254a, #0d1a36); }
+.game.present .game-title strong { color: #fff; font-size: 1.3rem; }
+.game.present .game-title .muted { color: #b9c6e0; }
+.game.present .save-state { display: none; }
+.game.present .game-nav .btn-top:not(.keep) { display: none; }
+.game.present .btn-menu { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .25); min-width: 48px; }
+.game.present .btn-menu .lbl { display: none; }
+.game.present .team-panel { border-width: 5px; border-color: color-mix(in srgb, var(--team) 55%, white); }
+.game.present .team-panel.current { border-color: var(--team); box-shadow: 0 0 0 6px #fff, 0 0 0 11px var(--team); }
+.game.present .team-name { font-size: 1.6rem; }
+.game.present .lines-count { color: var(--ink); font-weight: 700; }
+.game.present .lines-count b { font-size: 2.1rem; }
+.game.present .progress { gap: 5px; }
+.game.present .progress i { width: 26px; height: 14px; background: #fff; border: 2px solid #9aa6bd; }
+.game.present .progress i.on { background: var(--team); border-color: #16213a; }
+.game.present .teams.many .progress { display: flex; }
+.game.present .teams.many .progress i { width: 16px; }
+.game.present .play { grid-template-columns: minmax(0, 1fr) minmax(220px, 18%); }
+.game.present .turn-no, .game.present .mode-switch, .game.present .recent, .game.present .controls > .muted { display: none; }
+.game.present .stage { padding: clamp(.8rem, 1.5vw, 1.8rem) clamp(1rem, 2.5vw, 3rem); }
+.game.present .q-text { font-size: clamp(1.6rem, 1rem + 2.2vw, 3.6rem); line-height: 1.35; }
+.game.present .q-image { max-height: 60vh; }
+.game.present .mc-option { font-size: clamp(1.3rem, .9rem + 1.3vw, 2.5rem); min-height: 96px; border-width: 4px; }
+.game.present .mc-letter { width: 2.1em; height: 2.1em; }
+.game.present .mc-img { max-height: 28vh; }
+.game.present .banner-title { font-size: clamp(1.5rem, 1rem + 1vw, 2.3rem); }
+.game.present .banner-msg { font-size: clamp(1.15rem, .9rem + .6vw, 1.6rem); }
+.game.present .timer-digits { font-size: clamp(2.2rem, 1.5rem + 1.5vw, 3.4rem); }
+.game.present .q-tools { opacity: .45; transition: opacity .2s; }
+.game.present .q-tools:hover, .game.present .q-tools:focus-within { opacity: 1; }
+.game.present.focus .focus-bar { box-shadow: 0 0 0 3px rgba(255, 255, 255, .5); }
+
+.menu-quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; }
+.menu-quick .btn { min-height: 48px; padding: .3em .5em; }
+
+/* ---------- comfortable touch targets ---------- */
+@media (max-width: 640px), (pointer: coarse) {
+  .btn-sm, .chip-btn, .seg button, .timer-btn, .btn-icon { min-height: 44px; min-width: 44px; }
+  .q-tools .btn { min-height: 44px; }
+}
+
+/* ---------- tablets & small laptops ---------- */
+@media (max-width: 1200px) { .game.compact .progress { display: none; } .game.compact .team-panel, .game.compact .team-head { min-width: 0; } }
+@media (max-width: 1000px) {
+  .turn-panel .controls { order: -1; margin-top: 0; }
+  .turn-panel { gap: .5rem; }
+  .game.present .play { grid-template-columns: 1fr; }
+}
+
+/* ---------- phones (360–640px) ---------- */
+@media (max-width: 640px) {
+  .game { padding: .4rem .45rem .6rem; gap: .45rem; }
+  .game-top { gap: .4rem; min-height: 0; }
+  .game-title { flex: 1 1 auto; }
+  .game-title .muted { max-width: 55vw; }
+  .save-state { font-size: .75rem; }
+  .game-nav { width: 100%; justify-content: space-between; gap: .25rem; flex-wrap: nowrap; }
+  .game-nav .btn-top { flex: 1 1 0; min-width: 44px; min-height: 46px; padding: .2em; }
+  .game-nav .btn-present, .game-nav .icon-only { display: none; }
+
+  /* compact horizontal scoreboard */
+  .teams, .teams.many { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: .35rem; }
+  .teams.many { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .game .team-panel, .game.compact .team-panel { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .25rem .3rem .3rem; border-width: 3px; border-radius: 12px; }
+  .game .team-head, .game.compact .team-head { width: 100%; justify-content: center; gap: .2rem; flex: none; }
+  .game .team-name, .game.compact .team-name { font-size: .9rem; min-width: 0; }
+  .game .teams .house-wrap, .game.compact .teams .house-wrap { order: 0; height: 46px; flex: none; }
+  .game.compact .teams .house-wrap { height: 34px; }
+  .game .team-foot, .game.compact .team-foot { justify-content: center; }
+  .game .lines-count { font-size: .8rem; }
+  .game .lines-count b { font-size: 1.1rem; }
+  .game .progress, .game.present .progress, .game .now-playing, .game .team-next { display: none; }
+  .shield-badge, .built-badge { max-width: 1.9em; overflow: hidden; padding: 0 .15em; font-size: .8rem; text-overflow: clip; }
+  .team-panel.current { box-shadow: 0 0 0 3px color-mix(in srgb, var(--team) 35%, transparent); }
+
+  .stage { padding: .6rem .65rem; border-radius: 14px; }
+  .pick-title, .source-title { font-size: 1.25rem; }
+  .card-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: none; gap: .4rem; padding: 0; min-height: 0; }
+  .game-card { min-height: 0; aspect-ratio: 330 / 484; }
+  .card-back, .card-face { border-radius: 12px; border-width: 3px; }
+  .card-q { font-size: 2rem; }
+  .card-num { font-size: .85rem; top: .2rem; left: .4rem; }
+  .source-grid { gap: .6rem; }
+  .source-btn { padding: .8rem .7rem; border-width: 4px; }
+  .source-btn .si { font-size: 2.2rem; }
+  .source-btn strong { font-size: 1.2rem; }
+  .choice-btn { padding: .7rem; gap: .7rem; }
+  .choice-art { height: 120px; }
+  .choice-btn strong { font-size: 1.35rem; }
+  .final-round { font-size: 1rem; padding: .4rem .6rem; }
+
+  /* card banner: description and timer never overlap — the timer gets its own row */
+  .card-banner { flex-wrap: wrap; gap: .5rem .7rem; padding: .45rem .6rem; }
+  .card-banner .card-thumb { height: 72px; }
+  .banner-arrow { font-size: 1.3rem; }
+  .banner-text { flex: 1 1 160px; }
+  .banner-title { font-size: 1.15rem; }
+  .banner-msg { font-size: .98rem; }
+  .timer { flex: 1 1 100%; min-width: 0; flex-direction: row; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; padding: .3rem .5rem; }
+  .timer-digits { font-size: 1.6rem; }
+  .timer-bar { flex: 1 1 80px; width: auto; }
+  .timer-ctl { margin-left: auto; }
+  .timer-btn { min-width: 44px; min-height: 44px; }
+
+  .q-box { padding: .55rem .6rem; border-width: 2px; }
+  .q-head { gap: .4rem; }
+  .q-tools { margin-left: 0; width: 100%; }
+  .q-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem; }
+  .q-tools .btn { padding: .25em .3em; font-size: .78rem; line-height: 1.15; white-space: normal; border-color: var(--line); }
+  .game.focus .q-text { font-size: 1.3rem; }
+  .game.present .q-text { font-size: 1.45rem; }
+  .q-image, .game:not(.focus):not(.present) .q-image { max-height: 50vh; }
+  .mc-options, .mc-options.has-img { grid-template-columns: 1fr; gap: .45rem; }
+  .mc-option { font-size: 1.1rem; min-height: 56px; padding: .4em .7em; gap: .6rem; }
+  .mc-img { max-height: 32vh; }
+
+  /* student answer: full-width input (placeholder fully visible), button below */
+  .answer-line { flex-direction: column; gap: .5rem; }
+  .answer-input { width: 100%; font-size: 1.5rem; min-height: 60px; }
+  .answer-line .btn-xl { width: 100%; min-height: 58px; font-size: 1.25rem; }
+  .keypad { gap: .3rem; width: 100%; }
+  .key { min-height: 48px; font-size: 1.3rem; border-radius: 10px; }
+  .teacher-skip { flex-wrap: wrap; }
+  .teacher-skip .btn { min-width: 52px; min-height: 44px; }
+  .mark-row { gap: .5rem; }
+  .mark-row .btn-xl, .mark-row .btn-lg { flex: 1 1 40%; font-size: 1.15rem; min-height: 58px; padding: .4em .6em; }
+  .feedback { font-size: 1.1rem; }
+  .feedback-mark { font-size: 2rem; }
+  .q-result { font-size: 1.05rem; }
+  .turn-summary { font-size: 1.05rem; }
+
+  .btn-next { min-height: 72px; font-size: 1.3rem; }
+  .turn-team { font-size: 1.2rem; }
+  .student-name { font-size: 1.3rem; }
+
+  /* focus bar */
+  .focus-bar { padding: .35rem .4rem .35rem .7rem; gap: .4rem; }
+  .focus-actions { width: 100%; }
+  .focus-actions .btn { flex: 1 1 auto; }
+  .focus-student, .focus-lines { font-size: .85rem; }
+
+  /* victory & modals */
+  .victory-box { padding: 1.2rem 1rem; max-height: 94vh; overflow: auto; }
+  .victory-box h1 { font-size: clamp(1.7rem, 7vw, 2.6rem); }
+  .victory-trophy { font-size: 3.4rem; }
+  .victory-house, .victory.joint .victory-house { width: 140px; }
+  .victory-names { font-size: 1.4rem; }
+  .modal-overlay { padding: .5rem; }
+  .modal-head { padding: .8rem 1rem .3rem; }
+  .modal-body { padding: .5rem 1rem .8rem; }
+  .menu-quick { grid-template-columns: repeat(2, 1fr); }
+
+  /* home: the resume banner wraps instead of squeezing the text */
+  .resume-banner { flex-wrap: wrap; gap: .6rem .9rem; padding: .9rem 1rem; }
+  .resume-text { flex: 1 1 calc(100% - 3.5rem); min-width: 0; }
+  .resume-banner > .btn, .resume-banner .btn { flex: 1 1 100%; }
+  .home-hero { gap: .8rem; }
+  .home-hero svg { max-width: 30vw; height: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-bar, .zoom-full, .focus-bar .btn-focus-next { animation: none !important; }
+  details.recent > summary::after { transition: none; }
+}
+
 </style>
 </head>
 <body>
@@ -937,6 +1165,61 @@ body[data-screen=game] { overflow: hidden; }
     play('click');
   });
   MTB.Fx = { burst: burst, shake: shake, tornado: tornado, card: card, special: special, swirl: swirl, confetti: confetti };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+  <script>/* js/view-modes.js */
+/* Tornado — display modes for the game screen.
+ *  - Standard: the normal board (houses + question + turn panel).
+ *  - Question Focus: only the question, the active team and the timer.
+ *      Turns on by itself while a question is open (can be switched off in the menu),
+ *      and can be opened / closed by hand at any time.
+ *  - Presentation: projector view — bigger question and answers, high-contrast
+ *      team progress, admin buttons tucked into one discreet menu button.
+ * Preferences live in localStorage, so they survive a reload and work offline.
+ */
+(function (root) {
+  'use strict';
+  var MTB = root.MTB || (root.MTB = {});
+  var KEY_VIEW = 'tornado:view', KEY_FOCUS = 'tornado:focusAuto';
+
+  function read(key, fallback) {
+    try { var v = root.localStorage.getItem(key); return v === null ? fallback : v; } catch (e) { return fallback; }
+  }
+  function write(key, value) { try { root.localStorage.setItem(key, value); } catch (e) { /* private mode: keep in memory only */ } }
+
+  var view = read(KEY_VIEW, 'standard') === 'present' ? 'present' : 'standard';
+  var focusAuto = read(KEY_FOCUS, '1') !== '0';
+
+  var Display = {
+    /** 'standard' or 'present' */
+    view: function () { return view; },
+    isPresentation: function () { return view === 'present'; },
+    setView: function (v) { view = v === 'present' ? 'present' : 'standard'; write(KEY_VIEW, view); },
+    togglePresentation: function () { Display.setView(view === 'present' ? 'standard' : 'present'); return view === 'present'; },
+
+    /** Question Focus turns on by itself while a question is open. */
+    focusAuto: function () { return focusAuto; },
+    setFocusAuto: function (on) { focusAuto = !!on; write(KEY_FOCUS, focusAuto ? '1' : '0'); },
+
+    /**
+     * Decide whether the Focus view is shown.
+     * state: { active, phase, revealing, turnNumber, manualOn, exitedKey }
+     *  - manualOn: the turn number for which the teacher opened Focus by hand
+     *  - exitedKey: "turn:phase" for which the teacher went back to the board
+     */
+    focusOn: function (s) {
+      if (!s.active || s.revealing || !s.phase) return false;
+      if (s.manualOn === s.turnNumber) return true;
+      var questionOpen = s.phase === 'question' || s.phase === 'choose';
+      return focusAuto && questionOpen && s.exitedKey !== s.turnNumber + ':' + s.phase;
+    },
+
+    /** true on phones and narrow tablets (used for collapsible sections). */
+    narrow: function () { return !!(root.matchMedia && root.matchMedia('(max-width: 1000px)').matches); }
+  };
+
+  MTB.Display = Display;
 })(typeof window !== 'undefined' ? window : globalThis);
 
 </script>
@@ -1536,7 +1819,16 @@ body[data-screen=game] { overflow: hidden; }
     'Decided by a tie-breaker question.': 'G‘olib hal qiluvchi savol bilan aniqlandi.',
     'Tie-breaker question': 'Hal qiluvchi savol',
     'Ask the question to all tied teams. The first team to answer correctly wins.': 'Savolni teng kelgan barcha jamoalarga bering. Birinchi bo‘lib to‘g‘ri javob bergan jamoa g‘olib.',
-    'Who answered first and correctly?': 'Kim birinchi bo‘lib to‘g‘ri javob berdi?'
+    'Who answered first and correctly?': 'Kim birinchi bo‘lib to‘g‘ri javob berdi?',
+    'Question focus': 'Savolga e‘tibor',
+    'Presentation mode': 'Taqdimot rejimi',
+    'Standard view': 'Oddiy ko‘rinish',
+    'Back to the board': 'Doskaga qaytish',
+    'Display': 'Ko‘rinish',
+    'Opens by itself': 'O‘zi ochiladi',
+    'Only with the 🎯 button': 'Faqat 🎯 tugmasi bilan',
+    'Tap the picture to enlarge': 'Kattalashtirish uchun rasmga bosing',
+    'Tap the picture to zoom in · tap outside to close': 'Rasmga bosing — yaqinlashtiriladi · tashqariga bosing — yopiladi'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -2074,7 +2366,16 @@ body[data-screen=game] { overflow: hidden; }
     'Decided by a tie-breaker question.': 'Победитель определён решающим вопросом.',
     'Tie-breaker question': 'Решающий вопрос',
     'Ask the question to all tied teams. The first team to answer correctly wins.': 'Задайте вопрос всем командам с равным счётом. Побеждает первая, кто ответит верно.',
-    'Who answered first and correctly?': 'Кто первым ответил верно?'
+    'Who answered first and correctly?': 'Кто первым ответил верно?',
+    'Question focus': 'Фокус на вопросе',
+    'Presentation mode': 'Режим презентации',
+    'Standard view': 'Обычный вид',
+    'Back to the board': 'Назад к доске',
+    'Display': 'Вид',
+    'Opens by itself': 'Открывается сам',
+    'Only with the 🎯 button': 'Только кнопкой 🎯',
+    'Tap the picture to enlarge': 'Нажмите на картинку, чтобы увеличить',
+    'Tap the picture to zoom in · tap outside to close': 'Нажмите на картинку — приблизить · нажмите вне её — закрыть'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -5557,13 +5858,17 @@ body[data-screen=game] { overflow: hidden; }
     // while a question is open the houses shrink to a scoreboard bar, so the question is never cut off
     var compact = game.status === 'active' && t0 && !G.revealing && (t0.phase === 'question' || t0.phase === 'choose');
     G.root.classList.toggle('compact', !!compact);
+    // Question Focus: only the question, the active team and the timer (auto while a question is open)
+    var focus = !!t0 && MTB.Display.focusOn({ active: game.status === 'active', phase: t0.phase, revealing: G.revealing, turnNumber: t0.number, manualOn: G.focusManual, exitedKey: G.focusExit });
+    G.root.classList.toggle('focus', focus);
+    G.root.classList.toggle('present', MTB.Display.isPresentation());
     var stageKey = t0 ? t0.number + ':' + t0.phase + ':' + (G.revealing ? 'r' : '') + ':' + (G.changeSource ? 'c' : '') : '';
     var newStage = stageKey !== G.stageKey;
     G.stageKey = stageKey;
     syncTimer(game);
-    G.root.appendChild(topBar(game));
-    G.root.appendChild(teamsRow(game));
-    G.root.appendChild(h('div', { class: 'play' }, stage(game), turnPanel(game)));
+    G.root.appendChild(focus ? focusBar(game) : topBar(game));
+    if (!focus) G.root.appendChild(teamsRow(game));
+    G.root.appendChild(h('div', { class: 'play' }, stage(game), focus ? null : turnPanel(game)));
     if (game.status === 'finished' && !G.victoryDismissed) G.root.appendChild(victory(game));
     var st = G.root.querySelector('.stage');
     if (st && !G.revealing) st.scrollTop = newStage ? 0 : keep;
@@ -5589,14 +5894,48 @@ body[data-screen=game] { overflow: hidden; }
         h('span', { class: 'muted' }, game.name)),
       saved,
       h('nav', { class: 'game-nav' },
-        h('button', { class: 'btn btn-top', onclick: function () { App.saveGame(G.game).then(function () { UI.toast(T('Game saved ✓')); }); } }, '💾 ' + T('Save')),
-        h('button', { class: 'btn btn-top', onclick: addQuestionDuringGame }, '➕ ' + T('Question')),
-        h('button', { class: 'btn btn-top', onclick: showHistory }, '📜 ' + T('History')),
-        h('button', { class: 'btn btn-top', onclick: function () { leaveTo('stats', { id: game.id, back: 'game' }); } }, '📊 ' + T('Stats')),
-        h('button', { class: 'btn btn-top', onclick: openMenu }, '☰ ' + T('Menu')),
-        h('button', { class: 'btn btn-top', title: T('Full screen'), onclick: toggleFullscreen }, '⛶'),
+        topBtn('💾', T('Save'), saveNow),
+        topBtn('➕', T('Question'), addQuestionDuringGame),
+        topBtn('📜', T('History'), showHistory),
+        topBtn('📊', T('Stats'), function () { leaveTo('stats', { id: game.id, back: 'game' }); }),
+        game.status === 'active' && game.turn ? topBtn('🎯', T('Question focus'), enterFocus, 'btn-focus') : null,
+        topBtn('📽', T('Presentation mode'), togglePresentation, 'btn-present'),
+        topBtn('☰', T('Menu'), openMenu, 'keep btn-menu'),
+        topBtn('⛶', T('Full screen'), toggleFullscreen, 'icon-only'),
         MTB.Sfx.button('btn btn-top')));
   }
+
+  /** Top-bar button: icon always, text label hidden on narrow screens (the title keeps it readable). */
+  function topBtn(icon, label, fn, extra) {
+    return h('button', { class: 'btn btn-top' + (extra ? ' ' + extra : ''), title: label, 'aria-label': label, onclick: fn },
+      h('span', { class: 'ico', 'aria-hidden': 'true' }, icon), h('span', { class: 'lbl' }, label));
+  }
+  function saveNow() { App.saveGame(G.game).then(function () { UI.toast(T('Game saved ✓')); }); }
+  function togglePresentation() {
+    var on = MTB.Display.togglePresentation();
+    UI.toast(on ? T('Presentation mode') + ' ✓' : T('Standard view') + ' ✓');
+    draw();
+  }
+
+  /* ----- Question Focus bar: active team, (timer stays on the card banner), back to the board ----- */
+  function focusBar(game) {
+    var t = game.turn, team = game.teams[t.teamIdx];
+    var student = team.studentIds.length ? E.studentName(game, t.studentId) : '';
+    var can = E.canNextTurn(game);
+    var nextTeam = game.teams[(t.teamIdx + 1) % game.teams.length];
+    return h('header', { class: 'focus-bar', style: { '--team': team.color } },
+      h('div', { class: 'focus-team' },
+        h('span', { class: 'focus-name' }, team.name),
+        student ? h('span', { class: 'focus-student' }, '✍️ ' + student) : null,
+        h('span', { class: 'focus-lines', title: T('lines') }, team.lines + '/6'),
+        team.shield ? h('span', { class: 'focus-shield', title: T('Shield') }, '🛡️') : null),
+      h('div', { class: 'focus-actions' },
+        MTB.Sfx.button('btn btn-top'),
+        can ? h('button', { class: 'btn btn-top btn-focus-next', style: { '--team': nextTeam.color }, onclick: nextTurn }, T('Next turn') + ' →') : null,
+        h('button', { class: 'btn btn-top btn-board', onclick: exitFocus }, '↩ ' + T('Back to the board'))));
+  }
+  function enterFocus() { var t = G.game.turn; if (!t) return; G.focusManual = t.number; G.focusExit = null; draw(); }
+  function exitFocus() { var t = G.game.turn; G.focusManual = null; G.focusExit = t ? t.number + ':' + t.phase : null; draw(); }
 
   function saveText() {
     if (App.saveError) return '⚠ ' + T('Not saved');
@@ -5906,7 +6245,7 @@ body[data-screen=game] { overflow: hidden; }
     } else {
       box.appendChild(h('p', { class: 'q-text' }, q.text));
       var img = App.questionImage(q);
-      if (img) box.appendChild(h('img', { class: 'q-image', src: img, alt: T('Question diagram'), onclick: function () { zoomImage(img); } }));
+      if (img) box.appendChild(figure(img, T('Question diagram')));
     }
 
     if (entry.skipped) {
@@ -5962,10 +6301,21 @@ body[data-screen=game] { overflow: hidden; }
     return wrap;
   }
 
+  /** A picture that opens full screen when tapped (the magnifier shows it can be enlarged). */
+  function figure(src, alt) {
+    return h('button', { type: 'button', class: 'q-figure', title: T('Tap the picture to enlarge'), onclick: function () { zoomImage(src, alt); } },
+      h('img', { class: 'q-image', src: src, alt: alt }),
+      h('span', { class: 'zoom-badge', 'aria-hidden': 'true' }, '🔍'));
+  }
+
   function hasOptImg(q) { return !!(q && q.options && q.options.some(function (o, i) { return App.optionImage(q, i); })); }
   function optBody(q, i, o) {
     var im = App.optionImage(q, i);
-    return h('span', { class: 'mc-body' }, o ? h('span', null, o) : null, im ? h('img', { class: 'mc-img', src: im, alt: '' }) : null);
+    return h('span', { class: 'mc-body' }, o ? h('span', { class: 'mc-text' }, o) : null,
+      im ? h('span', { class: 'mc-pic' }, h('img', { class: 'mc-img', src: im, alt: '' }),
+        h('span', { class: 'zoom-badge', role: 'button', tabindex: '0', title: T('Tap the picture to enlarge'), 'aria-label': T('Tap the picture to enlarge'),
+          onclick: function (e) { e.stopPropagation(); zoomImage(im, String.fromCharCode(65 + i)); },
+          onkeydown: function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); zoomImage(im, String.fromCharCode(65 + i)); } } }, '🔍')) : null);
   }
 
   function mcOptions(entry, qi, studentMode) {
@@ -6121,13 +6471,16 @@ body[data-screen=game] { overflow: hidden; }
 
     // the whole history, newest first, in a scrolling box — nothing is dropped and names are never cut
     var recent = game.history.slice().reverse();
-    panel.appendChild(h('div', { class: 'recent' },
-      h('span', { class: 'field-label' }, tr('Latest') + ' (' + game.history.length + ')'),
+    var logOpen = G.logOpen === undefined ? !MTB.Display.narrow() : G.logOpen;
+    var log = h('details', { class: 'recent', open: logOpen },
+      h('summary', { class: 'field-label' }, '📜 ' + tr('Latest') + ' (' + game.history.length + ')'),
       h('ul', { class: 'recent-list' }, recent.map(function (ev) {
         var c = ev.teamIdx !== null && game.teams[ev.teamIdx] ? game.teams[ev.teamIdx].color : '#999';
         return h('li', { style: { borderColor: c } }, eventLine(ev));
       })),
-      h('button', { class: 'btn btn-ghost btn-sm', onclick: showHistory }, tr('Full history') + ' →')));
+      h('button', { class: 'btn btn-ghost btn-sm', onclick: showHistory }, tr('Full history') + ' →'));
+    log.addEventListener('toggle', function () { G.logOpen = log.open; });
+    panel.appendChild(log);
     return panel;
   }
 
@@ -6175,7 +6528,7 @@ body[data-screen=game] { overflow: hidden; }
       if (q) {
         body.appendChild(h('p', { class: 'q-text' }, q.text));
         var img = App.questionImage(q);
-        if (img) body.appendChild(h('img', { class: 'q-image', src: img, alt: '' }));
+        if (img) body.appendChild(figure(img, ''));
         if (Checker.answerKind(q) === 'mc') body.appendChild(h('ol', { class: 'mc-preview', type: 'A' }, q.options.map(function (o) { return h('li', null, o); })));
       } else body.appendChild(h('p', { class: 'q-text q-oral' }, T('No question in the selected bank — ask a question out loud, or tap “Choose…”.')));
       body.appendChild(ans);
@@ -6280,8 +6633,20 @@ body[data-screen=game] { overflow: hidden; }
     drawList();
   }
 
-  function zoomImage(src) {
-    UI.modal({ title: T('Diagram'), wide: true, body: h('img', { class: 'zoom-img', src: src, alt: '' }) });
+  /** Full-screen picture viewer: tap the picture for 2× zoom (then scroll / drag), tap outside or ✕ / Esc to close. */
+  function zoomImage(src, alt) {
+    var img = h('img', { class: 'zoom-full-img', src: src, alt: alt || T('Diagram') });
+    var ov = h('div', { class: 'zoom-full', role: 'dialog', 'aria-modal': 'true', 'aria-label': T('Diagram') },
+      h('div', { class: 'zoom-stage' }, img),
+      h('button', { class: 'zoom-close', 'aria-label': T('Close'), title: T('Close'), onclick: function () { close(); } }, '✕'),
+      h('p', { class: 'zoom-hint' }, T('Tap the picture to zoom in · tap outside to close')));
+    function close() { if (ov.parentNode) ov.parentNode.removeChild(ov); document.removeEventListener('keydown', onKey, true); }
+    function onKey(e) { if (e.key === 'Escape') { e.stopPropagation(); e.preventDefault(); close(); } }
+    img.addEventListener('click', function (e) { e.stopPropagation(); ov.classList.toggle('zoomed'); });
+    ov.addEventListener('click', function (e) { if (!ov.classList.contains('zoomed') || e.target === ov) close(); });
+    document.addEventListener('keydown', onKey, true);
+    document.body.appendChild(ov);
+    ov.querySelector('.zoom-close').focus();
   }
 
   function openMenu() {
@@ -6289,6 +6654,18 @@ body[data-screen=game] { overflow: hidden; }
     var close = UI.modal({
       title: T('Menu'),
       body: h('div', { class: 'menu-list' },
+        h('div', { class: 'menu-quick' },
+          h('button', { class: 'btn', onclick: function () { close(); saveNow(); } }, '💾 ' + T('Save')),
+          h('button', { class: 'btn', onclick: function () { close(); addQuestionDuringGame(); } }, '➕ ' + T('Question')),
+          h('button', { class: 'btn', onclick: function () { close(); showHistory(); } }, '📜 ' + T('History')),
+          h('button', { class: 'btn', onclick: function () { close(); leaveTo('stats', { id: game.id, back: 'game' }); } }, '📊 ' + T('Stats')),
+          h('button', { class: 'btn', onclick: function () { close(); toggleFullscreen(); } }, '⛶ ' + T('Full screen'))),
+        h('div', { class: 'chip-group' }, h('span', { class: 'field-label' }, '🖥 ' + T('Display')),
+          h('button', { class: 'chip-btn' + (!MTB.Display.isPresentation() ? ' on' : ''), onclick: function () { MTB.Display.setView('standard'); close(); draw(); } }, T('Standard view')),
+          h('button', { class: 'chip-btn' + (MTB.Display.isPresentation() ? ' on' : ''), onclick: function () { MTB.Display.setView('present'); close(); draw(); } }, '📽 ' + T('Presentation mode'))),
+        h('div', { class: 'chip-group' }, h('span', { class: 'field-label' }, '🎯 ' + T('Question focus')),
+          h('button', { class: 'chip-btn' + (MTB.Display.focusAuto() ? ' on' : ''), onclick: function () { MTB.Display.setFocusAuto(true); G.focusExit = null; close(); draw(); } }, T('Opens by itself')),
+          h('button', { class: 'chip-btn' + (!MTB.Display.focusAuto() ? ' on' : ''), onclick: function () { MTB.Display.setFocusAuto(false); close(); draw(); } }, T('Only with the 🎯 button'))),
         h('div', { class: 'chip-group' }, h('span', { class: 'field-label' }, '⏱ ' + T('Time per question')),
           [0, 30, 60, 90, 120, 180].map(function (s) {
             return h('button', {
