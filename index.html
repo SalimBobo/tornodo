@@ -5713,9 +5713,16 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   var MTB = root.MTB || (root.MTB = {});
   var CACHE_KEY = 'tornado:sharedBank';
   var HOME = 'https://tornado-math.vercel.app/';
+  var PUBLIC_FILES = [
+    'english_to_be_5sinf.json',
+    'kub_va_kuboid_hajmi_5sinf.json',
+    'matematika_2_xonali_amallar_3sinf.json',
+    'math_two_digit_operations_3grade.json'
+  ];
   var list = [];
   var loading = null;
   var lastLoad = 0;
+  var publicLoadErrorShown = false;
 
   function url(after) {
     var base = root.MTB_BANK_URL;
@@ -5732,6 +5739,60 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     var c = Object.assign({}, q, { source: 'shared' });
     delete c._mtime;
     return c;
+  }
+
+  function fromPublicFile(raw, file, data) {
+    raw = raw || {};
+    var options = Array.isArray(raw.options) ? raw.options.map(function (o) {
+      return String(o && typeof o === 'object' ? (o.text !== undefined ? o.text : (o.label || '')) : o);
+    }) : [];
+    var rawType = String(raw.type || '').toLowerCase();
+    var kind = /^(mc|test|choice|closed|multiple|multiple_choice|multiple-choice)$/.test(rawType) ||
+      (!rawType && options.length) ? 'mc' : (/^(numeric|number|num)$/.test(rawType) ? 'numeric' : 'text');
+    var correct = raw.correct !== undefined ? raw.correct :
+      (raw.correctOption !== undefined ? raw.correctOption : raw.answer);
+    var correctOption = -1;
+    if (kind === 'mc') {
+      if (typeof raw.correctOption === 'number') correctOption = raw.correctOption;
+      else if (typeof correct === 'number' || /^\d+$/.test(String(correct || '').trim())) correctOption = Number(correct) - 1;
+      else if (/^[A-Fa-f]$/.test(String(correct || '').trim())) correctOption = String(correct).toUpperCase().charCodeAt(0) - 65;
+      else correctOption = options.map(function (o) { return o.toLowerCase(); }).indexOf(String(correct || '').trim().toLowerCase());
+      if (correctOption < 0 || correctOption >= options.length) throw new Error('Invalid correct answer in ' + file + ': ' + (raw.id || 'question'));
+    }
+
+    var difficulty = String(raw.difficulty || data.difficulty || 'medium').toLowerCase();
+    var q = {
+      id: 'public-' + file.replace(/\.json$/i, '') + '-' + String(raw.id || ''),
+      source: 'shared',
+      type: kind,
+      text: String(raw.text || raw.question || '').trim(),
+      subject: MTB.QuestionBank.normSubject(raw.subject || raw.fan || data.subject || data.fan || ''),
+      topic: String(raw.topic || data.topic || 'General').trim() || 'General',
+      grade: MTB.QuestionBank.normGrade(raw.grade !== undefined ? raw.grade : (data.grade || '')),
+      section: 'current',
+      difficulty: MTB.QuestionBank.DIFFICULTIES.indexOf(difficulty) >= 0 ? difficulty : 'medium',
+      explanation: String(raw.explanation || raw.solution || raw.explain || '').trim(),
+      answer: kind === 'mc' ? '' : String(raw.answer === undefined || raw.answer === null ? '' : raw.answer),
+      options: kind === 'mc' ? options : undefined,
+      correctOption: kind === 'mc' ? correctOption : undefined
+    };
+    if (raw.hint) q.hint = String(raw.hint);
+    if (!raw.id || !q.text) throw new Error('Missing id or question text in ' + file);
+    var problems = MTB.QuestionBank.validate(q);
+    if (problems.length) throw new Error(file + ' question ' + raw.id + ': ' + problems.join(' '));
+    return q;
+  }
+
+  function loadPublic() {
+    return Promise.all(PUBLIC_FILES.map(function (file) {
+      return root.fetch('./' + file, { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error(file + ' returned HTTP ' + r.status);
+        return r.json();
+      }).then(function (data) {
+        if (!data || !Array.isArray(data.questions)) throw new Error(file + ' has no questions array');
+        return data.questions.map(function (q) { return fromPublicFile(q, file, data); });
+      });
+    })).then(function (banks) { return [].concat.apply([], banks); });
   }
 
   function readCache() {
@@ -5759,12 +5820,26 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         if (d.more && guard < 50 && d.cursor > after) return page(d.cursor, guard + 1);
       });
     }
-    loading = page(0, 0).then(function () {
-      var before = JSON.stringify(list.map(function (q) { return q.id + ':' + (q.updatedAt || 0); }));
-      list = got;
+    loading = Promise.all([
+      page(0, 0).catch(function () { return; }),
+      loadPublic().catch(function (e) {
+        console.error('Could not load public question files:', e);
+        if (!publicLoadErrorShown && MTB.UI) {
+          MTB.UI.toast('Could not load public question files: ' + e.message, 'error');
+          publicLoadErrorShown = true;
+        }
+        return [];
+      })
+    ]).then(function (results) {
+      var questions = results[1].concat(got);
+      function signature(q) {
+        return [q.id, q.updatedAt || 0, q.text, q.options, q.correctOption, q.answer, q.explanation, q.hint, q.subject, q.topic, q.grade, q.difficulty];
+      }
+      var before = JSON.stringify(list.map(signature));
+      list = questions;
       lastLoad = Date.now();
       writeCache(list);
-      return before !== JSON.stringify(list.map(function (q) { return q.id + ':' + (q.updatedAt || 0); }));
+      return before !== JSON.stringify(list.map(signature));
     }).catch(function () { return false; }).then(function (changed) { loading = null; return changed; });
     return loading;
   }

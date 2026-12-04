@@ -1,0 +1,164 @@
+{
+  "title": "Kub va kuboid hajmi (5-sinf)",
+  "grade": "5",
+  "topic": "Kub va kuboid hajmi",
+  "section": "Joriy mavzu",
+  "questions": [
+    {
+      "id": "vol_01",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Bo‘yi 5 cm, eni 2 cm va balandligi 3 cm bo‘lgan kuboidning hajmini toping.",
+      "options": [
+        "10 cm³",
+        "25 cm³",
+        "30 cm³",
+        "31 cm³"
+      ],
+      "answer": "30 cm³",
+      "solution": "Kuboid hajmi = bo‘yi × eni × balandligi = 5 × 2 × 3 = 30 cm³."
+    },
+    {
+      "id": "vol_02",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Qirrasi 6 cm bo‘lgan kubning hajmini toping.",
+      "options": [
+        "18 cm³",
+        "36 cm³",
+        "108 cm³",
+        "216 cm³"
+      ],
+      "answer": "216 cm³",
+      "solution": "Kub hajmi = qirrasi × qirrasi × qirrasi = 6 × 6 × 6 = 216 cm³."
+    },
+    {
+      "id": "vol_03",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Bo‘yi 12 cm, eni 10 cm va balandligi 5 cm bo‘lgan kuboidning hajmi necha cm³ ga teng?",
+      "options": [
+        "600 cm³",
+        "120 cm³",
+        "270 cm³",
+        "500 cm³"
+      ],
+      "answer": "600 cm³",
+      "solution": "Kuboid hajmi = 12 × 10 × 5 = 600 cm³."
+    },
+    {
+      "id": "vol_04",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Asosi tomoni 5 cm bo‘lgan kvadratdan iborat, balandligi esa 18 cm bo‘lgan kuboidning hajmini toping.",
+      "options": [
+        "90 cm³",
+        "180 cm³",
+        "360 cm³",
+        "450 cm³"
+      ],
+      "answer": "450 cm³",
+      "solution": "Asosi kvadrat bo‘lgani uchun bo‘yi = 5 cm, eni = 5 cm. Kuboid hajmi = 5 × 5 × 18 = 450 cm³."
+    },
+    {
+      "id": "vol_05",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "O‘lchamlari 7 m, 5 m va 1 m bo‘lgan kuboidning hajmini toping.",
+      "options": [
+        "13 m³",
+        "35 m³",
+        "36 m³",
+        "70 m³"
+      ],
+      "answer": "35 m³",
+      "solution": "Kuboid hajmi = 7 × 5 × 1 = 35 m³."
+    },
+    {
+      "id": "vol_06",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Asosi 7 m va 4 m bo‘lgan to‘g‘ri to‘rtburchakdan iborat, balandligi 12 m bo‘lgan kuboidning hajmini toping.",
+      "options": [
+        "336 m³",
+        "280 m³",
+        "168 m³",
+        "312 m³"
+      ],
+      "answer": "336 m³",
+      "solution": "Kuboid hajmi = 7 × 4 × 12 = 28 × 12 = 336 m³."
+    },
+    {
+      "id": "vol_07",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Qirrasi 4 cm bo‘lgan kubning hajmini toping.",
+      "options": [
+        "12 cm³",
+        "16 cm³",
+        "48 cm³",
+        "64 cm³"
+      ],
+      "answer": "64 cm³",
+      "solution": "Kub hajmi = 4 × 4 × 4 = 64 cm³."
+    },
+    {
+      "id": "vol_08",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "O‘lchamlari 8 m, 5 m va 3 m bo‘lgan kuboidning hajmini toping.",
+      "options": [
+        "16 m³",
+        "40 m³",
+        "120 m³",
+        "150 m³"
+      ],
+      "answer": "120 m³",
+      "solution": "Kuboid hajmi = 8 × 5 × 3 = 120 m³."
+    },
+    {
+      "id": "vol_09",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Qirrasi 1 cm bo‘lgan 24 ta kichik kubchadan bitta katta kuboid yasaldi. Bu kuboidning hajmi nechaga teng?",
+      "options": [
+        "12 cm³",
+        "24 cm³",
+        "48 cm³",
+        "72 cm³"
+      ],
+      "answer": "24 cm³",
+      "solution": "Har bir kichik kubchaning hajmi 1 × 1 × 1 = 1 cm³. 24 ta kubchadan yasalgan kuboidning hajmi 24 × 1 = 24 cm³."
+    },
+    {
+      "id": "vol_10",
+      "section": "Joriy mavzu",
+      "type": "closed",
+      "question": "Asosi tomoni 4 m bo‘lgan kvadratdan iborat kuboidning balandligi 10 m. Uning hajmini toping.",
+      "options": [
+        "40 m³",
+        "80 m³",
+        "160 m³",
+        "400 m³"
+      ],
+      "answer": "160 m³",
+      "solution": "Kuboid hajmi = 4 × 4 × 10 = 160 m³."
+    },
+    {
+      "id": "vol_11",
+      "section": "Joriy mavzu",
+      "type": "open",
+      "question": "Hajmi 60 cm³ bo‘lgan kuboidning bo‘yi 5 cm, eni 4 cm bo‘lsa, uning balandligi necha cm?",
+      "answer": "3 cm",
+      "solution": "Asos yuzi = 5 × 4 = 20 cm². Balandligi = 60 ÷ 20 = 3 cm."
+    },
+    {
+      "id": "vol_12",
+      "section": "Joriy mavzu",
+      "type": "open",
+      "question": "Qirrasi 10 cm bo‘lgan kubning hajmi qirrasi 5 cm bo‘lgan kubning hajmidan necha marta katta?",
+      "answer": "8 marta",
+      "solution": "1-kub hajmi = 10 × 10 × 10 = 1000 cm³. 2-kub hajmi = 5 × 5 × 5 = 125 cm³. 1000 ÷ 125 = 8 marta katta."
+    }
+  ]
+}

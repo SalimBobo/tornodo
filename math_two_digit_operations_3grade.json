@@ -1,0 +1,460 @@
+{
+  "format": "tornado-questions",
+  "title": "Mathematics: Operations with Two-Digit Numbers (3rd Grade)",
+  "subject": "Mathematics",
+  "grade": "3",
+  "topic": "Two-Digit Operations",
+  "section": "current",
+  "questions": [
+    {
+      "id": "math3_2dig_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "What is 23 + 45?",
+      "options": [
+        "68",
+        "58",
+        "78",
+        "67"
+      ],
+      "correct": "A",
+      "hint": "Add the tens first (20 + 40), then add the ones (3 + 5).",
+      "explanation": "20 + 40 = 60 and 3 + 5 = 8, so 23 + 45 = 68."
+    },
+    {
+      "id": "math3_2dig_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "What is 79 − 34?",
+      "options": [
+        "43",
+        "45",
+        "55",
+        "35"
+      ],
+      "correct": "B",
+      "hint": "Subtract the tens (70 − 30) and the ones (9 − 4).",
+      "explanation": "70 − 30 = 40 and 9 − 4 = 5, so 79 − 34 = 45."
+    },
+    {
+      "id": "math3_2dig_03",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 12 × 4",
+      "options": [
+        "36",
+        "44",
+        "48",
+        "52"
+      ],
+      "correct": "C",
+      "hint": "Split 12 into 10 + 2: multiply both parts by 4.",
+      "explanation": "10 × 4 = 40 and 2 × 4 = 8; 40 + 8 = 48."
+    },
+    {
+      "id": "math3_2dig_04",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 64 ÷ 2",
+      "options": [
+        "22",
+        "34",
+        "30",
+        "32"
+      ],
+      "correct": "D",
+      "hint": "Divide 60 by 2 and 4 by 2.",
+      "explanation": "60 ÷ 2 = 30 and 4 ÷ 2 = 2, so 64 ÷ 2 = 32."
+    },
+    {
+      "id": "math3_2dig_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "What is 51 + 37?",
+      "options": [
+        "88",
+        "86",
+        "98",
+        "78"
+      ],
+      "correct": "A",
+      "hint": "Add 50 + 30 and 1 + 7.",
+      "explanation": "50 + 30 = 80 and 1 + 7 = 8, giving 88."
+    },
+    {
+      "id": "math3_2dig_06",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "What is 86 − 52?",
+      "options": [
+        "24",
+        "34",
+        "44",
+        "38"
+      ],
+      "correct": "B",
+      "hint": "80 − 50 = 30, and 6 − 2 = 4.",
+      "explanation": "86 − 52 = 34."
+    },
+    {
+      "id": "math3_2dig_07",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 21 × 3",
+      "options": [
+        "61",
+        "53",
+        "63",
+        "73"
+      ],
+      "correct": "C",
+      "hint": "Multiply 20 × 3 and add 1 × 3.",
+      "explanation": "20 × 3 = 60 and 1 × 3 = 3, so 21 × 3 = 63."
+    },
+    {
+      "id": "math3_2dig_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 93 ÷ 3",
+      "options": [
+        "30",
+        "33",
+        "13",
+        "31"
+      ],
+      "correct": "D",
+      "hint": "Divide 90 by 3 and 3 by 3.",
+      "explanation": "90 ÷ 3 = 30 and 3 ÷ 3 = 1, so 93 ÷ 3 = 31."
+    },
+    {
+      "id": "math3_2dig_09",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "A basket has 32 red apples and 26 green apples. How many apples are there in total?",
+      "options": [
+        "58",
+        "56",
+        "68",
+        "48"
+      ],
+      "correct": "A",
+      "hint": "Add 32 and 26 together.",
+      "explanation": "32 + 26 = 58 apples in total."
+    },
+    {
+      "id": "math3_2dig_10",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 15 × 2",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "20"
+      ],
+      "correct": "B",
+      "hint": "Doubling 15 means 15 + 15.",
+      "explanation": "15 × 2 = 15 + 15 = 30."
+    },
+    {
+      "id": "math3_2dig_11",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Calculate: 80 ÷ 4",
+      "options": [
+        "40",
+        "10",
+        "20",
+        "24"
+      ],
+      "correct": "C",
+      "hint": "Think: 8 ÷ 4 = 2, then attach the zero.",
+      "explanation": "8 tens ÷ 4 = 2 tens = 20."
+    },
+    {
+      "id": "math3_2dig_12",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Sara had 65 stickers and gave 20 stickers to her friend. How many stickers does she have left?",
+      "options": [
+        "35",
+        "55",
+        "85",
+        "45"
+      ],
+      "correct": "D",
+      "hint": "Subtract 20 from 65.",
+      "explanation": "65 − 20 = 45 stickers left."
+    },
+    {
+      "id": "math3_2dig_13",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "What is 47 + 38?",
+      "options": [
+        "85",
+        "75",
+        "95",
+        "84"
+      ],
+      "correct": "A",
+      "hint": "7 + 8 = 15. Write 5 and carry 1 ten to 40 + 30.",
+      "explanation": "40 + 30 = 70, 7 + 8 = 15, and 70 + 15 = 85."
+    },
+    {
+      "id": "math3_2dig_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "What is 72 − 28?",
+      "options": [
+        "54",
+        "44",
+        "46",
+        "56"
+      ],
+      "correct": "B",
+      "hint": "Borrow 1 ten from 70 so 12 − 8 = 4, then 60 − 20 = 40.",
+      "explanation": "72 − 28 = (60 − 20) + (12 − 8) = 40 + 4 = 44."
+    },
+    {
+      "id": "math3_2dig_15",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Calculate: 16 × 4",
+      "options": [
+        "44",
+        "54",
+        "64",
+        "74"
+      ],
+      "correct": "C",
+      "hint": "Multiply 10 × 4 = 40 and 6 × 4 = 24, then add them.",
+      "explanation": "10 × 4 + 6 × 4 = 40 + 24 = 64."
+    },
+    {
+      "id": "math3_2dig_16",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Calculate: 75 ÷ 5",
+      "options": [
+        "13",
+        "25",
+        "14",
+        "15"
+      ],
+      "correct": "D",
+      "hint": "Split 75 into 50 + 25, and divide each part by 5.",
+      "explanation": "50 ÷ 5 = 10 and 25 ÷ 5 = 5, so 75 ÷ 5 = 15."
+    },
+    {
+      "id": "math3_2dig_17",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "What is 91 − 46?",
+      "options": [
+        "45",
+        "55",
+        "47",
+        "53"
+      ],
+      "correct": "A",
+      "hint": "Regroup 91 into 80 + 11, then subtract 40 + 6.",
+      "explanation": "80 − 40 = 40 and 11 − 6 = 5, so 91 − 46 = 45."
+    },
+    {
+      "id": "math3_2dig_18",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Calculate: 27 × 3",
+      "options": [
+        "61",
+        "81",
+        "71",
+        "91"
+      ],
+      "correct": "B",
+      "hint": "20 × 3 = 60 and 7 × 3 = 21.",
+      "explanation": "60 + 21 = 81."
+    },
+    {
+      "id": "math3_2dig_19",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Calculate: 84 ÷ 6",
+      "options": [
+        "12",
+        "16",
+        "14",
+        "13"
+      ],
+      "correct": "C",
+      "hint": "Split 84 into 60 + 24 and divide both by 6.",
+      "explanation": "60 ÷ 6 = 10 and 24 ÷ 6 = 4, so 84 ÷ 6 = 14."
+    },
+    {
+      "id": "math3_2dig_20",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Find the missing number:  ___ + 29 = 64",
+      "options": [
+        "45",
+        "33",
+        "43",
+        "35"
+      ],
+      "correct": "D",
+      "hint": "Subtract 29 from 64 to find the missing addend.",
+      "explanation": "64 − 29 = 35 (check: 35 + 29 = 64)."
+    },
+    {
+      "id": "math3_2dig_21",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Find the missing number:  83 − ___ = 47",
+      "options": [
+        "36",
+        "46",
+        "34",
+        "44"
+      ],
+      "correct": "A",
+      "hint": "Subtract 47 from 83.",
+      "explanation": "83 − 47 = 36 (check: 83 − 36 = 47)."
+    },
+    {
+      "id": "math3_2dig_22",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "There are 18 pencils in each box. How many pencils are in 5 boxes?",
+      "options": [
+        "80",
+        "90",
+        "85",
+        "95"
+      ],
+      "correct": "B",
+      "hint": "Multiply 18 × 5 (10 × 5 + 8 × 5).",
+      "explanation": "10 × 5 = 50 and 8 × 5 = 40; 50 + 40 = 90 pencils."
+    },
+    {
+      "id": "math3_2dig_23",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "96 candies are shared equally among 8 children. How many candies does each child get?",
+      "options": [
+        "11",
+        "14",
+        "12",
+        "13"
+      ],
+      "correct": "C",
+      "hint": "Split 96 into 80 + 16, then divide by 8.",
+      "explanation": "80 ÷ 8 = 10 and 16 ÷ 8 = 2, so 96 ÷ 8 = 12 candies."
+    },
+    {
+      "id": "math3_2dig_24",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Which expression has the LARGEST value?",
+      "options": [
+        "48 + 27",
+        "92 − 19",
+        "19 × 4",
+        "85 − 12"
+      ],
+      "correct": "C",
+      "hint": "Calculate each one: 48+27, 92−19, 19×4, and 85−12.",
+      "explanation": "48 + 27 = 75, 92 − 19 = 73, 19 × 4 = 76, and 85 − 12 = 73. The largest is 19 × 4 = 76."
+    },
+    {
+      "id": "math3_2dig_25",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Calculate:  36 + 14 × 3",
+      "options": [
+        "78",
+        "150",
+        "68",
+        "82"
+      ],
+      "correct": "A",
+      "hint": "Remember order of operations: multiply 14 × 3 BEFORE adding 36.",
+      "explanation": "First multiply: 14 × 3 = 42. Then add: 36 + 42 = 78."
+    },
+    {
+      "id": "math3_2dig_26",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Calculate:  (82 − 34) ÷ 4",
+      "options": [
+        "14",
+        "12",
+        "16",
+        "11"
+      ],
+      "correct": "B",
+      "hint": "Solve the subtraction inside the parentheses first.",
+      "explanation": "82 − 34 = 48, and 48 ÷ 4 = 12."
+    },
+    {
+      "id": "math3_2dig_27",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Calculate:  95 − 72 ÷ 6",
+      "options": [
+        "4",
+        "81",
+        "83",
+        "73"
+      ],
+      "correct": "C",
+      "hint": "Do the division 72 ÷ 6 first, then subtract the result from 95.",
+      "explanation": "72 ÷ 6 = 12, and 95 − 12 = 83."
+    },
+    {
+      "id": "math3_2dig_28",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Amir had 80 sum. He bought 3 notebooks for 16 sum each. How much money does he have left?",
+      "options": [
+        "48 sum",
+        "28 sum",
+        "36 sum",
+        "32 sum"
+      ],
+      "correct": "D",
+      "hint": "First find the total cost of 3 notebooks (3 × 16), then subtract from 80.",
+      "explanation": "3 × 16 = 48 sum spent. Money left = 80 − 48 = 32 sum."
+    },
+    {
+      "id": "math3_2dig_29",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "A teacher has 38 red markers and 46 blue markers. She puts them equally into 7 cups. How many markers are in each cup?",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "correct": "A",
+      "hint": "First add 38 + 46 to get all markers, then divide by 7.",
+      "explanation": "Total markers = 38 + 46 = 84. Markers per cup = 84 ÷ 7 = 12."
+    },
+    {
+      "id": "math3_2dig_30",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Find the missing number:  ___ × 4 + 19 = 91",
+      "options": [
+        "16",
+        "18",
+        "19",
+        "22"
+      ],
+      "correct": "B",
+      "hint": "First subtract 19 from 91, then divide the result by 4.",
+      "explanation": "91 − 19 = 72, and 72 ÷ 4 = 18 (check: 18 × 4 + 19 = 72 + 19 = 91)."
+    }
+  ]
+}

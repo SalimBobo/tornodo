@@ -1,0 +1,460 @@
+{
+  "format": "tornado-questions",
+  "title": "Matematika: Ikki xonali sonlar ustida amallar (3-sinf)",
+  "subject": "Matematika",
+  "grade": "3",
+  "topic": "Ikki xonali sonlar ustida amallar",
+  "section": "current",
+  "questions": [
+    {
+      "id": "uz_math3_2dig_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "23 + 45 yig‘indini toping.",
+      "options": [
+        "68",
+        "58",
+        "78",
+        "67"
+      ],
+      "correct": "A",
+      "hint": "Avval o‘nliklarni (20 + 40), keyin birliklarni (3 + 5) qo‘shing.",
+      "explanation": "20 + 40 = 60 va 3 + 5 = 8, demak 23 + 45 = 68."
+    },
+    {
+      "id": "uz_math3_2dig_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "79 − 34 ayirmani toping.",
+      "options": [
+        "43",
+        "45",
+        "55",
+        "35"
+      ],
+      "correct": "B",
+      "hint": "O‘nliklardan o‘nliklarni (70 − 30), birliklardan birliklarni (9 − 4) ayiring.",
+      "explanation": "70 − 30 = 40 va 9 − 4 = 5, demak 79 − 34 = 45."
+    },
+    {
+      "id": "uz_math3_2dig_03",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 12 × 4",
+      "options": [
+        "36",
+        "44",
+        "48",
+        "52"
+      ],
+      "correct": "C",
+      "hint": "12 sonini 10 + 2 ko‘rinishida yozib, har ikki qismini 4 ga ko‘paytiring.",
+      "explanation": "10 × 4 = 40 va 2 × 4 = 8; 40 + 8 = 48."
+    },
+    {
+      "id": "uz_math3_2dig_04",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 64 ÷ 2",
+      "options": [
+        "22",
+        "34",
+        "30",
+        "32"
+      ],
+      "correct": "D",
+      "hint": "60 ni 2 ga va 4 ni 2 ga bo‘ling.",
+      "explanation": "60 ÷ 2 = 30 va 4 ÷ 2 = 2, demak 64 ÷ 2 = 32."
+    },
+    {
+      "id": "uz_math3_2dig_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "51 + 37 yig‘indini hisoblang.",
+      "options": [
+        "88",
+        "86",
+        "98",
+        "78"
+      ],
+      "correct": "A",
+      "hint": "50 + 30 va 1 + 7 ni alohida qo‘shing.",
+      "explanation": "50 + 30 = 80 va 1 + 7 = 8, natija 88."
+    },
+    {
+      "id": "uz_math3_2dig_06",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "86 − 52 ayirmani hisoblang.",
+      "options": [
+        "24",
+        "34",
+        "44",
+        "38"
+      ],
+      "correct": "B",
+      "hint": "80 − 50 = 30 va 6 − 2 = 4.",
+      "explanation": "86 − 52 = 34."
+    },
+    {
+      "id": "uz_math3_2dig_07",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 21 × 3",
+      "options": [
+        "61",
+        "53",
+        "63",
+        "73"
+      ],
+      "correct": "C",
+      "hint": "20 × 3 ga 1 × 3 ni qo‘shing.",
+      "explanation": "20 × 3 = 60 va 1 × 3 = 3, demak 21 × 3 = 63."
+    },
+    {
+      "id": "uz_math3_2dig_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 93 ÷ 3",
+      "options": [
+        "30",
+        "33",
+        "13",
+        "31"
+      ],
+      "correct": "D",
+      "hint": "90 ni 3 ga va 3 ni 3 ga bo‘ling.",
+      "explanation": "90 ÷ 3 = 30 va 3 ÷ 3 = 1, demak 93 ÷ 3 = 31."
+    },
+    {
+      "id": "uz_math3_2dig_09",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Savatda 32 ta qizil va 26 ta yashil olma bor. Savatda jami nechta olma bor?",
+      "options": [
+        "58",
+        "56",
+        "68",
+        "48"
+      ],
+      "correct": "A",
+      "hint": "32 va 26 sonlarini qo‘shing.",
+      "explanation": "32 + 26 = 58 ta olma bor."
+    },
+    {
+      "id": "uz_math3_2dig_10",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 15 × 2",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "20"
+      ],
+      "correct": "B",
+      "hint": "15 ni ikkilantirish — bu 15 + 15 demakdir.",
+      "explanation": "15 × 2 = 15 + 15 = 30."
+    },
+    {
+      "id": "uz_math3_2dig_11",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Hisoblang: 80 ÷ 4",
+      "options": [
+        "40",
+        "10",
+        "20",
+        "24"
+      ],
+      "correct": "C",
+      "hint": "8 ÷ 4 = 2 ekanligidan foydalaning.",
+      "explanation": "8 o‘nlik ÷ 4 = 2 o‘nlik = 20."
+    },
+    {
+      "id": "uz_math3_2dig_12",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Sarada 65 ta stiker bor edi. U 20 tasini dugonasiga berdi. Sarada nechta stiker qoldi?",
+      "options": [
+        "35",
+        "55",
+        "85",
+        "45"
+      ],
+      "correct": "D",
+      "hint": "65 dan 20 ni ayiring.",
+      "explanation": "65 − 20 = 45 ta stiker qoldi."
+    },
+    {
+      "id": "uz_math3_2dig_13",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "47 + 38 yig‘indini toping.",
+      "options": [
+        "85",
+        "75",
+        "95",
+        "84"
+      ],
+      "correct": "A",
+      "hint": "7 + 8 = 15. 5 ni yozib, 1 o‘nlikni 40 + 30 ga qo‘shing.",
+      "explanation": "40 + 30 = 70, 7 + 8 = 15, jami 70 + 15 = 85."
+    },
+    {
+      "id": "uz_math3_2dig_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "72 − 28 ayirmani toping.",
+      "options": [
+        "54",
+        "44",
+        "46",
+        "56"
+      ],
+      "correct": "B",
+      "hint": "70 dan 1 o‘nlik qarz oling: 12 − 8 = 4, keyin 60 − 20 = 40.",
+      "explanation": "72 − 28 = (60 − 20) + (12 − 8) = 40 + 4 = 44."
+    },
+    {
+      "id": "uz_math3_2dig_15",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Hisoblang: 16 × 4",
+      "options": [
+        "44",
+        "54",
+        "64",
+        "74"
+      ],
+      "correct": "C",
+      "hint": "10 × 4 = 40 va 6 × 4 = 24 natijalarini qo‘shing.",
+      "explanation": "10 × 4 + 6 × 4 = 40 + 24 = 64."
+    },
+    {
+      "id": "uz_math3_2dig_16",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Hisoblang: 75 ÷ 5",
+      "options": [
+        "13",
+        "25",
+        "14",
+        "15"
+      ],
+      "correct": "D",
+      "hint": "75 ni 50 + 25 ko‘rinishida ajratib, har birini 5 ga bo‘ling.",
+      "explanation": "50 ÷ 5 = 10 va 25 ÷ 5 = 5, demak 75 ÷ 5 = 15."
+    },
+    {
+      "id": "uz_math3_2dig_17",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "91 − 46 ayirmani toping.",
+      "options": [
+        "45",
+        "55",
+        "47",
+        "53"
+      ],
+      "correct": "A",
+      "hint": "91 ni 80 + 11 ko‘rinishida yozib, 40 + 6 ni ayiring.",
+      "explanation": "80 − 40 = 40 va 11 − 6 = 5, demak 91 − 46 = 45."
+    },
+    {
+      "id": "uz_math3_2dig_18",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Hisoblang: 27 × 3",
+      "options": [
+        "61",
+        "81",
+        "71",
+        "91"
+      ],
+      "correct": "B",
+      "hint": "20 × 3 = 60 va 7 × 3 = 21.",
+      "explanation": "60 + 21 = 81."
+    },
+    {
+      "id": "uz_math3_2dig_19",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Hisoblang: 84 ÷ 6",
+      "options": [
+        "12",
+        "16",
+        "14",
+        "13"
+      ],
+      "correct": "C",
+      "hint": "84 ni 60 + 24 ko‘rinishida ajratib, 6 ga bo‘ling.",
+      "explanation": "60 ÷ 6 = 10 va 24 ÷ 6 = 4, demak 84 ÷ 6 = 14."
+    },
+    {
+      "id": "uz_math3_2dig_20",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Noma’lum sonni toping:  ___ + 29 = 64",
+      "options": [
+        "45",
+        "33",
+        "43",
+        "35"
+      ],
+      "correct": "D",
+      "hint": "Noma’lum qo‘shiluvchini topish uchun 64 dan 29 ni ayiring.",
+      "explanation": "64 − 29 = 35 (tekshirish: 35 + 29 = 64)."
+    },
+    {
+      "id": "uz_math3_2dig_21",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Noma’lum sonni toping:  83 − ___ = 47",
+      "options": [
+        "36",
+        "46",
+        "34",
+        "44"
+      ],
+      "correct": "A",
+      "hint": "Noma’lum ayriluvchini topish uchun 83 dan 47 ni ayiring.",
+      "explanation": "83 − 47 = 36 (tekshirish: 83 − 36 = 47)."
+    },
+    {
+      "id": "uz_math3_2dig_22",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Har bir qutida 18 tadan qalam bor. 5 ta qutida jami nechta qalam bor?",
+      "options": [
+        "80",
+        "90",
+        "85",
+        "95"
+      ],
+      "correct": "B",
+      "hint": "18 × 5 ni hisoblang (10 × 5 + 8 × 5).",
+      "explanation": "10 × 5 = 50 va 8 × 5 = 40; 50 + 40 = 90 ta qalam."
+    },
+    {
+      "id": "uz_math3_2dig_23",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "96 ta konfet 8 ta bolaga teng taqsimlab berildi. Har bir bolaga nechtadan konfet tegdi?",
+      "options": [
+        "11",
+        "14",
+        "12",
+        "13"
+      ],
+      "correct": "C",
+      "hint": "96 ni 80 + 16 ga ajratib, 8 ga bo‘ling.",
+      "explanation": "80 ÷ 8 = 10 va 16 ÷ 8 = 2, demak 96 ÷ 8 = 12 ta konfet."
+    },
+    {
+      "id": "uz_math3_2dig_24",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Qaysi ifodaning qiymati ENG KATTA?",
+      "options": [
+        "48 + 27",
+        "92 − 19",
+        "19 × 4",
+        "85 − 12"
+      ],
+      "correct": "C",
+      "hint": "Har bir ifodani alohida hisoblab, natijalarni taqqoslang.",
+      "explanation": "48 + 27 = 75, 92 − 19 = 73, 19 × 4 = 76 va 85 − 12 = 73. Eng kattasi: 19 × 4 = 76."
+    },
+    {
+      "id": "uz_math3_2dig_25",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Hisoblang:  36 + 14 × 3",
+      "options": [
+        "78",
+        "150",
+        "68",
+        "82"
+      ],
+      "correct": "A",
+      "hint": "Amallar tartibini eslang: avval ko‘paytirish (14 × 3), keyin qo‘shish bajariladi.",
+      "explanation": "Avval ko‘paytiramiz: 14 × 3 = 42. Keyin qo‘shamiz: 36 + 42 = 78."
+    },
+    {
+      "id": "uz_math3_2dig_26",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Hisoblang:  (82 − 34) ÷ 4",
+      "options": [
+        "14",
+        "12",
+        "16",
+        "11"
+      ],
+      "correct": "B",
+      "hint": "Avval qavs ichidagi ayirmani bajaring.",
+      "explanation": "82 − 34 = 48 va 48 ÷ 4 = 12."
+    },
+    {
+      "id": "uz_math3_2dig_27",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Hisoblang:  95 − 72 ÷ 6",
+      "options": [
+        "4",
+        "81",
+        "83",
+        "73"
+      ],
+      "correct": "C",
+      "hint": "Avval 72 ÷ 6 bo‘lish amalini bajaring, so‘ng natijani 95 dan ayiring.",
+      "explanation": "72 ÷ 6 = 12 va 95 − 12 = 83."
+    },
+    {
+      "id": "uz_math3_2dig_28",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Amirda 80 ming so‘m pul bor edi. U har biri 16 ming so‘mdan 3 ta daftar sotib oldi. Amirda necha ming so‘m pul qoldi?",
+      "options": [
+        "48 ming so‘m",
+        "28 ming so‘m",
+        "36 ming so‘m",
+        "32 ming so‘m"
+      ],
+      "correct": "D",
+      "hint": "Avval 3 ta daftar narxini (3 × 16) toping, keyin 80 dan ayiring.",
+      "explanation": "3 × 16 = 48 ming so‘m sarflandi. Qolgan pul: 80 − 48 = 32 ming so‘m."
+    },
+    {
+      "id": "uz_math3_2dig_29",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "O‘qituvchida 38 ta qizil va 46 ta ko‘k marker bor. U barcha markerlarni 7 ta stakan­ga teng taqsimladi. Har bir stakanda nechtadan marker bor?",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "correct": "A",
+      "hint": "Avval jami markerlar sonini (38 + 46) toping, keyin 7 ga bo‘ling.",
+      "explanation": "Jami markerlar: 38 + 46 = 84 ta. Har bir stakanda: 84 ÷ 7 = 12 tadan."
+    },
+    {
+      "id": "uz_math3_2dig_30",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Noma’lum sonni toping:  ___ × 4 + 19 = 91",
+      "options": [
+        "16",
+        "18",
+        "19",
+        "22"
+      ],
+      "correct": "B",
+      "hint": "Avval 91 dan 19 ni ayiring, so‘ng hosil bo‘lgan sonni 4 ga bo‘ling.",
+      "explanation": "91 − 19 = 72 va 72 ÷ 4 = 18 (tekshirish: 18 × 4 + 19 = 72 + 19 = 91)."
+    }
+  ]
+}

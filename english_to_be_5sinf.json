@@ -1,0 +1,460 @@
+{
+  "format": "tornado-questions",
+  "title": "English: Verb 'To be' (5-sinf)",
+  "subject": "English",
+  "grade": "5",
+  "topic": "To be",
+  "section": "current",
+  "questions": [
+    {
+      "id": "eng5_tobe_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "I ___ a 5th-grade student.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correct": "A",
+      "hint": "With the pronoun 'I', we always use one special form of 'to be'.",
+      "explanation": "With 'I', we always use 'am': I am a 5th-grade student."
+    },
+    {
+      "id": "eng5_tobe_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "She ___ my best friend at school.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "aren't"
+      ],
+      "correct": "B",
+      "hint": "'She' refers to one girl (singular).",
+      "explanation": "For singular pronouns (he, she, it), we use 'is': She is my best friend."
+    },
+    {
+      "id": "eng5_tobe_03",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "They ___ in the classroom right now.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "isn't"
+      ],
+      "correct": "C",
+      "hint": "'They' refers to more than one person (plural).",
+      "explanation": "For plural pronouns (we, you, they), we use 'are': They are in the classroom."
+    },
+    {
+      "id": "eng5_tobe_04",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "We ___ ready for the English lesson.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "correct": "D",
+      "hint": "'We' means 'you and I' (plural).",
+      "explanation": "With 'we', we use 'are': We are ready for the English lesson."
+    },
+    {
+      "id": "eng5_tobe_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "It ___ a sunny day today.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "were"
+      ],
+      "correct": "A",
+      "hint": "'It' is singular.",
+      "explanation": "With 'it', we use 'is': It is a sunny day today."
+    },
+    {
+      "id": "eng5_tobe_06",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "You ___ very good at mathematics!",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "correct": "B",
+      "hint": "'You' always takes the plural form of 'to be'.",
+      "explanation": "With 'you' (singular or plural), we always use 'are': You are very good at mathematics!"
+    },
+    {
+      "id": "eng5_tobe_07",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "He ___ eleven years old.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "aren't"
+      ],
+      "correct": "C",
+      "hint": "'He' refers to one boy.",
+      "explanation": "With 'he', we use 'is': He is eleven years old."
+    },
+    {
+      "id": "eng5_tobe_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "My book ___ on the desk.",
+      "options": [
+        "are",
+        "am",
+        "aren't",
+        "is"
+      ],
+      "correct": "D",
+      "hint": "'My book' is one thing (it).",
+      "explanation": "'My book' is singular (= it), so we use 'is': My book is on the desk."
+    },
+    {
+      "id": "eng5_tobe_09",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "The apples ___ red and sweet.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "isn't"
+      ],
+      "correct": "A",
+      "hint": "Notice the '-s' at the end of 'apples' (more than one).",
+      "explanation": "'The apples' is plural (= they), so we use 'are': The apples are red and sweet."
+    },
+    {
+      "id": "eng5_tobe_10",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "I ___ tired. I feel great!",
+      "options": [
+        "isn't",
+        "am not",
+        "aren't",
+        "not is"
+      ],
+      "correct": "B",
+      "hint": "How do we make 'I am' negative?",
+      "explanation": "The negative form of 'I am' is 'I am not' (or 'I'm not')."
+    },
+    {
+      "id": "eng5_tobe_11",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "___ you from Samarkand?",
+      "options": [
+        "Is",
+        "Am",
+        "Are",
+        "Be"
+      ],
+      "correct": "C",
+      "hint": "Put the 'to be' verb for 'you' at the start of the question.",
+      "explanation": "Questions with 'you' begin with 'Are': Are you from Samarkand?"
+    },
+    {
+      "id": "eng5_tobe_12",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "___ she your English teacher?",
+      "options": [
+        "Are",
+        "Am",
+        "Be",
+        "Is"
+      ],
+      "correct": "D",
+      "hint": "Put the 'to be' verb for 'she' at the start of the question.",
+      "explanation": "Questions with 'she' begin with 'Is': Is she your English teacher?"
+    },
+    {
+      "id": "eng5_tobe_13",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Ali and Bekzod ___ in the school football team.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "isn't"
+      ],
+      "correct": "A",
+      "hint": "Ali and Bekzod = two people (= they).",
+      "explanation": "'Ali and Bekzod' is a plural subject (= they), so we use 'are'."
+    },
+    {
+      "id": "eng5_tobe_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "My parents ___ at work in the morning.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "isn't"
+      ],
+      "correct": "B",
+      "hint": "'Parents' means mother and father (two people).",
+      "explanation": "'My parents' is plural (= they), so we use 'are'."
+    },
+    {
+      "id": "eng5_tobe_15",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "— Is your brother at home?\n— No, he ___.",
+      "options": [
+        "aren't",
+        "am not",
+        "isn't",
+        "is"
+      ],
+      "correct": "C",
+      "hint": "Match 'he' with a negative short answer.",
+      "explanation": "The negative short answer for 'Is he...?' is 'No, he isn't.'"
+    },
+    {
+      "id": "eng5_tobe_16",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "— Are those your pencils?\n— Yes, they ___.",
+      "options": [
+        "is",
+        "aren't",
+        "am",
+        "are"
+      ],
+      "correct": "D",
+      "hint": "In positive short answers, we do not use contractions.",
+      "explanation": "The positive short answer for 'Are they...?' is 'Yes, they are.'"
+    },
+    {
+      "id": "eng5_tobe_17",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "This exercise ___ difficult; it is very easy!",
+      "options": [
+        "isn't",
+        "aren't",
+        "am not",
+        "not"
+      ],
+      "correct": "A",
+      "hint": "The second part says 'it is very easy', so the first part must be negative.",
+      "explanation": "'This exercise' is singular (= it), and the meaning is negative: 'isn't'."
+    },
+    {
+      "id": "eng5_tobe_18",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "My sister and I ___ in the same school.",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "isn't"
+      ],
+      "correct": "B",
+      "hint": "'My sister and I' = 'we'.",
+      "explanation": "'My sister and I' equals 'we', so we use 'are'."
+    },
+    {
+      "id": "eng5_tobe_19",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "— Am I late for class?\n— No, you ___.",
+      "options": [
+        "isn't",
+        "am not",
+        "aren't",
+        "are"
+      ],
+      "correct": "C",
+      "hint": "When someone asks 'Am I...?', the reply uses 'you'.",
+      "explanation": "The negative short answer to 'Am I...?' is 'No, you aren't.'"
+    },
+    {
+      "id": "eng5_tobe_20",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Where ___ your schoolbag?",
+      "options": [
+        "are",
+        "am",
+        "be",
+        "is"
+      ],
+      "correct": "D",
+      "hint": "Look at the noun after the blank: 'your schoolbag' (one bag).",
+      "explanation": "'Your schoolbag' is singular (= it), so we ask: 'Where is your schoolbag?'"
+    },
+    {
+      "id": "eng5_tobe_21",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "What color ___ your new shoes?",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "isn't"
+      ],
+      "correct": "A",
+      "hint": "'Shoes' is plural (a pair of two shoes).",
+      "explanation": "'Your new shoes' is plural (= they), so we ask: 'What color are your new shoes?'"
+    },
+    {
+      "id": "eng5_tobe_22",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Our English teacher ___ from Uzbekistan.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "aren't"
+      ],
+      "correct": "B",
+      "hint": "'Our English teacher' is one person.",
+      "explanation": "'Our English teacher' is singular (he/she), so we use 'is'."
+    },
+    {
+      "id": "eng5_tobe_23",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "The children ___ playing in the schoolyard.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "isn't"
+      ],
+      "correct": "C",
+      "hint": "'Children' is the irregular plural of 'child'.",
+      "explanation": "'Children' is plural (= they), so we use 'are': The children are playing..."
+    },
+    {
+      "id": "eng5_tobe_24",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Which short form (contraction) is written correctly?",
+      "options": [
+        "They's happy.",
+        "I's ready.",
+        "We'm students.",
+        "She's clever."
+      ],
+      "correct": "D",
+      "hint": "'She is' shortens to 'She's'.",
+      "explanation": "'She is' contracts to 'She's'. ('They're', 'I'm', and 'We're' are the other correct forms.)"
+    },
+    {
+      "id": "eng5_tobe_25",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Choose the grammatically CORRECT sentence:",
+      "options": [
+        "My friends are very kind.",
+        "My friends is very kind.",
+        "My friends am very kind.",
+        "My friend are very kind."
+      ],
+      "correct": "A",
+      "hint": "Check if the subject ('friend' vs 'friends') matches the verb ('is' vs 'are').",
+      "explanation": "'My friends' is plural, so it must take 'are': My friends are very kind."
+    },
+    {
+      "id": "eng5_tobe_26",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "There ___ twenty-five students in our 5th-grade class.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "isn't"
+      ],
+      "correct": "B",
+      "hint": "Look at 'twenty-five students' (plural) after the blank.",
+      "explanation": "With plural nouns ('twenty-five students'), we use 'There are'."
+    },
+    {
+      "id": "eng5_tobe_27",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Everyone in my class ___ friendly and helpful.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "aren't"
+      ],
+      "correct": "C",
+      "hint": "Words like 'everyone' and 'everybody' take a singular verb in English.",
+      "explanation": "'Everyone' is grammatically singular, so we use 'is': Everyone in my class is friendly."
+    },
+    {
+      "id": "eng5_tobe_28",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Find the sentence that has a MISTAKE:",
+      "options": [
+        "Are you and Sara cousins?",
+        "Yes, I am.",
+        "The cat isn't hungry.",
+        "He and his brother is tall."
+      ],
+      "correct": "D",
+      "hint": "Look closely at the sentence with two people joined by 'and'.",
+      "explanation": "'He and his brother' is plural (= they), so it should be 'are tall', not 'is tall'."
+    },
+    {
+      "id": "eng5_tobe_29",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "— Is there a whiteboard in your classroom?\n— Yes, ___.",
+      "options": [
+        "there is",
+        "it is",
+        "there are",
+        "is there"
+      ],
+      "correct": "A",
+      "hint": "Questions starting with 'Is there...?' are answered with 'there is'.",
+      "explanation": "We keep 'there' in the short answer: 'Yes, there is.'"
+    },
+    {
+      "id": "eng5_tobe_30",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "How old ___ your little sister, and how old ___ you?",
+      "options": [
+        "are / is",
+        "is / are",
+        "am / are",
+        "is / am"
+      ],
+      "correct": "B",
+      "hint": "'Your little sister' = she; second subject = 'you'.",
+      "explanation": "'Your little sister' is singular ('is'), and 'you' takes 'are': How old is your little sister, and how old are you?"
+    }
+  ]
+}
