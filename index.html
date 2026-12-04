@@ -1028,6 +1028,84 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   -webkit-mask: none; mask: none;
 }
 
+/* ---------- Release 1.4: shared bank, subjects & topics ---------- */
+.share-note { margin: 0 0 .8rem; padding: .6rem .9rem; border-radius: 14px; background: #fff7e3; border: 2px solid var(--gold); font-weight: 600; }
+.share-note.on { background: #e8f6f6; border-color: var(--turq); color: #0d5f5f; }
+.chip-shared { background: #e8f6f6; color: #0d5f5f; }
+.chip-subject { background: #eef2fb; color: var(--accent); }
+.subj-manager { display: flex; flex-direction: column; gap: .8rem; }
+.subj-manager > .btn { align-self: flex-start; }
+.subj-card { border: 2px solid var(--line); border-radius: 16px; padding: .7rem .9rem; background: var(--surface); }
+.subj-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .4rem; }
+.subj-head strong { font-size: 1.15rem; margin-right: auto; }
+.topic-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; padding: .45rem 0; border-top: 1px dashed var(--line); }
+.topic-name { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.topic-actions { display: flex; gap: .3rem; }
+.step-group .field-label { font-weight: 800; }
+/* Release 1.5: teachers, grades, classify row */
+.classify-row { background: #eef2fb; border-radius: 14px; padding: .6rem .7rem; }
+.chip-author { background: #fff1e6; color: var(--terra); }
+.grade-block { margin: .3rem 0 .5rem .2rem; padding-left: .7rem; border-left: 3px solid var(--line); }
+.grade-head { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; padding: .35rem 0; }
+.grade-head .topic-actions { margin-left: auto; }
+.sync-login { flex-wrap: wrap; }
+.sync-login .input { flex: 1 1 200px; min-width: 0; }
+.who-am-i { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: 1.1rem; }
+.teachers { display: flex; flex-direction: column; gap: .7rem; }
+.teacher-add { display: flex; flex-direction: column; gap: .5rem; }
+.teacher-add > .btn { align-self: flex-start; }
+.pass-row { display: flex; gap: .4rem; }
+.pass-row .input { flex: 1; min-width: 0; font-family: ui-monospace, Consolas, monospace; }
+.teacher-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; padding: .6rem .8rem; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); }
+.teacher-row.me { border-color: var(--gold); background: #fff7e3; }
+.teacher-main { flex: 1 1 240px; min-width: 0; overflow-wrap: anywhere; }
+.teacher-actions { display: flex; flex-wrap: wrap; gap: .3rem; }
+.cred { background: #1d2742; color: #fff; padding: .9rem 1rem; border-radius: 12px; font-size: 1.1rem; white-space: pre-wrap; user-select: all; }
+
+/* ---- 1.6 compact Subject / Grade / Topic pickers ---- */
+.picker { position: relative; margin-bottom: .8rem; }
+.picker .picker-group { margin-bottom: 0; flex-wrap: nowrap; }
+.picker-btn {
+  flex: 1 1 auto; min-width: 0; max-width: 32rem; min-height: 48px; display: flex; align-items: center; gap: .6em;
+  padding: .3em .6em .3em 1em; border: 2px solid var(--line); border-radius: 12px; background: #fff;
+  font: inherit; font-weight: 600; color: var(--ink); cursor: pointer; text-align: left;
+}
+.picker-btn.has { border-color: var(--accent); color: var(--accent); }
+.picker-btn:focus-visible { outline: 3px solid rgba(30, 91, 216, .35); outline-offset: 2px; }
+.picker-value { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.picker-caret { font-size: 1.1em; transition: transform .15s; }
+.picker.open .picker-caret { transform: rotate(180deg); }
+.picker-panel {
+  display: none; position: absolute; z-index: 30; top: calc(100% + 4px); right: 0; left: calc(7em + .45em);
+  max-width: 32rem; background: #fff; border: 2px solid var(--accent); border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(20, 30, 60, .18); padding: .5rem;
+}
+.picker.open .picker-panel { display: block; }
+.picker-search { min-height: 42px; margin-bottom: .4rem; }
+.picker-list { max-height: min(320px, 50vh); overflow-y: auto; overscroll-behavior: contain; }
+.picker-row {
+  display: flex; align-items: center; gap: .6em; width: 100%; min-height: 42px; padding: .35em .5em;
+  border: 0; border-radius: 8px; background: none; font: inherit; color: var(--ink); cursor: pointer; text-align: left;
+}
+.picker-row:hover, .picker-row:focus-visible { background: rgba(30, 91, 216, .08); outline: none; }
+.picker-row.on { font-weight: 700; color: var(--accent); }
+.picker-row[hidden] { display: none; }
+.picker-all { border-bottom: 1px solid var(--line); border-radius: 8px 8px 0 0; }
+.picker-check {
+  flex: 0 0 1.4em; height: 1.4em; display: inline-flex; align-items: center; justify-content: center;
+  border: 2px solid var(--line); border-radius: 6px; font-size: .85em; color: #fff;
+}
+.picker-row.on .picker-check { background: var(--accent); border-color: var(--accent); }
+.picker-label { flex: 1; min-width: 0; }
+.picker-count { color: var(--muted, #6b7489); font-size: .85em; font-weight: 600; background: #f1f4fa; border-radius: 999px; padding: .05em .55em; }
+.picker-foot { display: flex; align-items: center; justify-content: space-between; gap: .5em; padding-top: .4rem; margin-top: .3rem; border-top: 1px solid var(--line); }
+.picker-empty { padding: .5em; }
+@media (max-width: 700px) {
+  .picker .picker-group { flex-wrap: wrap; }
+  .picker-btn { flex-basis: 100%; max-width: none; }
+  .picker-panel { left: 0; max-width: none; }
+}
+
 </style>
 </head>
 <body>
@@ -1562,7 +1640,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         mathMasterHelp: 'teacher',
         sourceChoice: false,
         botLevel: solo ? (BOT_LEVELS[opts.botLevel] ? opts.botLevel : 'medium') : null,
-        questionFilter: { topics: [], grades: (opts.grades || []).slice(), difficulties: [], includeBuiltin: true, includeTeacher: true }
+        questionFilter: { subjects: (opts.subjects || []).slice(), topics: (opts.topics || []).slice(), grades: (opts.grades || []).slice(), difficulties: (opts.difficulties || []).slice(), includeBuiltin: true, includeTeacher: true }
       }
     }, ctx);
     if (solo) game.teams[1].bot = true;
@@ -2259,7 +2337,71 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     'Read the question again slowly and write down what is given.': 'Savolni yana bir bor sekin o‘qing va nima berilganini yozib oling.',
     'Exit without saving': 'Saqlamasdan chiqish',
     'This game will be deleted and will not appear in Saved games.': 'Bu o‘yin o‘chiriladi va «Saqlangan o‘yinlar»da ko‘rinmaydi.',
-    'Math Master can help you once. A correct answer earns one line.': 'Matematika ustasi bir marta yordam beradi. To‘g‘ri javob bitta chiziq beradi.'
+    'Math Master can help you once. A correct answer earns one line.': 'Matematika ustasi bir marta yordam beradi. To‘g‘ri javob bitta chiziq beradi.',
+    'Mathematics': 'Matematika',
+    'Subject': 'Fan',
+    'e.g. Physics': 'masalan, Fizika',
+    'Shared bank': 'Umumiy baza',
+    'Subjects & topics': 'Fanlar va mavzular',
+    'All subjects': 'Barcha fanlar',
+    'You are signed in as the teacher: questions you add, import, edit or delete here are saved in the shared bank — everyone who opens Tornado sees them.': 'Siz o‘qituvchi sifatida kirgansiz: bu yerda qo‘shgan, import qilgan, tahrirlagan yoki o‘chirgan savollaringiz umumiy bazaga saqlanadi — Tornadoni ochgan hamma ularni ko‘radi.',
+    'Questions you add are saved only on this device. Teacher: sign in to cloud sync (Backup → Cloud sync) to share them with everyone.': 'Siz qo‘shgan savollar faqat shu qurilmada saqlanadi. O‘qituvchi: hammaga ko‘rinishi uchun bulutli sinxronlashga kiring (Zaxira → Bulutli sinxronlash).',
+    'A new subject or topic appears as soon as you save a question with it. Renaming or deleting here changes only your own questions (built-in questions stay).': 'Yangi fan yoki mavzu unga savol saqlashingiz bilan paydo bo‘ladi. Bu yerda nomini o‘zgartirish yoki o‘chirish faqat o‘zingizning savollaringizga ta’sir qiladi (tayyor savollar qoladi).',
+    'Rename subject': 'Fan nomini o‘zgartirish',
+    'Rename': 'Nomini o‘zgartirish',
+    'Delete subject': 'Fanni o‘chirish',
+    'Delete your {n} questions in “{s}”? This cannot be undone.': '«{s}» dagi {n} ta savolingiz o‘chirilsinmi? Buni qaytarib bo‘lmaydi.',
+    'Add a question to this topic': 'Shu mavzuga savol qo‘shish',
+    'Rename topic': 'Mavzu nomini o‘zgartirish',
+    'Delete topic': 'Mavzuni o‘chirish',
+    '{n} questions to play with.': 'O‘ynash uchun {n} ta savol bor.',
+    'No questions for this choice yet.': 'Bu tanlov uchun hali savol yo‘q.',
+    'Main teacher': 'Asosiy o‘qituvchi',
+    'Administrator': 'Administrator',
+    'Teachers': 'O‘qituvchilar',
+    'Login (empty for the main teacher)': 'Login (asosiy o‘qituvchi bo‘sh qoldiradi)',
+    'Login': 'Login',
+    'Password': 'Parol',
+    'Subject teachers: type the login and password the main teacher gave you.': 'Fan o‘qituvchilari: asosiy o‘qituvchi bergan login va parolni yozing.',
+    'A small clue without the answer (Math Master shows it)': 'Javobni aytmaydigan kichik maslahat (Matematika ustasi ko‘rsatadi)',
+    'Choose from the list or type a new subject, grade (e.g. 2, 10, IELTS) or topic — it is created when you save.': 'Ro‘yxatdan tanlang yoki yangi fan, sinf (masalan 2, 10, IELTS) yoki mavzu nomini yozing — saqlaganda yaratiladi.',
+    'from the file': 'fayldagidek',
+    'If the file does not say it, use:': 'Faylda ko‘rsatilmagan bo‘lsa, shuni olish:',
+    'JSON fields: "subject", "grade" (e.g. "2-sinf", "10", "IELTS"), "topic", "difficulty" (easy / medium / hard), "hint" and "solution". New subjects, grades and topics are created automatically.': 'JSON maydonlari: "subject" (fan), "grade" (sinf: "2-sinf", "10", "IELTS"), "topic" (mavzu), "difficulty" (easy / medium / hard), "hint" (maslahat) va "solution" (yechim). Yangi fan, sinf va mavzular avtomatik yaratiladi.',
+    'Remove from the shared bank': 'Umumiy bazadan olib tashlash',
+    'Remove this question for everyone?': 'Bu savol hamma uchun olib tashlansinmi?',
+    'No grade': 'Sinfsiz',
+    'Rename grade': 'Sinf nomini o‘zgartirish',
+    'Delete grade': 'Sinfni o‘chirish',
+    'Login: 3–32 letters a–z, digits, dot, dash or underscore (no spaces).': 'Login: 3–32 ta lotin kichik harf, raqam, nuqta, chiziqcha yoki pastki chiziq (bo‘sh joysiz).',
+    'Please type the teacher’s name.': 'O‘qituvchi ismini yozing.',
+    'The password must have at least 6 characters.': 'Parol kamida 6 ta belgidan iborat bo‘lsin.',
+    'This login is already taken.': 'Bu login band.',
+    'Only the main teacher can manage teachers.': 'O‘qituvchilarni faqat asosiy o‘qituvchi boshqaradi.',
+    'Tornado: {url}': 'Tornado: {url}',
+    'Give these to the teacher': 'Buni o‘qituvchiga bering',
+    'Write them down or send them privately. The password is not shown again (you can always set a new one).': 'Yozib oling yoki shaxsan yuboring. Parol boshqa ko‘rsatilmaydi (istalgan payt yangisini o‘rnatish mumkin).',
+    'Copy': 'Nusxa olish',
+    'Copied ✓': 'Nusxa olindi ✓',
+    'Done': 'Tayyor',
+    'Create a login for every subject teacher. They sign in on the Backup & sync page; the questions they add are seen by everyone, with their name. Their classes and games stay private.': 'Har bir fan o‘qituvchisiga login yarating. Ular «Zaxira va sinxronlash» sahifasida kiradi; qo‘shgan savollari ismi bilan hammaga ko‘rinadi. Sinflari va o‘yinlari esa faqat o‘ziga ko‘rinadi.',
+    'Teachers ({n})': 'O‘qituvchilar ({n})',
+    'No subject teachers yet.': 'Hali fan o‘qituvchilari yo‘q.',
+    'Name, e.g. Physics — Karimova D.': 'Ism, masalan: Fizika — Karimova D.',
+    'Login, e.g. fizika1': 'Login, masalan: fizika1',
+    'Create login': 'Login yaratish',
+    'Teacher’s name': 'O‘qituvchi ismi',
+    'New random password': 'Yangi tasodifiy parol',
+    'New password': 'Yangi parol',
+    'New password for {name}': '{name} uchun yangi parol',
+    'Delete teacher': 'O‘qituvchini o‘chirish',
+    'Delete the login of {name}? They will be signed out everywhere.': '{name} loginini o‘chirasizmi? U hamma qurilmada tizimdan chiqariladi.',
+    'Their questions': 'Uning savollari',
+    'Also remove their {n} questions from the shared bank? (Cancel keeps them.)': 'Uning {n} ta savolini umumiy bazadan ham olib tashlaysizmi? («Bekor qilish» — savollar qoladi.)',
+    'Remove questions': 'Savollarni olib tashlash',
+    'Deleted': 'O‘chirildi',
+    'Nothing found.': 'Hech narsa topilmadi.',
+    '{n} chosen': '{n} ta tanlandi'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -2860,7 +3002,71 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     'Read the question again slowly and write down what is given.': 'Прочитайте вопрос ещё раз медленно и выпишите, что дано.',
     'Exit without saving': 'Выйти без сохранения',
     'This game will be deleted and will not appear in Saved games.': 'Эта игра будет удалена и не появится в «Сохранённых играх».',
-    'Math Master can help you once. A correct answer earns one line.': 'Мастер математики может помочь один раз. Верный ответ даёт одну линию.'
+    'Math Master can help you once. A correct answer earns one line.': 'Мастер математики может помочь один раз. Верный ответ даёт одну линию.',
+    'Mathematics': 'Математика',
+    'Subject': 'Предмет',
+    'e.g. Physics': 'например, Физика',
+    'Shared bank': 'Общая база',
+    'Subjects & topics': 'Предметы и темы',
+    'All subjects': 'Все предметы',
+    'You are signed in as the teacher: questions you add, import, edit or delete here are saved in the shared bank — everyone who opens Tornado sees them.': 'Вы вошли как учитель: вопросы, которые вы добавляете, импортируете, меняете или удаляете здесь, сохраняются в общей базе — их видят все, кто открывает Tornado.',
+    'Questions you add are saved only on this device. Teacher: sign in to cloud sync (Backup → Cloud sync) to share them with everyone.': 'Добавленные вопросы сохраняются только на этом устройстве. Учитель: войдите в облачную синхронизацию (Резервная копия → Синхронизация), чтобы их видели все.',
+    'A new subject or topic appears as soon as you save a question with it. Renaming or deleting here changes only your own questions (built-in questions stay).': 'Новый предмет или тема появляется, как только вы сохраните в ней вопрос. Переименование и удаление здесь меняют только ваши вопросы (встроенные остаются).',
+    'Rename subject': 'Переименовать предмет',
+    'Rename': 'Переименовать',
+    'Delete subject': 'Удалить предмет',
+    'Delete your {n} questions in “{s}”? This cannot be undone.': 'Удалить ваши вопросы ({n}) в «{s}»? Это нельзя отменить.',
+    'Add a question to this topic': 'Добавить вопрос в эту тему',
+    'Rename topic': 'Переименовать тему',
+    'Delete topic': 'Удалить тему',
+    '{n} questions to play with.': 'Вопросов для игры: {n}.',
+    'No questions for this choice yet.': 'Для этого выбора пока нет вопросов.',
+    'Main teacher': 'Главный учитель',
+    'Administrator': 'Администратор',
+    'Teachers': 'Учителя',
+    'Login (empty for the main teacher)': 'Логин (главный учитель оставляет пустым)',
+    'Login': 'Логин',
+    'Password': 'Пароль',
+    'Subject teachers: type the login and password the main teacher gave you.': 'Учителя-предметники: введите логин и пароль, которые дал главный учитель.',
+    'A small clue without the answer (Math Master shows it)': 'Небольшая подсказка без ответа (её показывает Мастер)',
+    'Choose from the list or type a new subject, grade (e.g. 2, 10, IELTS) or topic — it is created when you save.': 'Выберите из списка или впишите новый предмет, класс (например 2, 10, IELTS) или тему — они создаются при сохранении.',
+    'from the file': 'как в файле',
+    'If the file does not say it, use:': 'Если в файле не указано, взять:',
+    'JSON fields: "subject", "grade" (e.g. "2-sinf", "10", "IELTS"), "topic", "difficulty" (easy / medium / hard), "hint" and "solution". New subjects, grades and topics are created automatically.': 'Поля JSON: "subject" (предмет), "grade" (класс: "2-sinf", "10", "IELTS"), "topic" (тема), "difficulty" (easy / medium / hard), "hint" (подсказка) и "solution" (решение). Новые предметы, классы и темы создаются автоматически.',
+    'Remove from the shared bank': 'Убрать из общей базы',
+    'Remove this question for everyone?': 'Убрать этот вопрос у всех?',
+    'No grade': 'Без класса',
+    'Rename grade': 'Переименовать класс',
+    'Delete grade': 'Удалить класс',
+    'Login: 3–32 letters a–z, digits, dot, dash or underscore (no spaces).': 'Логин: 3–32 латинские строчные буквы, цифры, точка, дефис или подчёркивание (без пробелов).',
+    'Please type the teacher’s name.': 'Введите имя учителя.',
+    'The password must have at least 6 characters.': 'Пароль должен быть не короче 6 символов.',
+    'This login is already taken.': 'Этот логин уже занят.',
+    'Only the main teacher can manage teachers.': 'Управлять учителями может только главный учитель.',
+    'Tornado: {url}': 'Tornado: {url}',
+    'Give these to the teacher': 'Передайте это учителю',
+    'Write them down or send them privately. The password is not shown again (you can always set a new one).': 'Запишите или отправьте лично. Пароль больше не показывается (новый можно задать в любой момент).',
+    'Copy': 'Копировать',
+    'Copied ✓': 'Скопировано ✓',
+    'Done': 'Готово',
+    'Create a login for every subject teacher. They sign in on the Backup & sync page; the questions they add are seen by everyone, with their name. Their classes and games stay private.': 'Создайте логин каждому учителю-предметнику. Они входят на странице «Резервная копия и синхронизация»; их вопросы видят все (с именем автора), а классы и игры остаются личными.',
+    'Teachers ({n})': 'Учителя ({n})',
+    'No subject teachers yet.': 'Учителей-предметников пока нет.',
+    'Name, e.g. Physics — Karimova D.': 'Имя, например: Физика — Каримова Д.',
+    'Login, e.g. fizika1': 'Логин, например: fizika1',
+    'Create login': 'Создать логин',
+    'Teacher’s name': 'Имя учителя',
+    'New random password': 'Новый случайный пароль',
+    'New password': 'Новый пароль',
+    'New password for {name}': 'Новый пароль для: {name}',
+    'Delete teacher': 'Удалить учителя',
+    'Delete the login of {name}? They will be signed out everywhere.': 'Удалить логин: {name}? Учитель выйдет на всех устройствах.',
+    'Their questions': 'Его вопросы',
+    'Also remove their {n} questions from the shared bank? (Cancel keeps them.)': 'Убрать и его вопросы ({n}) из общей базы? («Отмена» — оставить.)',
+    'Remove questions': 'Убрать вопросы',
+    'Deleted': 'Удалено',
+    'Nothing found.': 'Ничего не найдено.',
+    '{n} chosen': 'Выбрано: {n}'
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -3174,16 +3380,38 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   };
   var DIFFICULTIES = ['easy', 'medium', 'hard'];
 
-  /** filter: { topics:[], grades:[], difficulties:[], includeBuiltin:bool, includeTeacher:bool } */
+  /* Subjects (Fan). Questions without a subject — all built-in ones — are Mathematics. */
+  var DEFAULT_SUBJECT = 'Mathematics';
+  /** "Matematika", "математика", "Maths" … are the default subject; anything else is kept as typed. */
+  function normSubject(s) {
+    var v = String(s || '').trim();
+    if (/^(math|maths|mathematics|matematika|математика|matematik)$/i.test(v)) return '';
+    return v.charAt(0).toUpperCase() + v.slice(1);
+  }
+  /* Grades are free text: 1–11 are shown as "5-sinf", anything else (Abituriyent, IELTS, SAT…) as written.
+   * "2-sinf", "2 sinf", "2-класс", "Grade 2", "2-grade" are all stored as "2". */
+  function normGrade(g) {
+    var v = String(g === undefined || g === null ? '' : g).trim();
+    var m = v.match(/^(?:grade|класс|sinf)?\s*-?\s*(\d{1,2})\s*-?\s*(?:sinf|класс|кл\.?|grade|th|st|nd|rd)?$/i);
+    return m ? String(Number(m[1])) : v;
+  }
+  function gradeLabel(g) {
+    var v = normGrade(g);
+    return /^\d+$/.test(v) ? MTB.t('Grade {n}', { n: v }) : MTB.t(v);
+  }
+  function subjectOf(q) { var s = q && q.subject ? String(q.subject).trim() : ''; return s || DEFAULT_SUBJECT; }
+
+  /** filter: { subjects:[], topics:[], grades:[], difficulties:[], includeBuiltin:bool, includeTeacher:bool } */
   function applyFilter(list, filter) {
     filter = filter || {};
-    var topics = filter.topics || [], grades = filter.grades || [], diffs = filter.difficulties || [];
+    var topics = filter.topics || [], grades = filter.grades || [], diffs = filter.difficulties || [], subjects = filter.subjects || [];
     return list.filter(function (q) {
       if (q.disabled) return false;
+      if (subjects.length && subjects.indexOf(subjectOf(q)) < 0) return false;
       if (q.source === 'builtin' && filter.includeBuiltin === false) return false;
       if (q.source !== 'builtin' && filter.includeTeacher === false) return false;
       if (topics.length && topics.indexOf(q.topic) < 0) return false;
-      if (grades.length && grades.indexOf(String(q.grade)) < 0) return false;
+      if (grades.length && grades.indexOf(normGrade(q.grade)) < 0) return false;
       if (diffs.length && diffs.indexOf(q.difficulty) < 0) return false;
       return true;
     });
@@ -3197,8 +3425,8 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       id: q.id, source: q.source || 'teacher', type: q.type, answerKind: q.answerKind || null,
       text: q.text, options: q.options ? q.options.slice() : null,
       correctOption: typeof q.correctOption === 'number' ? q.correctOption : null,
-      answer: q.answer || '', tolerance: q.tolerance, explanation: q.explanation || '',
-      topic: q.topic || '', grade: q.grade || '', difficulty: q.difficulty || ''
+      answer: q.answer || '', tolerance: q.tolerance, explanation: q.explanation || '', hint: q.hint || '',
+      topic: q.topic || '', grade: q.grade || '', difficulty: q.difficulty || '', subject: subjectOf(q)
     };
     if (q.i18n) s.i18n = JSON.parse(JSON.stringify(q.i18n));
     if (q.optionImages && q.optionImages.some(Boolean)) {
@@ -3236,7 +3464,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
   function distinct(list, key) {
     var seen = {}, out = [];
-    list.forEach(function (q) { var v = q[key]; if (v !== undefined && v !== '' && !seen[v]) { seen[v] = 1; out.push(String(v)); } });
+    list.forEach(function (q) { var v = q[key]; if (key === 'grade') v = normGrade(v); if (v !== undefined && v !== '' && !seen[v]) { seen[v] = 1; out.push(String(v)); } });
     return out.sort(function (a, b) { return a.localeCompare(b, undefined, { numeric: true }); });
   }
 
@@ -3405,6 +3633,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
   MTB.QuestionBank = {
     SECTIONS: SECTIONS, SECTION_NAMES: SECTION_NAMES, SECTION_ICONS: SECTION_ICONS,
+    DEFAULT_SUBJECT: DEFAULT_SUBJECT, subjectOf: subjectOf, normSubject: normSubject, normGrade: normGrade, gradeLabel: gradeLabel, subjects: function (list) { var seen = {}; list.forEach(function (q) { seen[subjectOf(q)] = 1; }); return Object.keys(seen).sort(function (a, b) { return a === DEFAULT_SUBJECT ? -1 : b === DEFAULT_SUBJECT ? 1 : a.localeCompare(b); }); },
     sectionOf: sectionOf, sectionForSource: sectionForSource,
     closable: closable, makeClosed: makeClosed,
     poolFor: poolFor, sourceCounts: sourceCounts, formatOf: formatOf,
@@ -4836,7 +5065,98 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     }));
   }
 
+  /* ---- compact picker: a button that opens a searchable list (used for Subject / Grade / Topic) ----
+   * opts: { id, label, options: [{ label, values: [raw keys], count }], selected: [raw keys], multi, onChange(newSelected) }
+   * Options with the same label are given once (their raw keys travel together). */
+  var pickerOpen = null, pickerSearch = {};
+  function picker(opts) {
+    var T = MTB.t;
+    var sel = (opts.selected || []).slice();
+    var opt = opts.options || [];
+    function isOn(o) { return o.values.some(function (v) { return sel.indexOf(v) >= 0; }); }
+    var chosen = opt.filter(isOn);
+    var summary = !chosen.length ? T('All')
+      : chosen.length <= 2 ? chosen.map(function (o) { return o.label; }).join(', ')
+      : chosen.slice(0, 2).map(function (o) { return o.label; }).join(', ') + ' +' + (chosen.length - 2);
+    var root = h('div', { class: 'picker' + (pickerOpen === opts.id ? ' open' : '') });
+    var btn = h('button', { type: 'button', class: 'picker-btn' + (chosen.length ? ' has' : ''), 'aria-expanded': pickerOpen === opts.id ? 'true' : 'false',
+      onclick: function () { setOpen(pickerOpen === opts.id ? null : opts.id); } },
+      h('span', { class: 'picker-value' }, summary), h('span', { class: 'picker-caret', 'aria-hidden': 'true' }, '\u25BE'));
+    function setOpen(id) {
+      Array.prototype.forEach.call(document.querySelectorAll('.picker.open'), function (p) { p.classList.remove('open'); });
+      if (pickerOpen !== id) pickerSearch = {};
+      pickerOpen = id;
+      if (id) {
+        root.classList.add('open');
+        if (search && search.value && !pickerSearch[opts.id]) { search.value = ''; filterRows(); }
+        if (search && window.innerWidth > 700) setTimeout(function () { search.focus(); }, 30);
+      }
+    }
+    function emit(next) { opts.onChange(next); }
+    function toggle(o) {
+      if (!opts.multi) { pickerOpen = null; emit(o.values.slice()); return; }
+      var on = isOn(o);
+      var next = sel.filter(function (v) { return o.values.indexOf(v) < 0; });
+      if (!on) next = next.concat(o.values);
+      emit(next);
+    }
+    var search = opt.length > 7 ? h('input', { class: 'input picker-search', type: 'search', placeholder: '\uD83D\uDD0D ' + T('Search…'), value: pickerSearch[opts.id] || '', 'aria-label': T('Search…') }) : null;
+    var rows = opt.map(function (o) {
+      var on = isOn(o);
+      return h('button', { type: 'button', class: 'picker-row' + (on ? ' on' : ''), role: opts.multi ? 'menuitemcheckbox' : 'menuitemradio', 'aria-checked': on ? 'true' : 'false',
+        'data-label': o.label.toLowerCase(), onclick: function () { toggle(o); } },
+        h('span', { class: 'picker-check', 'aria-hidden': 'true' }, on ? '\u2713' : ''),
+        h('span', { class: 'picker-label' }, o.label),
+        o.count !== undefined ? h('span', { class: 'picker-count' }, String(o.count)) : null);
+    });
+    var allRow = h('button', { type: 'button', class: 'picker-row picker-all' + (!chosen.length ? ' on' : ''), onclick: function () { if (!opts.multi) pickerOpen = null; emit([]); } },
+      h('span', { class: 'picker-check', 'aria-hidden': 'true' }, !chosen.length ? '\u2713' : ''), h('span', { class: 'picker-label' }, T('All')));
+    var empty = h('p', { class: 'muted small picker-empty', hidden: true }, T('Nothing found.'));
+    function filterRows() {
+      var q = (search.value || '').trim().toLowerCase();
+      pickerSearch[opts.id] = search.value;
+      var shown = 0;
+      rows.forEach(function (r) { var ok = !q || r.getAttribute('data-label').indexOf(q) >= 0; r.hidden = !ok; if (ok) shown++; });
+      empty.hidden = shown > 0;
+    }
+    if (search) {
+      search.addEventListener('input', filterRows);
+      search.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { setOpen(null); btn.focus(); }
+        if (e.key === 'Enter') { e.preventDefault(); var first = rows.filter(function (r) { return !r.hidden; })[0]; if (first) first.click(); }
+      });
+    }
+    var panel = h('div', { class: 'picker-panel', role: 'menu' }, search, h('div', { class: 'picker-list' }, allRow, rows, empty),
+      opts.multi ? h('div', { class: 'picker-foot' },
+        h('span', { class: 'muted small' }, chosen.length ? T('{n} chosen', { n: chosen.length }) : ''),
+        h('button', { type: 'button', class: 'btn btn-sm btn-primary', onclick: function () { setOpen(null); } }, T('Done'))) : null);
+    root.appendChild(h('div', { class: 'chip-group step-group picker-group' }, h('span', { class: 'field-label' }, opts.label), btn));
+    root.appendChild(panel);
+    if (search && search.value) filterRows();
+    return root;
+  }
+  /** Turn raw values into picker options, merging values that show the same name (e.g. "Percentages" and "Foizlar"). */
+  function pickerOptions(values, labelOf, countOf) {
+    var map = {}, out = [];
+    values.forEach(function (v) {
+      var label = String(labelOf(v)).trim();
+      var key = label.toLowerCase().replace(/[\u2018\u2019\u02BB\u02BC'`]/g, "'").replace(/\s+/g, ' ');
+      if (!map[key]) { map[key] = { label: label, values: [], count: countOf ? 0 : undefined }; out.push(map[key]); }
+      map[key].values.push(v);
+      if (countOf) map[key].count += countOf(v);
+    });
+    return out;
+  }
+  if (typeof document !== 'undefined') {
+    document.addEventListener('click', function (e) {
+      if (!pickerOpen || (e.target.closest && e.target.closest('.picker'))) return;
+      pickerOpen = null; pickerSearch = {};
+      Array.prototype.forEach.call(document.querySelectorAll('.picker.open'), function (p) { p.classList.remove('open'); });
+    });
+  }
+
   MTB.UI = {
+    picker: picker, pickerOptions: pickerOptions,
     languagePicker: languagePicker,
     h: h, clear: clear, modal: modal, confirm: confirm, prompt: prompt, toast: toast,
     register: register, go: go, keepScroll: keepScroll, current: function () { return current; }, pageHeader: pageHeader,
@@ -4868,6 +5188,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     }).then(function (r) {
       App.classes = (r[0] || []).sort(byName);
       setQuestions(r[1]);
+      if (MTB.Bank) MTB.Bank.start();
       if (MTB.Sync) MTB.Sync.start();
       MTB.UI.go('home');
       if (S.isFallback()) MTB.UI.toast(MTB.t('This browser blocked the database, using simpler local storage. Make regular backups.'), 'warn');
@@ -4892,11 +5213,21 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       .sort(function (a, b) { return (b.updatedAt || 0) - (a.updatedAt || 0); });
   }
 
+  /** Built-in questions + the teacher's shared bank (read-only) + this device's own questions.
+   *  When this device has its own copy of a shared question (the teacher's computer), its own copy wins. */
   App.allQuestions = function () {
+    var own = {};
+    App.questions.forEach(function (q) { own[q.id] = true; });
+    var shared = MTB.Bank ? MTB.Bank.list().filter(function (q) { return !own[q.id]; }) : [];
     return MTB.BUILTIN_QUESTIONS.map(function (b) {
       var o = App.overrides[b.id];
       return o && o.section ? Object.assign({}, b, { section: o.section }) : b;
-    }).concat(App.questions);
+    }).concat(shared, App.questions);
+  };
+  /** A teacher or shared question by id (for pictures referenced from saved games). */
+  App.findQuestion = function (id) {
+    return App.questions.filter(function (x) { return x.id === id; })[0] ||
+      (MTB.Bank ? MTB.Bank.list().filter(function (x) { return x.id === id; })[0] : null) || null;
   };
 
   /** Move a question to another section (Bo'lim) in one step. */
@@ -4918,12 +5249,15 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     q.updatedAt = Date.now();
     if (!q.createdAt) q.createdAt = q.updatedAt;
     q.source = 'teacher';
+    if (MTB.QuestionBank.normGrade) q.grade = MTB.QuestionBank.normGrade(q.grade);
+    if (MTB.QuestionBank.normSubject) { var sj = MTB.QuestionBank.normSubject(q.subject); if (sj) q.subject = sj; else delete q.subject; }
     App.questions = App.questions.filter(function (x) { return x.id !== q.id; });
     App.questions.unshift(q);
     return S.put('questions', q);
   };
   App.deleteQuestion = function (id) {
     App.questions = App.questions.filter(function (x) { return x.id !== id; });
+    if (MTB.Bank && MTB.Sync && MTB.Sync.signedIn()) MTB.Bank.remove(id);
     return S.remove('questions', id);
   };
   /** Image for a question snapshot stored in a game. */
@@ -4931,7 +5265,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     if (!snap) return null;
     if (snap.image) return snap.image;
     if (snap.imageRef) {
-      var q = App.questions.filter(function (x) { return x.id === snap.imageRef; })[0];
+      var q = App.findQuestion(snap.imageRef);
       return q ? q.image : null;
     }
     return null;
@@ -4942,7 +5276,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     if (!snap) return '';
     if (snap.optionImages) return snap.optionImages[i] || '';
     if (snap.optionRef) {
-      var q = App.questions.filter(function (x) { return x.id === snap.optionRef; })[0];
+      var q = App.findQuestion(snap.optionRef);
       return (q && q.optionImages && q.optionImages[i]) || '';
     }
     return '';
@@ -5068,6 +5402,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   var TOKEN_KEY = 'math-team-battle:syncToken';
   var SINCE_KEY = 'math-team-battle:syncSince';
   var LAST_KEY = 'math-team-battle:syncLast';
+  var USER_KEY = 'math-team-battle:syncUser';
   var CHUNK_BYTES = 2.5 * 1024 * 1024;
   var CHUNK_ROWS = 50;
 
@@ -5191,10 +5526,11 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     var changed = {};
     running = push().then(function () { return pull(changed); }).then(function () {
       ls(LAST_KEY, Date.now());
+      if (MTB.Bank) MTB.Bank.refresh();   // the shared bank now shows what this teacher just sent
       setState(pendingCount() ? 'idle' : 'ok');
       return afterPull(changed);
     }).catch(function (e) {
-      if (e.status === 401) { ls(TOKEN_KEY, null); setState('off', T('Session expired — sign in again.')); }
+      if (e.status === 401) { ls(TOKEN_KEY, null); ls(USER_KEY, null); setState('off', T('Session expired — sign in again.')); }
       else if (e.status === 503) setState('unconfigured');
       else if (!e.status) setState('offline');
       else setState('error', e.message);
@@ -5223,9 +5559,17 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     timer = setTimeout(run, ms === undefined ? 4000 : ms);
   }
 
-  function login(password) {
-    return api('login', { password: password }).then(function (r) {
+  /** Who is signed in: { username, name, role: 'admin' (main teacher) | 'teacher' } */
+  function user() {
+    if (!signedIn()) return null;
+    try { return JSON.parse(ls(USER_KEY)) || { username: 'admin', name: '', role: 'admin' }; } catch (e) { return { username: 'admin', name: '', role: 'admin' }; }
+  }
+  function isAdmin() { var u = user(); return !!u && u.role === 'admin'; }
+
+  function login(password, username) {
+    return api('login', { password: password, username: username || '' }).then(function (r) {
       ls(TOKEN_KEY, r.token);
+      ls(USER_KEY, JSON.stringify(r.user || { username: 'admin', name: '', role: 'admin' }));
       ls(SINCE_KEY, 0);
       return S.markAllDirty(); // first sign-in: send everything on this computer
     }).then(run);
@@ -5233,6 +5577,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
   function logout() {
     ls(TOKEN_KEY, null);
+    ls(USER_KEY, null);
     clearTimeout(timer);
     setState('off');
   }
@@ -5260,6 +5605,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     pendingCount: pendingCount,
     lastSync: function () { return Number(ls(LAST_KEY) || 0); },
     run: run, schedule: schedule, login: login, logout: logout, health: health, start: start,
+    user: user, isAdmin: isAdmin, api: api,
     onChange: function (fn) { listeners.push(fn); }
   };
 
@@ -5309,17 +5655,23 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
           var last = MTB.Sync.lastSync();
           box.appendChild(h('p', null, h('strong', null, statusText()),
             last ? h('span', { class: 'muted' }, ' · ' + T('Last sync: {time}', { time: new Date(last).toLocaleString() })) : null));
+          var me = user();
+          box.appendChild(h('p', { class: 'who-am-i' }, '\uD83D\uDC64 ', h('strong', null, me.role === 'admin' ? T('Main teacher') : (me.name || me.username)),
+            me.role === 'admin' ? null : h('span', { class: 'muted' }, ' (' + me.username + ')'),
+            h('span', { class: 'chip' + (me.role === 'admin' ? ' chip-accent' : '') }, me.role === 'admin' ? T('Administrator') : T('Teacher'))));
           box.appendChild(h('p', { class: 'muted small' }, T('Signed in on this computer. Sign in once on every computer you use.')));
           box.appendChild(h('div', { class: 'sync-row' },
             h('button', { class: 'btn btn-primary', disabled: state === 'busy', onclick: function () { run().then(function () { if (state === 'ok') UI.toast(T('Synced ✓')); }); } }, '⟳ ' + T('Sync now')),
+            me.role === 'admin' ? h('button', { class: 'btn', onclick: function () { MTB.Teachers.open(); } }, '\uD83D\uDC65 ' + T('Teachers')) : null,
             h('button', { class: 'btn btn-ghost', onclick: function () { logout(); UI.toast(T('Signed out')); } }, T('Sign out'))));
         } else {
-          var input = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', placeholder: T('Teacher password'), 'aria-label': T('Teacher password') });
+          var uname = h('input', { class: 'input', type: 'text', autocomplete: 'username', autocapitalize: 'off', spellcheck: 'false', placeholder: T('Login (empty for the main teacher)'), 'aria-label': T('Login') });
+          var input = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', placeholder: T('Password'), 'aria-label': T('Password') });
           var btn = h('button', { class: 'btn btn-primary' }, T('Sign in'));
           var go = function () {
             if (!input.value) { input.focus(); return; }
             btn.disabled = true;
-            login(input.value).then(function () {
+            login(input.value, uname.value.trim()).then(function () {
               if (signedIn()) UI.toast(T('Signed in ✓'));
             }).catch(function (e) {
               btn.disabled = false;
@@ -5330,7 +5682,9 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
           };
           btn.onclick = go;
           input.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
-          box.appendChild(h('div', { class: 'sync-row' }, input, btn));
+          uname.addEventListener('keydown', function (e) { if (e.key === 'Enter') input.focus(); });
+          box.appendChild(h('div', { class: 'sync-row sync-login' }, uname, input, btn));
+          box.appendChild(h('p', { class: 'muted small' }, T('Subject teachers: type the login and password the main teacher gave you.')));
           health().then(function (r) {
             if (r && r.ok && !r.configured && box.parentNode) box.appendChild(h('p', { class: 'muted' }, T('The server is not set up yet (database settings are missing).')));
           });
@@ -5342,6 +5696,234 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     }
   };
   MTB.SyncUI = SyncUI;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+  <script>/* js/bank.js */
+/* Tornado — the shared question bank.
+ *
+ * Questions the teacher saves while signed in to cloud sync are stored on the server.
+ * Everyone who opens Tornado (the Vercel site, the GitHub Pages copy, even the one-file index.html
+ * when there is internet) downloads them here, read-only, and can play with them right away.
+ * The last download is kept in the browser, so the questions are there offline too.
+ * Only the signed-in teacher can change them (through cloud sync); anyone else may "Copy & edit"
+ * a question into their own, local bank. */
+(function (root) {
+  'use strict';
+  var MTB = root.MTB || (root.MTB = {});
+  var CACHE_KEY = 'tornado:sharedBank';
+  var HOME = 'https://tornado-math.vercel.app/';
+  var list = [];
+  var loading = null;
+  var lastLoad = 0;
+
+  function url(after) {
+    var base = root.MTB_BANK_URL;
+    if (!base) {
+      var here = root.location || {};
+      var sameOrigin = /^https?:$/.test(here.protocol) && !root.MTB_PWA_BUNDLE &&
+        (here.hostname === 'tornado-math.vercel.app' || /\.vercel\.app$/.test(here.hostname) || here.port === '8790');
+      base = sameOrigin ? 'api/bank' : HOME + 'api/bank';
+    }
+    return base + '?after=' + (after || 0);
+  }
+
+  function clean(q) {
+    var c = Object.assign({}, q, { source: 'shared' });
+    delete c._mtime;
+    return c;
+  }
+
+  function readCache() {
+    try { var v = JSON.parse(root.localStorage.getItem(CACHE_KEY)); return Array.isArray(v) ? v : []; } catch (e) { return []; }
+  }
+  function writeCache(qs) {
+    try { root.localStorage.setItem(CACHE_KEY, JSON.stringify(qs)); }
+    catch (e) {
+      // too big for local storage (many pictures): keep the questions without pictures offline
+      try { root.localStorage.setItem(CACHE_KEY, JSON.stringify(qs.filter(function (q) { return !q.image; }))); } catch (e2) { /* ignore */ }
+    }
+  }
+
+  /** Download the whole bank (in pages). Resolves to true when something changed. */
+  function load() {
+    if (loading) return loading;
+    if (!root.fetch || (root.navigator && root.navigator.onLine === false)) return Promise.resolve(false);
+    var got = [];
+    function page(after, guard) {
+      return root.fetch(url(after), { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (d) {
+        (d.questions || []).forEach(function (q) { if (q && q.id) got.push(clean(q)); });
+        if (d.more && guard < 50 && d.cursor > after) return page(d.cursor, guard + 1);
+      });
+    }
+    loading = page(0, 0).then(function () {
+      var before = JSON.stringify(list.map(function (q) { return q.id + ':' + (q.updatedAt || 0); }));
+      list = got;
+      lastLoad = Date.now();
+      writeCache(list);
+      return before !== JSON.stringify(list.map(function (q) { return q.id + ':' + (q.updatedAt || 0); }));
+    }).catch(function () { return false; }).then(function (changed) { loading = null; return changed; });
+    return loading;
+  }
+
+  /** Load in the background and refresh list screens when new questions arrived. */
+  function refresh() {
+    return load().then(function (changed) {
+      if (!changed || !MTB.UI || !root.document) return;
+      if (root.document.querySelector('.modal-overlay')) return;
+      var cur = MTB.UI.current();
+      if (cur === 'questions' || cur === 'home') MTB.UI.refresh();
+    });
+  }
+
+  function start() {
+    list = readCache();
+    refresh();
+    root.addEventListener('online', function () { refresh(); });
+    setInterval(function () { if (!root.document.hidden && Date.now() - lastLoad > 5 * 60000) refresh(); }, 60000);
+  }
+
+  MTB.Bank = {
+    start: start, load: load, refresh: refresh,
+    /** forget one question at once (the teacher deleted it; the server already has the deletion or soon will) */
+    remove: function (id) { list = list.filter(function (q) { return q.id !== id; }); writeCache(list); },
+    list: function () { return list; },
+    lastLoad: function () { return lastLoad; }
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+  <script>/* js/teachers.js */
+/* Tornado — "Teachers" window for the main teacher (signed in with the teacher password).
+ * Create a login and password for each subject teacher, give a new password, rename, delete.
+ * Subject teachers then sign in on the Backup & sync page with that login; their questions go to the
+ * shared bank under their name, and their classes and games stay private to them. */
+(function (root) {
+  'use strict';
+  var MTB = root.MTB || (root.MTB = {});
+
+  function err(e) {
+    var T = MTB.t;
+    var map = {
+      'bad-username': T('Login: 3–32 letters a–z, digits, dot, dash or underscore (no spaces).'),
+      'no-name': T('Please type the teacher’s name.'),
+      'short-password': T('The password must have at least 6 characters.'),
+      exists: T('This login is already taken.'),
+      'not-admin': T('Only the main teacher can manage teachers.'),
+      'signed-out': T('Session expired — sign in again.')
+    };
+    return map[e && e.code] || (e && e.message) || 'Error';
+  }
+
+  /** a readable random password: 4 letters + 4 digits, no look-alike characters */
+  function newPassword() {
+    var L = 'abcdefghjkmnpqrstuvwxyz', D = '23456789', s = '';
+    var rnd = function (n) { var a = new Uint32Array(1); (root.crypto || root.msCrypto).getRandomValues(a); return a[0] % n; };
+    for (var i = 0; i < 4; i++) s += L[rnd(L.length)];
+    for (i = 0; i < 4; i++) s += D[rnd(D.length)];
+    return s;
+  }
+
+  function showCredentials(login, password) {
+    var UI = MTB.UI, h = UI.h, T = MTB.t;
+    var text = T('Tornado: {url}', { url: 'https://tornado-math.vercel.app' }) + '\n' + T('Login') + ': ' + login + '\n' + T('Password') + ': ' + password;
+    UI.modal({
+      title: '🔑 ' + T('Give these to the teacher'),
+      body: h('div', { class: 'cred-box' },
+        h('p', null, T('Write them down or send them privately. The password is not shown again (you can always set a new one).')),
+        h('pre', { class: 'cred' }, text)),
+      actions: [
+        { label: '📋 ' + T('Copy'), class: 'btn', onClick: function () { if (root.navigator.clipboard) root.navigator.clipboard.writeText(text).then(function () { UI.toast(T('Copied ✓')); }); return false; } },
+        { label: T('Done'), class: 'btn-primary' }
+      ]
+    });
+  }
+
+  function open() {
+    var UI = MTB.UI, h = UI.h, T = MTB.t, Sync = MTB.Sync;
+    var body = h('div', { class: 'teachers' });
+    function call(payload) { return Sync.api('users', payload); }
+
+    function draw() {
+      UI.clear(body).appendChild(h('p', { class: 'muted' }, T('Loading…')));
+      call({ action: 'list' }).then(function (r) {
+        UI.clear(body);
+        body.appendChild(h('p', null, T('Create a login for every subject teacher. They sign in on the Backup & sync page; the questions they add are seen by everyone, with their name. Their classes and games stay private.')));
+        body.appendChild(addForm());
+        body.appendChild(h('h3', null, T('Teachers ({n})', { n: r.users.length })));
+        body.appendChild(h('div', { class: 'teacher-row me' },
+          h('div', { class: 'teacher-main' }, h('strong', null, '👑 ' + T('Main teacher')), h('span', { class: 'muted small' }, ' · ' + T('{n} questions', { n: r.adminQuestions })))));
+        if (!r.users.length) body.appendChild(h('p', { class: 'muted' }, T('No subject teachers yet.')));
+        r.users.forEach(function (u) { body.appendChild(row(u)); });
+      }).catch(function (e) { UI.clear(body).appendChild(h('p', { class: 'warn-note' }, err(e))); });
+    }
+
+    function addForm() {
+      var name = h('input', { class: 'input', placeholder: T('Name, e.g. Physics — Karimova D.'), maxlength: '60' });
+      var login = h('input', { class: 'input', placeholder: T('Login, e.g. fizika1'), autocapitalize: 'off', spellcheck: 'false', maxlength: '32' });
+      var pass = h('input', { class: 'input', value: newPassword(), maxlength: '64', 'aria-label': T('Password') });
+      var btn = h('button', { class: 'btn btn-primary' }, '+ ' + T('Create login'));
+      btn.onclick = function () {
+        var l = login.value.trim().toLowerCase(), p = pass.value;
+        btn.disabled = true;
+        call({ action: 'create', username: l, name: name.value.trim(), password: p }).then(function () {
+          showCredentials(l, p); draw();
+        }).catch(function (e) { btn.disabled = false; UI.toast(err(e), 'error'); });
+      };
+      return h('div', { class: 'teacher-add panel' },
+        h('label', { class: 'field' }, h('span', null, T('Teacher’s name')), name),
+        h('div', { class: 'form-row' },
+          h('label', { class: 'field' }, h('span', null, T('Login')), login),
+          h('label', { class: 'field' }, h('span', null, T('Password')), h('div', { class: 'pass-row' }, pass,
+            h('button', { type: 'button', class: 'btn btn-ghost', title: T('New random password'), onclick: function () { pass.value = newPassword(); } }, '🎲')))),
+        btn);
+    }
+
+    function row(u) {
+      return h('div', { class: 'teacher-row' },
+        h('div', { class: 'teacher-main' }, h('strong', null, '👤 ' + u.name), h('span', { class: 'muted small' }, ' · ' + u.username + ' · ' + T('{n} questions', { n: u.questions }))),
+        h('div', { class: 'teacher-actions' },
+          h('button', { class: 'btn btn-sm', title: T('New password'), onclick: function () {
+            var p = newPassword();
+            UI.prompt(T('New password for {name}', { name: u.name }), T('Password'), p).then(function (v) {
+              if (!v) return;
+              call({ action: 'reset', username: u.username, password: v }).then(function () { showCredentials(u.username, v); })
+                .catch(function (e) { UI.toast(err(e), 'error'); });
+            });
+          } }, '🔑 ' + T('New password')),
+          h('button', { class: 'btn btn-sm', title: T('Rename'), onclick: function () {
+            UI.prompt(T('Rename'), T('Teacher’s name'), u.name).then(function (v) {
+              if (v && v.trim()) call({ action: 'rename', username: u.username, name: v.trim() }).then(draw).catch(function (e) { UI.toast(err(e), 'error'); });
+            });
+          } }, '✏️'),
+          h('button', { class: 'btn btn-sm btn-danger-ghost', title: T('Delete'), onclick: function () {
+            UI.confirm(T('Delete teacher'), T('Delete the login of {name}? They will be signed out everywhere.', { name: u.name }), T('Delete'), true).then(function (ok) {
+              if (!ok) return null;
+              var ask = u.questions ? UI.confirm(T('Their questions'), T('Also remove their {n} questions from the shared bank? (Cancel keeps them.)', { n: u.questions }), T('Remove questions'), true) : Promise.resolve(false);
+              return ask.then(function (rm) {
+                return call({ action: 'delete', username: u.username, removeQuestions: !!rm }).then(function () {
+                  UI.toast(T('Deleted')); if (rm && MTB.Bank) MTB.Bank.refresh(); draw();
+                });
+              });
+            }).catch(function (e) { UI.toast(err(e), 'error'); });
+          } }, '🗑')));
+    }
+
+    draw();
+    UI.modal({ title: '👥 ' + T('Teachers'), wide: true, body: body, actions: [{ label: T('Close'), class: 'btn-ghost' }] });
+  }
+
+  /** main teacher: take any teacher's question out of the shared bank */
+  function removeShared(q) {
+    return MTB.Sync.api('users', { action: 'deleteQuestion', owner: q.owner || 'admin', id: q.id }).then(function () {
+      if (MTB.Bank) MTB.Bank.remove(q.id);
+    });
+  }
+
+  MTB.Teachers = { open: open, removeShared: removeShared, newPassword: newPassword, errorText: err };
 })(typeof window !== 'undefined' ? window : globalThis);
 
 </script>
@@ -5615,6 +6197,9 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     return null;
   }
 
+  function subjectName(s) { return s === QB.DEFAULT_SUBJECT ? T(s) : s; }
+  function teacherOnline() { return !!(MTB.Sync && MTB.Sync.signedIn()); }
+
   function datalist(id, values) {
     return h('datalist', { id: id }, values.map(function (v) { return h('option', { value: v }); }));
   }
@@ -5625,7 +6210,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
    */
   function editQuestion(base, defaults) {
     return new Promise(function (resolve) {
-      var isEdit = base && base.source !== 'builtin';
+      var isEdit = base && base.source === 'teacher';
       if (base && base.source === 'builtin') base = L(base);
       var q = base ? JSON.parse(JSON.stringify(base)) : Object.assign({ type: 'numeric', difficulty: 'medium', options: ['', '', '', ''], correctOption: 0 }, defaults || {});
       if (!isEdit) { q.id = MTB.util.uid('q'); delete q.createdAt; delete q.i18n; }
@@ -5639,7 +6224,9 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       var kind = h('select', { class: 'input' },
         [['numeric', 'Numerical answer'], ['text', 'Short text answer'], ['mc', 'Multiple choice']].map(function (o) { return h('option', { value: o[0], selected: q.answerKind === o[0] }, T(o[1])); }));
       var answer = h('input', { class: 'input', value: q.answer || '', placeholder: T('e.g. 15   (alternatives: 0.5 | 1/2)') });
+      var hint = h('input', { class: 'input', value: q.hint || '', placeholder: T('A small clue without the answer (Math Master shows it)') });
       var explanation = h('textarea', { class: 'input', rows: 3, placeholder: T('Explanation or worked solution (shown to the class after answering)') }); explanation.value = q.explanation || '';
+      var subject = h('input', { class: 'input', value: q.subject ? q.subject : T(QB.DEFAULT_SUBJECT), list: 'dl-subjects', placeholder: T('e.g. Physics') });
       var topic = h('input', { class: 'input', value: q.topic || '', list: 'dl-topics', placeholder: T('e.g. Fractions') });
       var grade = h('input', { class: 'input', value: q.grade || '', list: 'dl-grades', placeholder: T('e.g. 6') });
       var diff = h('select', { class: 'input' }, QB.DIFFICULTIES.map(function (d) { return h('option', { value: d, selected: q.difficulty === d }, T(d)); }));
@@ -5706,6 +6293,17 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       type.addEventListener('change', sync);
       kind.addEventListener('change', sync);
       drawOptions(); sync();
+      // the topic list follows the chosen subject and grade
+      function topicChoices() {
+        var sj = subject.value.trim() === T(QB.DEFAULT_SUBJECT) ? QB.DEFAULT_SUBJECT : (QB.normSubject(subject.value) || QB.DEFAULT_SUBJECT);
+        var gr = QB.normGrade(grade.value);
+        var inS = all.filter(function (x) { return QB.subjectOf(x) === sj; });
+        var inG = gr ? inS.filter(function (x) { return QB.normGrade(x.grade) === gr; }) : inS;
+        var dl = document.getElementById('dl-topics');
+        if (dl) { UI.clear(dl); QB.distinct(inG.length ? inG : inS, 'topic').forEach(function (v) { dl.appendChild(h('option', { value: v })); }); }
+      }
+      subject.addEventListener('change', topicChoices); grade.addEventListener('change', topicChoices);
+      setTimeout(topicChoices, 0);
 
       function collect() {
         q.text = text.value.trim();
@@ -5713,6 +6311,8 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         q.answerKind = q.type === 'image' ? kind.value : null;
         q.answer = answer.value.trim();
         q.explanation = explanation.value.trim();
+        q.hint = hint.value.trim(); if (!q.hint) delete q.hint;
+        q.subject = subject.value.trim() === T(QB.DEFAULT_SUBJECT) ? '' : subject.value.trim();
         q.topic = topic.value.trim() || 'General';
         q.grade = grade.value.trim();
         q.difficulty = diff.value;
@@ -5738,23 +6338,27 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
       var saved = false;
       var close = UI.modal({
-        title: isEdit ? T('Edit question') : (base ? T('Copy of built-in question') : T('New question')),
+        title: isEdit ? T('Edit question') : (base && base.source === 'builtin' ? T('Copy of built-in question') : base && base.id && base.text ? T('Copy & edit') : T('New question')),
         wide: true,
         onClose: function () { if (!saved) resolve(null); },
         body: h('div', { class: 'form' },
           datalist('dl-topics', QB.distinct(all, 'topic')),
-          datalist('dl-grades', QB.distinct(all, 'grade')),
+          datalist('dl-grades', ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', 'Abituriyent', 'IELTS', 'SAT'].concat(QB.distinct(all, 'grade')).filter(function (v, i, a) { return a.indexOf(v) === i; })),
+          datalist('dl-subjects', QB.subjects(all).map(subjectName)),
+          h('div', { class: 'form-row classify-row' },
+            h('label', { class: 'field' }, h('span', null, '1. \uD83D\uDCDA ' + T('Subject')), subject),
+            h('label', { class: 'field' }, h('span', null, '2. \uD83C\uDF93 ' + T('Grade')), grade),
+            h('label', { class: 'field' }, h('span', null, '3. \uD83D\uDCD6 ' + T('Topic')), topic),
+            h('label', { class: 'field' }, h('span', null, '4. ' + T('Difficulty')), diff)),
+          h('p', { class: 'muted small' }, T('Choose from the list or type a new subject, grade (e.g. 2, 10, IELTS) or topic — it is created when you save.')),
           h('label', { class: 'field field-section' }, h('span', null, T('Section')), section),
           h('label', { class: 'field' }, h('span', null, T('Question')), text),
           h('div', { class: 'form-row' },
             h('label', { class: 'field' }, h('span', null, T('Question type')), type),
             kindField),
           answerField, optionsHost, imageHost,
+          h('label', { class: 'field' }, h('span', null, '\uD83D\uDCA1 ' + T('Hint')), hint),
           h('label', { class: 'field' }, h('span', null, T('Explanation / solution')), explanation),
-          h('div', { class: 'form-row' },
-            h('label', { class: 'field' }, h('span', null, T('Topic')), topic),
-            h('label', { class: 'field' }, h('span', null, T('Grade')), grade),
-            h('label', { class: 'field' }, h('span', null, T('Difficulty')), diff)),
           errorsHost),
         actions: [
           { label: T('Cancel'), class: 'btn-ghost' },
@@ -5783,10 +6387,12 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   /* ---------- question preview (also used by the game) ---------- */
   function questionMeta(q) {
     return h('div', { class: 'chips' },
-      q.source === 'builtin' ? h('span', { class: 'chip' }, T('Built-in')) : h('span', { class: 'chip chip-accent' }, T('My question')),
+      q.source === 'builtin' ? h('span', { class: 'chip' }, T('Built-in')) : q.source === 'shared' ? h('span', { class: 'chip chip-shared' }, '\uD83C\uDF10 ' + T('Shared bank')) : h('span', { class: 'chip chip-accent' }, T('My question')),
+      q.source === 'shared' && q.author ? h('span', { class: 'chip chip-author' }, '\uD83D\uDC64 ' + q.author) : null,
+      h('span', { class: 'chip chip-subject' }, '\uD83D\uDCDA ' + subjectName(QB.subjectOf(q))),
       h('span', { class: 'chip' }, T(QB.TYPES[q.type] || q.type)),
       q.topic ? h('span', { class: 'chip' }, T(q.topic)) : null,
-      q.grade ? h('span', { class: 'chip' }, T('Grade {n}', { n: q.grade })) : null,
+      q.grade ? h('span', { class: 'chip' }, MTB.QuestionBank.gradeLabel(q.grade)) : null,
       q.difficulty ? h('span', { class: 'chip' }, T(q.difficulty)) : null);
   }
 
@@ -5800,6 +6406,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         q.image ? h('img', { class: 'q-image', src: q.image, alt: '' }) : null,
         Checker.answerKind(q) === 'mc' ? h('ol', { class: 'mc-preview', type: 'A' }, q.options.map(function (o, i) { return h('li', { class: i === q.correctOption ? 'is-correct' : '' }, o, App.optionImage(q, i) ? h('img', { src: App.optionImage(q, i), alt: '' }) : null); })) : null,
         h('p', null, h('strong', null, T('Answer:') + ' '), Checker.displayAnswer(q)),
+        q.hint ? h('p', null, h('strong', null, '\uD83D\uDCA1 ' + T('Hint') + ': '), q.hint) : null,
         q.explanation ? h('p', { class: 'muted' }, q.explanation) : null),
       actions: [{ label: T('Close'), class: 'btn-ghost' }]
     });
@@ -5808,11 +6415,12 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   /* ---------- JSON import: teacher's own questions, with pictures placed automatically ---------- */
   var TEMPLATE = {
     format: 'tornado-questions',
-    topic: 'Fractions', grade: '5', difficulty: 'easy', section: 'current',
+    subject: 'Mathematics', grade: '5-sinf', topic: 'Fractions', difficulty: 'easy', section: 'current',
     questions: [
       { type: 'mc', text: 'What is 1/2 + 1/4?', options: ['1/4', '3/4', '2/6', '1'], correct: 'B', explanation: '2/4 + 1/4 = 3/4.' },
       { type: 'mc', text: 'Which picture shows a triangle?', image: 'question1.png', options: [{ image: 'a.png' }, { text: 'B', image: 'b.png' }, { text: 'Neither' }], correct: 2 },
-      { type: 'numeric', text: 'What is 3/4 of 20?', answer: '15' },
+      { type: 'numeric', text: 'What is 3/4 of 20?', answer: '15', hint: 'First find 1/4 of 20.', solution: '20 : 4 = 5, 5 × 3 = 15.' },
+      { subject: 'English', grade: '2', topic: 'Animals', difficulty: 'easy', type: 'mc', text: 'Which one is an animal?', options: ['table', 'cat', 'book', 'pen'], correct: 'B', hint: 'It says “meow”.' },
       { type: 'text', text: 'How many sides does a hexagon have?', answer: 'six | 6' }
     ]
   };
@@ -5853,11 +6461,14 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       id: raw.id ? 'j-' + String(raw.id).replace(/\s+/g, '_') : MTB.util.uid('q'),
       type: kind,
       text: String(raw.text || raw.question || '').trim(),
+      subject: String(raw.subject || raw.fan || pool.subject || pool.fan || '').trim(),
       topic: String(raw.topic || pool.topic || 'General').trim() || 'General',
-      grade: String(raw.grade !== undefined ? raw.grade : (pool.grade || '')),
+      grade: QB.normGrade(raw.grade !== undefined ? raw.grade : (pool.grade || '')),
       difficulty: QB.DIFFICULTIES.indexOf(diff) >= 0 ? diff : 'medium',
-      explanation: String(raw.explanation || raw.explain || '').trim()
+      explanation: String(raw.explanation || raw.solution || raw.explain || raw.yechim || '').trim(),
+      hint: String(raw.hint || raw.maslahat || '').trim()
     };
+    if (!q.hint) delete q.hint;
     if (typeof raw.tolerance === 'number') q.tolerance = raw.tolerance;
     var jobs = [resolveImg(raw.image, pool, 1200).then(function (d) { if (d) q.image = d; })];
     if (kind === 'mc') {
@@ -5884,6 +6495,20 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     var file = h('input', { type: 'file', accept: '.json,application/json,image/*', multiple: true, class: 'visually-hidden' });
     var result = h('div', null);
     var impSection = sectionSelect(filterState.section || 'current');
+    // used only for questions whose JSON does not say it (the JSON always wins)
+    var allQ = App.allQuestions();
+    var impSubject = h('input', { class: 'input', list: 'dl-imp-subjects', placeholder: T('from the file') });
+    var impGrade = h('input', { class: 'input', list: 'dl-imp-grades', placeholder: T('from the file') });
+    var impTopic = h('input', { class: 'input', list: 'dl-imp-topics', placeholder: T('from the file') });
+    var impDiff = h('select', { class: 'input' }, h('option', { value: '' }, T('from the file')), QB.DIFFICULTIES.map(function (d) { return h('option', { value: d }, T(d)); }));
+    function withDefaults(pool) {
+      var p = Object.assign({}, pool);
+      if (!p.subject && !p.fan && impSubject.value.trim()) p.subject = impSubject.value.trim() === T(QB.DEFAULT_SUBJECT) ? '' : impSubject.value.trim();
+      if ((p.grade === undefined || p.grade === '') && impGrade.value.trim()) p.grade = impGrade.value.trim();
+      if (!p.topic && impTopic.value.trim()) p.topic = impTopic.value.trim();
+      if (!p.difficulty && impDiff.value) p.difficulty = impDiff.value;
+      return p;
+    }
 
     function resolveImg(ref, pool, max) {
       if (ref === undefined || ref === null || ref === '') return Promise.resolve('');
@@ -5908,7 +6533,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         texts.forEach(function (txt) {
           var data;
           try { data = JSON.parse(txt); } catch (e) { UI.toast(T('This file is not valid JSON.'), 'error'); return; }
-          var pool = Array.isArray(data) ? {} : data;
+          var pool = withDefaults(Array.isArray(data) ? {} : data);
           var list = Array.isArray(data) ? data : (data.questions || []);
           list.forEach(function (raw) {
             jobs.push(buildQuestion(raw, pool, resolveImg).then(function (r) {
@@ -5925,7 +6550,8 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         result.appendChild(h('p', { class: 'lead' }, T('{ok} questions are ready to import, {bad} have problems.', { ok: ok.length, bad: res.length - ok.length })));
         if (missing.length) result.appendChild(h('p', { class: 'warn-note' }, T('Pictures not found: {list}', { list: missing.join(', ') }) + ' ' + T('Select them together with the JSON file.')));
         result.appendChild(h('ul', { class: 'imp-list' }, res.map(function (r, i) {
-          return h('li', { class: r.problems.length ? 'bad' : '' }, QB.SECTION_ICONS[r.q.section] + ' #' + (i + 1) + ' ' + (r.q.text || '—').slice(0, 90) + (r.problems.length ? ' — ' + r.problems.join(' ') : ''));
+          var where = [subjectName(QB.subjectOf(QB.normSubject(r.q.subject) ? { subject: QB.normSubject(r.q.subject) } : {})), r.q.grade ? QB.gradeLabel(r.q.grade) : '', T(r.q.topic || ''), T(r.q.difficulty || '')].filter(Boolean).join(' · ');
+          return h('li', { class: r.problems.length ? 'bad' : '' }, QB.SECTION_ICONS[r.q.section] + ' #' + (i + 1) + ' ' + (r.q.text || '—').slice(0, 90), h('span', { class: 'muted small' }, ' — ' + where), r.problems.length ? ' — ' + r.problems.join(' ') : '');
         })));
         if (ok.length) {
           result.appendChild(h('button', {
@@ -5946,6 +6572,16 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         h('p', null, T('Choose a .json file with your questions. If the questions use pictures from files (for example "image": "fig1.png"), select the picture files together with the JSON — they are matched by file name and placed automatically.')),
         h('p', { class: 'muted imp-help' }, T('Pictures may also be written inside the JSON (data:image/… text, web links or inline <svg>). Answer options can have pictures too: { "text": "A", "image": "a.png" }. The correct option: "correct": "B" (letter) or a number starting from 1.')),
         h('label', { class: 'field field-section' }, h('span', null, T('Section for the imported questions')), impSection),
+        h('p', { class: 'field-label' }, T('If the file does not say it, use:')),
+        h('datalist', { id: 'dl-imp-subjects' }, QB.subjects(allQ).map(function (s) { return h('option', { value: subjectName(s) }); })),
+        h('datalist', { id: 'dl-imp-grades' }, ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', 'Abituriyent', 'IELTS', 'SAT'].map(function (g) { return h('option', { value: g }); })),
+        h('datalist', { id: 'dl-imp-topics' }, QB.distinct(allQ, 'topic').map(function (v) { return h('option', { value: v }); })),
+        h('div', { class: 'form-row classify-row' },
+          h('label', { class: 'field' }, h('span', null, '1. \uD83D\uDCDA ' + T('Subject')), impSubject),
+          h('label', { class: 'field' }, h('span', null, '2. \uD83C\uDF93 ' + T('Grade')), impGrade),
+          h('label', { class: 'field' }, h('span', null, '3. \uD83D\uDCD6 ' + T('Topic')), impTopic),
+          h('label', { class: 'field' }, h('span', null, '4. ' + T('Difficulty')), impDiff)),
+        h('p', { class: 'muted small' }, T('JSON fields: "subject", "grade" (e.g. "2-sinf", "10", "IELTS"), "topic", "difficulty" (easy / medium / hard), "hint" and "solution". New subjects, grades and topics are created automatically.')),
         h('p', { class: 'muted small' }, T('A question may also name its own section in the JSON: "section": "current", "review-closed" or "review-open".')),
         h('div', { class: 'form-row' },
           h('label', { class: 'btn btn-primary' }, '\uD83D\uDCC4 ' + T('Choose JSON file and pictures…'), file),
@@ -5956,7 +6592,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   }
 
   /* ---------- list screen ---------- */
-  var filterState = { search: '', topic: '', source: '', type: '', section: '', grade: '', difficulty: '' };
+  var filterState = { search: '', subject: '', topic: '', source: '', type: '', section: '', grade: '', difficulty: '' };
 
   function render() {
     var listHost = h('div', { class: 'q-list' });
@@ -5978,12 +6614,14 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       var term = filterState.search.trim().toLowerCase();
       // counts on the section tabs follow the other filters
       var others = App.allQuestions().map(L).filter(function (q) {
+        if (filterState.subject && QB.subjectOf(q) !== filterState.subject) return false;
         if (filterState.topic && q.topic !== filterState.topic) return false;
         if (filterState.grade && String(q.grade) !== filterState.grade) return false;
         if (filterState.difficulty && q.difficulty !== filterState.difficulty) return false;
         if (filterState.type && q.type !== filterState.type) return false;
         if (filterState.source === 'builtin' && q.source !== 'builtin') return false;
-        if (filterState.source === 'teacher' && q.source === 'builtin') return false;
+        if (filterState.source === 'teacher' && q.source !== 'teacher') return false;
+        if (filterState.source === 'shared' && q.source !== 'shared') return false;
         if (term && (q.text + ' ' + T(q.topic || '')).toLowerCase().indexOf(term) < 0) return false;
         return true;
       });
@@ -5993,11 +6631,11 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       countEl.textContent = T('{n} of {total} questions', { n: rows.length, total: App.allQuestions().length });
       if (!rows.length) { listHost.appendChild(h('p', { class: 'empty muted' }, T('No questions match.'))); return; }
       rows.forEach(function (q) {
-        var mine = q.source !== 'builtin';
+        var mine = q.source === 'teacher';
         var sec = QB.sectionOf(q);
-        var move = sectionSelect(sec, 'input sec-move sec-' + sec);
-        move.title = T('Move to another section');
-        move.addEventListener('change', function () {
+        var move = q.source === 'shared' ? null : sectionSelect(sec, 'input sec-move sec-' + sec);
+        if (move) move.title = T('Move to another section');
+        if (move) move.addEventListener('change', function () {
           App.setSection(q, move.value).then(function () {
             UI.toast(T('Moved to: {s}', { s: T(QB.SECTION_NAMES[move.value]) }));
             draw();
@@ -6012,6 +6650,13 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
             move,
             mine ? h('button', { class: 'btn', onclick: function () { editQuestion(q).then(function (r) { if (r) draw(); }); } }, T('Edit')) :
               h('button', { class: 'btn btn-ghost', title: T('Make an editable copy'), onclick: function () { editQuestion(q).then(function (r) { if (r) draw(); }); } }, T('Copy & edit')),
+            !mine && q.source === 'shared' && MTB.Sync && MTB.Sync.isAdmin() ? h('button', {
+              class: 'btn-icon danger', title: T('Remove from the shared bank'), 'aria-label': T('Remove from the shared bank'), onclick: function () {
+                UI.confirm(T('Remove from the shared bank'), T('Remove this question for everyone?') + (q.author ? ' (' + q.author + ')' : ''), T('Delete'), true).then(function (ok) {
+                  if (ok) MTB.Teachers.removeShared(q).then(draw).catch(function (e) { UI.toast(MTB.Teachers.errorText(e), 'error'); });
+                });
+              }
+            }, '\uD83D\uDDD1') : null,
             mine ? h('button', {
               class: 'btn-icon danger', title: T('Delete'), 'aria-label': T('Delete question'), onclick: function () {
                 UI.confirm(T('Delete question'), T('Delete this question? Games that already used it keep their record.'), T('Delete'), true).then(function (ok) {
@@ -6036,18 +6681,109 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     draw();
 
     return h('div', { class: 'page' },
-      UI.pageHeader(T('Questions'), [h('button', { class: 'btn', onclick: function () { importJson(draw); } }, '\uD83D\uDCE5 ' + T('Import JSON')),
+      UI.pageHeader(T('Questions'), [h('button', { class: 'btn', onclick: function () { manageSubjects(function () { UI.refresh(); }); } }, '\uD83D\uDDC2 ' + T('Subjects & topics')),
+        h('button', { class: 'btn', onclick: function () { importJson(draw); } }, '\uD83D\uDCE5 ' + T('Import JSON')),
         h('button', { class: 'btn btn-primary', onclick: function () { editQuestion(null).then(function (r) { if (r) draw(); }); } }, '+ ' + T('New question'))]),
+      shareNote(),
       tabsHost,
       h('div', { class: 'filter-bar' },
         search,
-        sel('grade', 'All grades', QB.distinct(all, 'grade').map(function (g) { return [g, T('Grade {n}', { n: g })]; })),
+        QB.subjects(all).length > 1 ? sel('subject', 'All subjects', QB.subjects(all).map(function (s) { return [s, subjectName(s)]; })) : null,
+        sel('grade', 'All grades', QB.distinct(all, 'grade').map(function (g) { return [g, MTB.QuestionBank.gradeLabel(g)]; })),
         sel('difficulty', 'All difficulties', QB.DIFFICULTIES),
         sel('topic', 'All topics', QB.distinct(all, 'topic')),
         sel('type', 'All types', Object.keys(QB.TYPES).map(function (k) { return [k, QB.TYPES[k]]; })),
-        sel('source', 'All sources', [['builtin', 'Built-in'], ['teacher', 'My questions']]),
+        sel('source', 'All sources', [['builtin', 'Built-in'], ['shared', 'Shared bank'], ['teacher', 'My questions']]),
         countEl),
       listHost);
+  }
+
+  /* Who sees the questions written here? */
+  function shareNote() {
+    if (teacherOnline()) return h('p', { class: 'share-note on' }, '\u2601\uFE0F ' + T('You are signed in as the teacher: questions you add, import, edit or delete here are saved in the shared bank — everyone who opens Tornado sees them.'));
+    return h('p', { class: 'share-note' }, '\uD83D\uDCF1 ' + T('Questions you add are saved only on this device. Teacher: sign in to cloud sync (Backup → Cloud sync) to share them with everyone.'), ' ',
+      h('a', { href: '#', onclick: function (e) { e.preventDefault(); UI.go('backup'); } }, '\u2601 ' + T('Cloud sync') + ' \u2192'));
+  }
+
+  /* ---------- Subjects & topics: see, rename, delete; add a question straight into a topic ---------- */
+  function manageSubjects(done) {
+    var body = h('div', { class: 'subj-manager' });
+    var changed = false;
+    function own() { return App.questions; }
+    function saveAll(list, fn) {
+      return list.reduce(function (p, q) { return p.then(function () { fn(q); return App.saveQuestion(q); }); }, Promise.resolve()).then(function () { changed = true; draw(); });
+    }
+    function draw() {
+      UI.clear(body);
+      body.appendChild(h('p', { class: 'muted' }, T('A new subject or topic appears as soon as you save a question with it. Renaming or deleting here changes only your own questions (built-in questions stay).')));
+      body.appendChild(h('button', { class: 'btn btn-primary', onclick: function () { editQuestion(null).then(function (r) { if (r) { changed = true; draw(); } }); } }, '+ ' + T('New question')));
+      var all = App.allQuestions();
+      QB.subjects(all).forEach(function (s) {
+        var inS = all.filter(function (q) { return QB.subjectOf(q) === s; });
+        var mineS = own().filter(function (q) { return QB.subjectOf(q) === s; });
+        var head = h('div', { class: 'subj-head' },
+          h('strong', null, '\uD83D\uDCDA ' + subjectName(s)), h('span', { class: 'muted small' }, T('{n} questions', { n: inS.length })),
+          mineS.length ? h('button', { class: 'btn btn-sm', onclick: function () {
+            UI.prompt(T('Rename subject'), T('Subject'), subjectName(s)).then(function (v) {
+              v = (v || '').trim(); if (!v || v === subjectName(s)) return;
+              saveAll(mineS, function (q) { q.subject = v === T(QB.DEFAULT_SUBJECT) ? '' : v; });
+            });
+          } }, '\u270F\uFE0F ' + T('Rename')) : null,
+          mineS.length ? h('button', { class: 'btn btn-sm btn-danger-ghost', onclick: function () {
+            UI.confirm(T('Delete subject'), T('Delete your {n} questions in “{s}”? This cannot be undone.', { n: mineS.length, s: subjectName(s) }), T('Delete'), true).then(function (ok) {
+              if (!ok) return;
+              mineS.reduce(function (p, q) { return p.then(function () { return App.deleteQuestion(q.id); }); }, Promise.resolve()).then(function () { changed = true; draw(); });
+            });
+          } }, '\uD83D\uDDD1 ' + T('Delete')) : null);
+        function delList(list, title, label) {
+          UI.confirm(title, T('Delete your {n} questions in “{s}”? This cannot be undone.', { n: list.length, s: label }), T('Delete'), true).then(function (ok) {
+            if (!ok) return;
+            list.reduce(function (p, q) { return p.then(function () { return App.deleteQuestion(q.id); }); }, Promise.resolve()).then(function () { changed = true; draw(); });
+          });
+        }
+        var gradeKeys = QB.distinct(inS, 'grade');
+        if (inS.some(function (q) { return !QB.normGrade(q.grade); })) gradeKeys.push('');
+        var rows = gradeKeys.map(function (gk) {
+          var inG = inS.filter(function (q) { return QB.normGrade(q.grade) === gk; });
+          var mineG = mineS.filter(function (q) { return QB.normGrade(q.grade) === gk; });
+          var gHead = h('div', { class: 'grade-head' },
+            h('b', null, '\uD83C\uDF93 ' + (gk ? QB.gradeLabel(gk) : T('No grade'))), h('span', { class: 'muted small' }, ' · ' + T('{n} questions', { n: inG.length })),
+            h('span', { class: 'topic-actions' },
+              h('button', { class: 'btn btn-sm', title: T('Add a question to this topic'), onclick: function () {
+                editQuestion(null, { subject: s === QB.DEFAULT_SUBJECT ? '' : s, grade: gk }).then(function (r) { if (r) { changed = true; draw(); } });
+              } }, '+'),
+              mineG.length ? h('button', { class: 'btn btn-sm', title: T('Rename'), onclick: function () {
+                UI.prompt(T('Rename grade'), T('Grade'), gk).then(function (v) { v = QB.normGrade(v); if (v && v !== gk) saveAll(mineG, function (q) { q.grade = v; }); });
+              } }, '\u270F\uFE0F') : null,
+              mineG.length ? h('button', { class: 'btn btn-sm btn-danger-ghost', title: T('Delete'), onclick: function () { delList(mineG, T('Delete grade'), gk ? QB.gradeLabel(gk) : T('No grade')); } }, '\uD83D\uDDD1') : null));
+          var topics = QB.distinct(inG, 'topic');
+          return h('div', { class: 'grade-block' }, gHead, topics.map(function (tp) {
+          var inT = inG.filter(function (q) { return q.topic === tp; });
+          var mineT = mineG.filter(function (q) { return q.topic === tp; });
+          var grades = gk ? [gk] : [];
+          return h('div', { class: 'topic-row' },
+            h('div', { class: 'topic-name' }, '\uD83D\uDCD6 ', h('b', null, T(tp)), h('span', { class: 'muted small' }, ' · ' + T('{n} questions', { n: inT.length }))),
+            h('div', { class: 'topic-actions' },
+              h('button', { class: 'btn btn-sm', title: T('Add a question to this topic'), onclick: function () {
+                editQuestion(null, { subject: s === QB.DEFAULT_SUBJECT ? '' : s, topic: tp, grade: grades[0] || '' }).then(function (r) { if (r) { changed = true; draw(); } });
+              } }, '+'),
+              mineT.length ? h('button', { class: 'btn btn-sm', onclick: function () {
+                UI.prompt(T('Rename topic'), T('Topic'), tp).then(function (v) { v = (v || '').trim(); if (v && v !== tp) saveAll(mineT, function (q) { q.topic = v; }); });
+              } }, '\u270F\uFE0F') : null,
+              mineT.length ? h('button', { class: 'btn btn-sm btn-danger-ghost', onclick: function () {
+                UI.confirm(T('Delete topic'), T('Delete your {n} questions in “{s}”? This cannot be undone.', { n: mineT.length, s: T(tp) }), T('Delete'), true).then(function (ok) {
+                  if (!ok) return;
+                  mineT.reduce(function (p, q) { return p.then(function () { return App.deleteQuestion(q.id); }); }, Promise.resolve()).then(function () { changed = true; draw(); });
+                });
+              } }, '\uD83D\uDDD1') : null));
+          }));
+        });
+        body.appendChild(h('div', { class: 'subj-card' }, head, rows));
+      });
+    }
+    draw();
+    UI.modal({ title: '\uD83D\uDDC2 ' + T('Subjects & topics'), wide: true, body: body, onClose: function () { if (changed && done) done(); },
+      actions: [{ label: T('Close'), class: 'btn-ghost' }] });
   }
 
   UI.editQuestion = editQuestion;
@@ -6217,6 +6953,15 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     /* ---- 3. questions ---- */
     var all = App.allQuestions();
     var f = st.filter;
+    if (!f.subjects) f.subjects = [];
+    var subjList = QB.subjects(all);
+    f.subjects = f.subjects.filter(function (s) { return subjList.indexOf(s) >= 0; });
+    var inSubj = f.subjects.length ? all.filter(function (q) { return f.subjects.indexOf(QB.subjectOf(q)) >= 0; }) : all;
+    var gradeList = QB.distinct(inSubj, 'grade');
+    f.grades = f.grades.filter(function (g) { return gradeList.indexOf(g) >= 0; });
+    var inGrade = f.grades.length ? inSubj.filter(function (q) { return f.grades.indexOf(QB.normGrade(q.grade)) >= 0; }) : inSubj;
+    var topicList = QB.distinct(inGrade, 'topic');
+    f.topics = f.topics.filter(function (t) { return topicList.indexOf(t) >= 0; });
     function chipGroup(label, key, values) {
       return h('div', { class: 'chip-group' },
         h('span', { class: 'field-label' }, T(label)),
@@ -6226,9 +6971,16 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
           return h('button', {
             class: 'chip-btn' + (on ? ' on' : ''),
             onclick: function () { if (on) f[key].splice(f[key].indexOf(v), 1); else f[key].push(v); redraw(); }
-          }, key === 'grades' ? T('Grade {n}', { n: v }) : T(v));
+          }, key === 'grades' ? MTB.QuestionBank.gradeLabel(v) : key === 'subjects' && v !== QB.DEFAULT_SUBJECT ? v : T(v));
         }));
     }
+    function pick(label, key, values, labelOf, countOf, sort) {
+      var o = UI.pickerOptions(values, labelOf, countOf);
+      if (sort) o.sort(function (a, b) { return a.label.localeCompare(b.label); });
+      return UI.picker({ id: 'setup-' + key, label: label, multi: true, options: o, selected: f[key],
+        onChange: function (v) { f[key] = v; if (key === 'subjects') { f.grades = []; f.topics = []; } if (key === 'grades') f.topics = []; UI.keepScroll(redraw); } });
+    }
+    function subjName(s) { return s === QB.DEFAULT_SUBJECT ? T(s) : s; }
     function toggle(label, key) {
       return h('label', { class: 'toggle' }, h('input', { type: 'checkbox', checked: f[key] !== false, onchange: function (e) { f[key] = e.target.checked; redraw(); } }), label);
     }
@@ -6252,8 +7004,9 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         toggle(T('Built-in questions') + ' (' + MTB.BUILTIN_QUESTIONS.length + ')', 'includeBuiltin'),
         toggle(T('My questions') + ' (' + App.questions.length + ')', 'includeTeacher'),
         h('button', { class: 'btn btn-ghost', onclick: function () { UI.editQuestion(null).then(function (r) { if (r) redraw(); }); } }, '+ ' + T('Write a question now'))),
-      chipGroup('Topic', 'topics', QB.distinct(all, 'topic')),
-      chipGroup('Grade', 'grades', QB.distinct(all, 'grade')),
+      subjList.length > 1 ? pick('\uD83D\uDCDA ' + T('Subject'), 'subjects', subjList, subjName, function (s) { return all.filter(function (q) { return QB.subjectOf(q) === s; }).length; }) : null,
+      gradeList.length ? pick('\uD83C\uDF93 ' + T('Grade'), 'grades', gradeList, QB.gradeLabel, function (g) { return inSubj.filter(function (q) { return QB.normGrade(q.grade) === g; }).length; }) : null,
+      topicList.length ? pick('\uD83D\uDCD6 ' + T('Topic'), 'topics', topicList, T, function (tp) { return inGrade.filter(function (q) { return q.topic === tp; }).length; }, true) : null,
       chipGroup('Difficulty', 'difficulties', QB.DIFFICULTIES),
       sourceBlock(),
       h('p', { class: available ? 'ok-note' : 'warn-note' },
@@ -6365,7 +7118,10 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
     var last = load();
     var st = {
       names: mode === 'solo' ? [last.solo || ''] : (last.friend || ['', '']).slice(0, 2),
+      subject: last.subject || '',
       grades: (last.grades || []).slice(),
+      topics: (last.topics || []).slice(),
+      difficulties: (last.difficulties || []).slice(),
       timerSeconds: typeof last.timerSeconds === 'number' ? last.timerSeconds : 60,
       botLevel: last.botLevel || 'medium'
     };
@@ -6375,8 +7131,24 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
     function redraw() {
       UI.clear(wrap);
+      var QB = MTB.QuestionBank;
       var all = App.allQuestions();
-      var grades = MTB.QuestionBank.distinct(all, 'grade');
+      // step by step: Subject → Grade → Topic; each list shows only what exists for the choices above
+      var subjects = QB.subjects(all);
+      if (st.subject && subjects.indexOf(st.subject) < 0) st.subject = '';
+      var inSubject = st.subject ? all.filter(function (q) { return QB.subjectOf(q) === st.subject; }) : all;
+      var grades = QB.distinct(inSubject, 'grade');
+      st.grades = st.grades.filter(function (g) { return grades.indexOf(g) >= 0; });
+      var inGrade = st.grades.length ? inSubject.filter(function (q) { return st.grades.indexOf(QB.normGrade(q.grade)) >= 0; }) : inSubject;
+      var topics = QB.distinct(inGrade, 'topic');
+      st.topics = st.topics.filter(function (t) { return topics.indexOf(t) >= 0; });
+      var inTopic = st.topics.length ? inGrade.filter(function (q) { return st.topics.indexOf(q.topic) >= 0; }) : inGrade;
+      var diffs = QB.DIFFICULTIES.filter(function (d) { return inTopic.some(function (q) { return q.difficulty === d; }); });
+      st.difficulties = st.difficulties.filter(function (d) { return diffs.indexOf(d) >= 0; });
+      var count = st.difficulties.length ? inTopic.filter(function (q) { return st.difficulties.indexOf(q.difficulty) >= 0; }).length : inTopic.length;
+      var n = subjects.length > 1 ? 1 : 0;
+      function stepNo() { return n ? (n++) + '. ' : ''; }
+      function subjName(s) { return s === QB.DEFAULT_SUBJECT ? T(s) : s; }
       var inputs = st.names.map(function (n, i) {
         var inp = h('input', {
           class: 'input input-xl', value: n, maxlength: '30', autocomplete: 'off',
@@ -6399,12 +7171,26 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
           Object.keys(Q.BOT_LEVELS).map(function (k) { return chip(T(Q.BOT_LEVELS[k].name), st.botLevel === k, function () { st.botLevel = k; }); })) : null,
         h('div', { class: 'chip-group' }, h('span', { class: 'field-label' }, '⏱ ' + T('Time per question')),
           [0, 30, 60, 90].map(function (s) { return chip(s ? T('{n} s', { n: s }) : T('Off'), st.timerSeconds === s, function () { st.timerSeconds = s; }); })),
-        grades.length ? h('div', { class: 'chip-group' }, h('span', { class: 'field-label' }, '🎓 ' + T('Grade')),
-          chip(T('All'), !st.grades.length, function () { st.grades = []; }),
-          grades.map(function (g) {
-            var on = st.grades.indexOf(g) >= 0;
-            return chip(T('Grade {n}', { n: g }), on, function () { if (on) st.grades.splice(st.grades.indexOf(g), 1); else st.grades.push(g); });
+        subjects.length > 1 ? UI.picker({ id: 'quick-subject', label: stepNo() + '\uD83D\uDCDA ' + T('Subject'), multi: false,
+          options: UI.pickerOptions(subjects, subjName, function (s) { return all.filter(function (q) { return QB.subjectOf(q) === s; }).length; }),
+          selected: st.subject ? [st.subject] : [],
+          onChange: function (v) { st.subject = v[0] || ''; st.grades = []; st.topics = []; UI.keepScroll(redraw); } }) : null,
+        grades.length ? UI.picker({ id: 'quick-grade', label: stepNo() + '\uD83C\uDF93 ' + T('Grade'), multi: true,
+          options: UI.pickerOptions(grades, QB.gradeLabel, function (g) { return inSubject.filter(function (q) { return QB.normGrade(q.grade) === g; }).length; }),
+          selected: st.grades,
+          onChange: function (v) { st.grades = v; st.topics = []; UI.keepScroll(redraw); } }) : null,
+        topics.length > 1 ? UI.picker({ id: 'quick-topic', label: stepNo() + '\uD83D\uDCD6 ' + T('Topic'), multi: true,
+          options: UI.pickerOptions(topics, T, function (tp) { return inGrade.filter(function (q) { return q.topic === tp; }).length; })
+            .sort(function (a, b) { return a.label.localeCompare(b.label); }),
+          selected: st.topics,
+          onChange: function (v) { st.topics = v; UI.keepScroll(redraw); } }) : null,
+        diffs.length > 1 ? h('div', { class: 'chip-group step-group' }, h('span', { class: 'field-label' }, stepNo() + '\uD83D\uDCCA ' + T('Difficulty')),
+          chip(T('All'), !st.difficulties.length, function () { st.difficulties = []; }),
+          diffs.map(function (d) {
+            var on = st.difficulties.indexOf(d) >= 0;
+            return chip(T(d), on, function () { if (on) st.difficulties.splice(st.difficulties.indexOf(d), 1); else st.difficulties.push(d); });
           })) : null,
+        h('p', { class: count ? 'ok-note' : 'warn-note' }, count ? T('{n} questions to play with.', { n: count }) : T('No questions for this choice yet.')),
         h('p', { class: 'muted small' }, st.timerSeconds ? T('When the time runs out, the answer counts as missed.') : T('No time limit.')),
         h('button', { class: 'btn btn-primary btn-xl btn-block quick-start', onclick: start }, '▶ ' + T('Start playing'))));
       var first = wrap.querySelector('input');
@@ -6416,9 +7202,9 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       if (mode === 'friend' && names[0] && names[0] === names[1]) { UI.toast(T('Please use two different names.'), 'warn'); return; }
       var v = load();
       if (mode === 'solo') v.solo = names[0]; else v.friend = names;
-      v.grades = st.grades; v.timerSeconds = st.timerSeconds; v.botLevel = st.botLevel;
+      v.subject = st.subject; v.topics = st.topics; v.difficulties = st.difficulties; v.grades = st.grades; v.timerSeconds = st.timerSeconds; v.botLevel = st.botLevel;
       save(v);
-      var game = Q.createQuickGame({ mode: mode, names: names, botLevel: st.botLevel, timerSeconds: st.timerSeconds, grades: st.grades }, { rng: Math.random, now: Date.now });
+      var game = Q.createQuickGame({ mode: mode, names: names, botLevel: st.botLevel, timerSeconds: st.timerSeconds, grades: st.grades, topics: st.topics, difficulties: st.difficulties, subjects: st.subject ? [st.subject] : [] }, { rng: Math.random, now: Date.now });
       MTB.Sfx.play('next');
       App.saveGame(game).then(function () { UI.go('game', { id: game.id, game: game }); });
     }
@@ -6950,6 +7736,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       used.hint ? h('p', { class: 'help-note' }, '\uD83D\uDCA1 ' + used.hint) : null);
   }
   function makeHint(q) {
+    if (q.hint) return String(q.hint);   // the teacher's own hint comes first
     var ans = String(Checker.displayAnswer(q) || '').trim();
     var kind = Checker.answerKind(q);
     if (q.explanation) {
@@ -7020,7 +7807,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
 
     box.appendChild(h('div', { class: 'q-head' },
       h('span', { class: 'q-label' }, total > 1 ? T('Question {n} of {total}', { n: qi + 1, total: total }) : T('Question')),
-      q && (q.topic || q.grade) ? h('span', { class: 'muted small' }, [T(q.topic), q.grade ? T('Grade {n}', { n: q.grade }) : ''].filter(Boolean).join(' · ')) : null,
+      q && (q.topic || q.grade) ? h('span', { class: 'muted small' }, [T(q.topic), q.grade ? MTB.QuestionBank.gradeLabel(q.grade) : ''].filter(Boolean).join(' · ')) : null,
       tools));
 
     if (!q) {
@@ -7418,7 +8205,7 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
         list.appendChild(h('button', {
           class: 'q-pick' + (used[q.id] ? ' used' : ''),
           onclick: function () { close(); G.drafts[qi] = ''; act(function () { E.setQuestion(G.game, qi, MTB.QuestionBank.snapshot(q), ctx()); }); }
-        }, h('span', null, q.text), h('span', { class: 'muted small' }, [T(q.topic), q.grade ? T('Grade {n}', { n: q.grade }) : '', T(q.difficulty), used[q.id] ? T('used') : ''].filter(Boolean).join(' · '))));
+        }, h('span', null, q.text), h('span', { class: 'muted small' }, [T(q.topic), q.grade ? MTB.QuestionBank.gradeLabel(q.grade) : '', T(q.difficulty), used[q.id] ? T('used') : ''].filter(Boolean).join(' · '))));
       });
     }
     search.addEventListener('input', drawList);
