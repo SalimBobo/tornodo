@@ -1,0 +1,248 @@
+{
+  "format": "tornado-questions",
+  "title": "O'zbekiston tarixi: Buyuk siymolar, Jadidlar va tarixiy obidalar",
+  "subject": "O'zbekiston tarixi",
+  "grade": "8",
+  "topic": "Buyuk siymolar, Jadidlar va tarixiy obidalar",
+  "section": "current",
+  "questions": [
+    {
+      "id": "uz_hist_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "8",
+      "text": "Ushbu haykalda tasvirlangan buyuk sarkarda va davlat arbobini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1U5e16DLEND1GwKQfEIEPHFH831WtqLCKt68TPylmRVV6lI6Epa124g&s=10",
+      "options": [
+        "Jaloliddin Manguberdi",
+        "Amir Temur",
+        "Zahiriddin Muhammad Bobur",
+        "Mirzo Ulug'bek"
+      ],
+      "correct": "B",
+      "hint": "Toshkent markazidagi xiyobonda otliq holda tasvirlangan Sohibqiron.",
+      "explanation": "Bu Toshkent shahridagi Amir Temur xiyobonida o'rnatilgan Sohibqiron Amir Temur haykalidir."
+    },
+    {
+      "id": "uz_hist_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "7",
+      "text": "Urganch shahrida joylashgan ushbu yodgorlik majmuasi kimga bag'ishlangan?",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwDBAFXC1eKoKHQNgZWbhjdcK3-xvlb2loyWoLU2DOAQbEss9Fru_5KkTE&s=10",
+      "options": [
+        "Jaloliddin Manguberdi",
+        "Al-Xorazmiy",
+        "Amir Temur",
+        "Najmiddin Kubro"
+      ],
+      "correct": "A",
+      "hint": "Mo'g'ul bosqinchilariga qarshi mardona kurashgan Xorazmshohlar sulolasi vakili.",
+      "explanation": "Urganch shahridagi ushbu majmua buyuk sarkarda Jaloliddin Manguberdi xotirasiga bunyod etilgan."
+    },
+    {
+      "id": "uz_hist_03",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "7",
+      "text": "Algebra fanining asoschisi bo'lgan IX asr buyuk matematigi va astronomini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScgqVHVjvYelwgEGjeiGXtkUc8ZKKWWWwho6IcxudrAOWbVSNGWz63MmDQ&s=10",
+      "options": [
+        "Abu Ali ibn Sino",
+        "Abu Rayhon Beruniy",
+        "Muhammad ibn Muso al-Xorazmiy",
+        "Ahmad al-Farg'oniy"
+      ],
+      "correct": "C",
+      "hint": "«Algoritm» atamasi ham aynan shu alloma nomidan kelib chiqqan.",
+      "explanation": "Muhammad ibn Muso al-Xorazmiy «Al-jabr val-muqobala» asari bilan algebra faniga asos solgan."
+    },
+    {
+      "id": "uz_hist_04",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "7",
+      "text": "Yer radiusini o'lchagan hamda astronomiya va geografiyaga oid buyuk asarlar yaratgan xorazmlik qomusiy olim kim?",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjmcphsgDxtKMLZSBLCfLkQi8aaLu8-xydTaAF19TvTYYwVHQDLJkNUNg&s=10",
+      "options": [
+        "Muhammad ibn Muso al-Xorazmiy",
+        "Mirzo Ulug'bek",
+        "Abu Rayhon Beruniy",
+        "Mahmud Zamaxshariy"
+      ],
+      "correct": "C",
+      "hint": "«Qadimgi xalqlardan qolgan yodgorliklar» va «Hindiston» asarlari muallifi.",
+      "explanation": "Abu Rayhon Beruniy o'rta asrlarning buyuk qomusiy olimi bo'lib, Yer shari o'lchamlarini yuqori aniqlikda hisoblagan."
+    },
+    {
+      "id": "uz_hist_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "6",
+      "text": "«Vatanim», «Ulug'imsan, Vatanim» kabi mashhur she'rlar muallifi, O'zbekiston xalq shoirini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLAbT23aBImd9MWFfMjGD1kxShIt65-fWexNrlmjldf88WBHXM4n5fzs-c&s=10",
+      "options": [
+        "Erkin Vohidov",
+        "Abdulla Oripov",
+        "Muhammad Yusuf",
+        "Hamid Olimjon"
+      ],
+      "correct": "C",
+      "hint": "Andijonning Marhamat tumanida tug'ilgan xalqchil shoir.",
+      "explanation": "O'zbekiston xalq shoiri Muhammad Yusuf (1954–2001) Vatan haqidagi samimiy she'rlari bilan mashhur."
+    },
+    {
+      "id": "uz_hist_06",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "9",
+      "text": "Samarqandlik jadidchilik harakati yetakchisi, «Padarkush» dramasi muallifi va «Samarqand» gazetasi noshirini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR7MXVgzANuBu52-0zGpHZiaK9gSjiRhkP6yGiGnhe6ugfvpojWMZLHWmb&s=10",
+      "options": [
+        "Abdulla Avloniy",
+        "Mahmudxo'ja Behbudiy",
+        "Munavvarqori Abdurashidxonov",
+        "Abdurauf Fitrat"
+      ],
+      "correct": "B",
+      "hint": "Turkiston jadidchiligining otasi hisoblanadi; «Oyna» jurnalini ham chiqargan.",
+      "explanation": "Mahmudxo'ja Behbudiy o'zbek dramaturgiyasining ilk namunasi — «Padarkush» dramasini yozgan."
+    },
+    {
+      "id": "uz_hist_07",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "9",
+      "text": "«Turkiy guliston yoxud axloq» asari muallifi, mashhur jadid ma'rifatparvarini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYiR8LVj125qK9AMDhuJ1Uw8jLcVuOSxNPfZYaY00FyeFy_2imLiXaosn&s=10",
+      "options": [
+        "Abdulla Avloniy",
+        "Abdulla Qodiriy",
+        "Abdulhamid Cho'lpon",
+        "Mahmudxo'ja Behbudiy"
+      ],
+      "correct": "A",
+      "hint": "«Tarbiya biz uchun yo hayot — yo mamot...» degan mashhur hikmatli so'zlar muallifi.",
+      "explanation": "Abdulla Avloniy yangi usul maktablari uchun darsliklar va «Turkiy guliston yoxud axloq» asarini yaratgan."
+    },
+    {
+      "id": "uz_hist_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "9",
+      "text": "O'zbek romanchiligi asoschisi, «O'tkan kunlar» va «Mehrobdan chayon» romanlari muallifini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOaY9Ifp5YkVdxZIDGaPa-_GUFwTVGf7yXZGRT2eLWrqhzutHGdahs7Wvl&s=10",
+      "options": [
+        "Abdulhamid Cho'lpon",
+        "Abdurauf Fitrat",
+        "Abdulla Qodiriy",
+        "Usmon Nosir"
+      ],
+      "correct": "C",
+      "hint": "«Julqunboy» taxallusi bilan hajviy asarlar ham yozgan adib.",
+      "explanation": "Abdulla Qodiriy «O'tkan kunlar» asari bilan o'zbek adabiyotida romanchilik maktabiga asos solgan."
+    },
+    {
+      "id": "uz_hist_09",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "9",
+      "text": "«Kecha va kunduz» romani hamda ko'plab vatanparvarlik she'rlari muallifi bo'lgan jadid shoirni aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKWpuUytjdHiy7ohzlvQYWhdkojdjW9WskKL3ihfF9LVadftzJ5l_5buo&s=10",
+      "options": [
+        "Abdulla Qodiriy",
+        "Abdulhamid Cho'lpon",
+        "Abdulla Avloniy",
+        "Munavvarqori Abdurashidxonov"
+      ],
+      "correct": "B",
+      "hint": "«Go'zal Turkiston» va «Binafsha» she'rlari muallifi.",
+      "explanation": "Abdulhamid Sulaymon o'g'li Cho'lpon XX asr o'zbek she'riyati va nasrining yirik namoyandasidir."
+    },
+    {
+      "id": "uz_hist_10",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "9",
+      "text": "Buxoroda tug'ilgan jadid olimi, tarixchi va «Abulfayzxon» dramasi muallifini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3cgIl5KMkmzXE2lv9GQFb1nlqLXH9lKBh7IsoNgT482w5TdxKgowCEwy7&s=10",
+      "options": [
+        "Mahmudxo'ja Behbudiy",
+        "Abdurauf Fitrat",
+        "Abdulla Qodiriy",
+        "Abdulla Avloniy"
+      ],
+      "correct": "B",
+      "hint": "«Munozara» va «Hind sayyohi bayonoti» asarlarini ham yozgan professor.",
+      "explanation": "Abdurauf Fitrat Buxoro jadidchiligining yetakchi nazariyotchisi, olim va dramaturg bo'lgan."
+    },
+    {
+      "id": "uz_hist_11",
+      "type": "mc",
+      "difficulty": "hard",
+      "grade": "9",
+      "text": "Toshkentda ilk «usuli jadid» maktablarini ochgan va «Xurshid» gazetasiga muharrirlik qilgan jadid yetakchisini aniqlang:",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2rzg5K3lRM8mahhYE0Hk9ruYT63TGk-LoEJ7cjM68AuvDQrxAvkR6bU&s=10",
+      "options": [
+        "Munavvarqori Abdurashidxonov",
+        "Mahmudxo'ja Behbudiy",
+        "Abdulhamid Cho'lpon",
+        "Muhammad Yusuf"
+      ],
+      "correct": "A",
+      "hint": "«Adibi avval» va «Adibi soniy» darsliklari muallifi.",
+      "explanation": "Munavvarqori Abdurashidxonov Toshkent jadidlarining yo'lboshchisi va yangi usul maktablari asoschisidir."
+    },
+    {
+      "id": "uz_hist_12",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "8",
+      "text": "Samarqand shahrining markazida joylashgan ushbu uch madrasali mashhur me'moriy majmuaning nomi nima?",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNOyVJE945sdYfEcvfQmnp73Hngrz9yPJXrUggWCpT4CgHlTRpMNqJWvQ&s=10",
+      "options": [
+        "Ark qal'asi",
+        "Registon maydoni",
+        "Ichan qal'a",
+        "Chor Minor"
+      ],
+      "correct": "B",
+      "hint": "Ulug'bek, Sherdor va Tillakori madrasalaridan tashkil topgan ansambl.",
+      "explanation": "Registon maydoni Samarqandning markazida joylashgan uchta muhtasham madrasadan iborat majmuadir."
+    },
+    {
+      "id": "uz_hist_13",
+      "type": "mc",
+      "difficulty": "easy",
+      "grade": "7",
+      "text": "Xiva shahridagi YUNESKO Jahon merosi ro'yxatiga kiritilgan ushbu qadimiy ichki qal'a qanday ataladi?",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNWbmx7x8rLHYc5RdKGZtIYsdLTKEuqu34jc2gVAENqZfvBmC8Qkt1PfDC&s=10",
+      "options": [
+        "Shahrisabz tarixiy markazi",
+        "Poi Kalon majmuasi",
+        "Ichan qal'a",
+        "Bibixonim masjidi"
+      ],
+      "correct": "C",
+      "hint": "Baland paxsa devorlar bilan o'ralgan «ochiq osmon ostidagi muzey-shahar».",
+      "explanation": "Ichan qal'a Xiva shahrining qadimiy ichki qal'asi bo'lib, 1990-yilda YUNESKO ro'yxatiga kiritilgan."
+    },
+    {
+      "id": "uz_hist_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "grade": "7",
+      "text": "Buxoro shahrida joylashgan XII asrga oid ushbu mashhur me'moriy obidaning nomi nima?",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIF5jsA-RS4pvhDkAlBMUy6qqh4EXw0BDe7fX8uSrQbNxIEPmodSenkU&s=10",
+      "options": [
+        "Minorai Kalon",
+        "Kalta Minor",
+        "Go'ri Amir maqbarasi",
+        "Ko'kaldosh madrasasi"
+      ],
+      "correct": "A",
+      "hint": "1127-yilda Arslonxon davrida pishiq g'ishtdan qurilgan baland minora.",
+      "explanation": "Minorai Kalon Buxorodagi Poi Kalon majmuasining eng baland (46,5 m) tarixiy obidasidir."
+    }
+  ]
+}
