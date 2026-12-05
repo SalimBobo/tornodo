@@ -1,0 +1,490 @@
+{
+  "format": "tornado-questions",
+  "title": "Matematika: Geometrik shakllardagi burchaklar (6-sinf)",
+  "subject": "Matematika",
+  "grade": "6",
+  "topic": "Geometrik shakllardagi burchaklar",
+  "section": "current",
+  "questions": [
+    {
+      "id": "uz_math6_ang_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Rasmdagi teng tomonli uchburchakda belgilangan a burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,42.0 122.0,212.0 318.0,212.0\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"175.3\" y1=\"129.5\" x2=\"166.7\" y2=\"124.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"207.0\" x2=\"220.0\" y2=\"217.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"264.7\" y1=\"129.5\" x2=\"273.3\" y2=\"124.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 306.0 191.2 A 24.0 24.0 0 0 0 294.0 212.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 303.8 187.3 A 28.5 28.5 0 0 0 289.5 212.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"279.9\" y=\"190.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">a</text></svg>",
+      "options": [
+        "60°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "correct": "A",
+      "hint": "Teng tomonli uchburchakning uchala ichki burchagi o‘zaro teng.",
+      "explanation": "Uchburchakning ichki burchaklari yig‘indisi 180° ga teng. Teng tomonli uchburchakda barcha burchaklar teng: a = 180° ÷ 3 = 60°."
+    },
+    {
+      "id": "uz_math6_ang_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Rasmdagi teng yonli uchburchakda belgilangan b burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"315.7,90.6 95.0,208.0 345.0,208.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"207.7\" y1=\"153.7\" x2=\"203.0\" y2=\"144.9\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"203.0\" x2=\"220.0\" y2=\"213.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 126.8 191.1 A 36.0 36.0 0 0 1 131.0 208.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"157.1\" y=\"192.5\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">28°</text><path d=\"M 296.3 101.0 A 22.0 22.0 0 0 0 321.1 112.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"298.2\" y=\"129.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">76°</text><path d=\"M 339.4 185.7 A 23.0 23.0 0 0 0 322.0 208.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 338.3 181.3 A 27.5 27.5 0 0 0 317.5 208.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"311.1\" y=\"181.5\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">b</text></svg>",
+      "options": [
+        "28°",
+        "76°",
+        "52°",
+        "66°"
+      ],
+      "correct": "B",
+      "hint": "Teng tomonlar qarshisida yotgan burchaklar o‘zaro teng bo‘ladi.",
+      "explanation": "Chiziqchalar bilan belgilangan ikkita teng tomon qarshisidagi burchaklar teng: b = 76°. Tekshirish: 28° + 76° + 76° = 180°."
+    },
+    {
+      "id": "uz_math6_ang_03",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Uchburchakning ikkita burchagi 110° va 32° ga teng. Belgilangan c burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"335.0,65.0 230.0,212.0 100.0,175.0\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M 242.8 194.1 A 22.0 22.0 0 0 0 208.8 206.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"215.8\" y=\"171.4\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">110°</text><path d=\"M 306.0 78.6 A 32.0 32.0 0 0 0 316.4 91.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"292.0\" y=\"100.8\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">32°</text><path d=\"M 127.2 162.3 A 30.0 30.0 0 0 1 128.9 183.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 131.2 160.4 A 34.5 34.5 0 0 1 133.2 184.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"151.8\" y=\"170.8\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">c</text></svg>",
+      "options": [
+        "48°",
+        "42°",
+        "38°",
+        "28°"
+      ],
+      "correct": "C",
+      "hint": "Uchburchak ichki burchaklari yig‘indisi 180° ga teng.",
+      "explanation": "c = 180° − (110° + 32°) = 180° − 142° = 38°."
+    },
+    {
+      "id": "uz_math6_ang_04",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "To‘g‘ri burchakli uchburchakning o‘tkir burchaklaridan biri 33° ga teng. Belgilangan d burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"270.8,90.8 95.0,205.0 345.0,205.0\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"259.1,98.4 266.7,110.2 278.5,102.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.0\" stroke-linejoin=\"round\"/><path d=\"M 123.5 186.5 A 34.0 34.0 0 0 1 129.0 205.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"152.5\" y=\"188.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">33°</text><path d=\"M 331.9 184.9 A 24.0 24.0 0 0 0 321.0 205.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 329.5 181.1 A 28.5 28.5 0 0 0 316.5 205.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"306.3\" y=\"184.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">d</text></svg>",
+      "options": [
+        "67°",
+        "47°",
+        "63°",
+        "57°"
+      ],
+      "correct": "D",
+      "hint": "To‘g‘ri burchak 90° ga teng. Uchburchak burchaklari yig‘indisi 180°.",
+      "explanation": "d = 180° − (90° + 33°) = 90° − 33° = 57°."
+    },
+    {
+      "id": "uz_math6_ang_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Rasmdagi teng yonli to‘g‘ri burchakli uchburchakda belgilangan f burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"150.0,57.0 150.0,212.0 305.0,212.0\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"150.0,197.0 165.0,197.0 165.0,212.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.0\" stroke-linejoin=\"round\"/><line x1=\"155.0\" y1=\"134.5\" x2=\"145.0\" y2=\"134.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"207.0\" x2=\"227.5\" y2=\"217.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 286.6 193.6 A 26.0 26.0 0 0 0 279.0 212.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 283.4 190.4 A 30.5 30.5 0 0 0 274.5 212.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"262.5\" y=\"194.4\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">f</text></svg>",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "correct": "A",
+      "hint": "To‘g‘ri burchak 90° va ikkita o‘tkir burchak o‘zaro teng.",
+      "explanation": "f = (180° − 90°) ÷ 2 = 90° ÷ 2 = 45°."
+    },
+    {
+      "id": "uz_math6_ang_06",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "ABC — to‘g‘ri chiziq. ∠ABD = 125° bo‘lsa, ∠DBC ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"75.0\" y1=\"195.0\" x2=\"365.0\" y2=\"195.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"195.0\" x2=\"292.4\" y2=\"84.4\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"215.0\" cy=\"195.0\" r=\"3.2\" fill=\"#1f2937\"/><path d=\"M 229.9 173.7 A 26.0 26.0 0 0 0 189.0 195.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"191.9\" y=\"150.6\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">125°</text><path d=\"M 241.0 195.0 A 26.0 26.0 0 0 0 229.9 173.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 245.5 195.0 A 30.5 30.5 0 0 0 232.5 170.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"257.6\" y=\"172.8\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"62.0\" y=\"195.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"215.0\" y=\"216.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"378.0\" y=\"195.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"302.4\" y=\"74.4\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "65°",
+        "55°",
+        "45°",
+        "75°"
+      ],
+      "correct": "B",
+      "hint": "Yoyiq burchak 180° ga teng (qo‘shni burchaklar yig‘indisi 180°).",
+      "explanation": "∠DBC = 180° − 125° = 55°."
+    },
+    {
+      "id": "uz_math6_ang_07",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "AOB va COD to‘g‘ri chiziqlar O nuqtada kesishadi. ∠BOC = 162° bo‘lsa, ∠AOD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"75.8\" y1=\"153.2\" x2=\"364.2\" y2=\"122.8\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.5\" y1=\"197.0\" x2=\"352.5\" y2=\"79.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"138.0\" r=\"3.2\" fill=\"#1f2937\"/><path d=\"M 243.9 135.5 A 24.0 24.0 0 0 1 198.1 147.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"231.4\" y=\"180.5\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">162°</text><path d=\"M 196.1 140.5 A 24.0 24.0 0 0 1 241.9 128.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 191.7 141.0 A 28.5 28.5 0 0 1 246.0 126.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"208.6\" y=\"95.5\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"62.8\" y=\"153.2\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"377.2\" y=\"122.8\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"75.5\" y=\"203.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"364.5\" y=\"73.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"220.0\" y=\"120.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text></svg>",
+      "options": [
+        "18°",
+        "72°",
+        "162°",
+        "108°"
+      ],
+      "correct": "C",
+      "hint": "Ikki to‘g‘ri chiziq kesishishidan hosil bo‘lgan vertikal burchaklar o‘zaro teng.",
+      "explanation": "∠AOD va ∠BOC vertikal burchaklar bo‘lgani uchun ∠AOD = ∠BOC = 162°."
+    },
+    {
+      "id": "uz_math6_ang_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "AOB va COD to‘g‘ri chiziqlar O nuqtada kesishadi. ∠BOC = 162° bo‘lsa, ∠DOB ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"75.8\" y1=\"153.2\" x2=\"364.2\" y2=\"122.8\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.5\" y1=\"197.0\" x2=\"352.5\" y2=\"79.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"138.0\" r=\"3.2\" fill=\"#1f2937\"/><path d=\"M 243.9 135.5 A 24.0 24.0 0 0 1 198.1 147.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"231.4\" y=\"180.5\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">162°</text><path d=\"M 262.0 119.3 A 46.0 46.0 0 0 1 265.7 133.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 266.1 117.5 A 50.5 50.5 0 0 1 270.2 132.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"289.5\" y=\"119.4\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"62.8\" y=\"153.2\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"377.2\" y=\"122.8\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"75.5\" y=\"203.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"364.5\" y=\"73.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"220.0\" y=\"120.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text></svg>",
+      "options": [
+        "162°",
+        "28°",
+        "38°",
+        "18°"
+      ],
+      "correct": "D",
+      "hint": "COD — to‘g‘ri chiziq, demak ∠BOC va ∠DOB qo‘shni burchaklar.",
+      "explanation": "∠DOB = 180° − 162° = 18°."
+    },
+    {
+      "id": "uz_math6_ang_09",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "ABCD — parallelogramm. ∠BCD = 69° bo‘lsa, ∠DAB ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"115.0,135.0 215.0,55.0 335.0,135.0 235.0,215.0\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M 315.0 121.7 A 24.0 24.0 0 0 0 316.3 150.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"137.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">69°</text><path d=\"M 133.7 120.0 A 24.0 24.0 0 0 1 135.0 148.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 137.3 117.2 A 28.5 28.5 0 0 1 138.7 150.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"133.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"98.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"215.0\" y=\"38.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"352.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"235.0\" y=\"233.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "69°",
+        "111°",
+        "21°",
+        "121°"
+      ],
+      "correct": "A",
+      "hint": "Parallelogrammning qarama-qarshi burchaklari o‘zaro teng.",
+      "explanation": "Parallelogrammda qarama-qarshi burchaklar teng bo‘lgani uchun ∠DAB = ∠BCD = 69°."
+    },
+    {
+      "id": "uz_math6_ang_10",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "EFGH — romb. ∠HEF = 50° bo‘lsa, ∠FGH ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,42.0 285.0,135.0 220.0,228.0 155.0,135.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"256.6\" y1=\"85.6\" x2=\"248.4\" y2=\"91.4\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"256.6\" y1=\"184.4\" x2=\"248.4\" y2=\"178.6\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"183.4\" y1=\"184.4\" x2=\"191.6\" y2=\"178.6\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"183.4\" y1=\"85.6\" x2=\"191.6\" y2=\"91.4\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 204.0 65.0 A 28.0 28.0 0 0 0 236.0 65.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"92.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">50°</text><path d=\"M 204.0 205.0 A 28.0 28.0 0 0 1 236.0 205.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 201.4 201.4 A 32.5 32.5 0 0 1 238.6 201.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"178.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"220.0\" y=\"24.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"302.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text><text x=\"220.0\" y=\"246.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">G</text><text x=\"138.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">H</text></svg>",
+      "options": [
+        "130°",
+        "50°",
+        "40°",
+        "100°"
+      ],
+      "correct": "B",
+      "hint": "Rombning qarama-qarshi burchaklari o‘zaro teng.",
+      "explanation": "Rombda qarama-qarshi burchaklar teng: ∠FGH = ∠HEF = 50°."
+    },
+    {
+      "id": "uz_math6_ang_11",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning uchidagi burchagi 105° ga teng. Belgilangan e burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,62.0 77.2,171.6 362.8,171.6\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"151.6\" y1=\"120.8\" x2=\"145.6\" y2=\"112.8\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"294.4\" y1=\"112.8\" x2=\"288.4\" y2=\"120.8\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 201.0 76.6 A 24.0 24.0 0 0 0 239.0 76.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"106.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">105°</text><path d=\"M 105.8 149.7 A 36.0 36.0 0 0 1 113.2 171.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 109.3 146.9 A 40.5 40.5 0 0 1 117.7 171.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"134.0\" y=\"152.3\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">e</text></svg>",
+      "options": [
+        "37,5°",
+        "75°",
+        "35,5°",
+        "42,5°"
+      ],
+      "correct": "A",
+      "hint": "Teng yonli uchburchakning asosidagi ikkita burchagi o‘zaro teng.",
+      "explanation": "e = (180° − 105°) ÷ 2 = 75° ÷ 2 = 37,5°."
+    },
+    {
+      "id": "uz_math6_ang_12",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Quyidagi shaklda ∠AOD = 46°, ∠COB = 81° va ∠DOC to‘g‘ri burchak ekani ma’lum. ∠BOA ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"145.0\" x2=\"126.6\" y2=\"58.7\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"145.0\" x2=\"333.5\" y2=\"164.6\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"145.0\" x2=\"210.0\" y2=\"250.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"145.0\" x2=\"85.0\" y2=\"145.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"145.0\" r=\"3.2\" fill=\"#1f2937\"/><polyline points=\"196.0,145.0 196.0,159.0 210.0,159.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.0\" stroke-linejoin=\"round\"/><path d=\"M 190.5 124.9 A 28.0 28.0 0 0 0 182.0 145.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"162.1\" y=\"124.7\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">46°</text><path d=\"M 233.7 148.8 A 24.0 24.0 0 0 1 210.0 169.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"239.2\" y=\"179.2\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">81°</text><path d=\"M 193.3 127.7 A 24.0 24.0 0 0 1 233.7 148.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 190.2 124.5 A 28.5 28.5 0 0 1 238.1 149.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"230.3\" y=\"106.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"116.6\" y=\"48.7\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"347.5\" y=\"166.6\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"210.0\" y=\"265.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"71.0\" y=\"145.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"224.0\" y=\"131.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text></svg>",
+      "options": [
+        "133°",
+        "143°",
+        "153°",
+        "127°"
+      ],
+      "correct": "B",
+      "hint": "Bir nuqta atrofidagi barcha burchaklar yig‘indisi 360° ga teng.",
+      "explanation": "∠BOA = 360° − (46° + 90° + 81°) = 360° − 217° = 143°."
+    },
+    {
+      "id": "uz_math6_ang_13",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "ABCD — parallelogramm. ∠BCD = 69° bo‘lsa, ∠ABC ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"115.0,135.0 215.0,55.0 335.0,135.0 235.0,215.0\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M 315.0 121.7 A 24.0 24.0 0 0 0 316.3 150.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"137.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">69°</text><path d=\"M 197.8 68.7 A 22.0 22.0 0 0 0 233.3 67.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 194.3 71.6 A 26.5 26.5 0 0 0 237.0 69.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"216.8\" y=\"97.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"98.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"215.0\" y=\"38.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"352.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"235.0\" y=\"233.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "69°",
+        "101°",
+        "111°",
+        "121°"
+      ],
+      "correct": "C",
+      "hint": "Parallelogrammning bir tomoniga yopishgan burchaklari yig‘indisi 180° ga teng.",
+      "explanation": "∠ABC + ∠BCD = 180°, shuning uchun ∠ABC = 180° − 69° = 111°."
+    },
+    {
+      "id": "uz_math6_ang_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "EFGH — romb. ∠HEF = 50° bo‘lsa, ∠GHE ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,42.0 285.0,135.0 220.0,228.0 155.0,135.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"256.6\" y1=\"85.6\" x2=\"248.4\" y2=\"91.4\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"256.6\" y1=\"184.4\" x2=\"248.4\" y2=\"178.6\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"183.4\" y1=\"184.4\" x2=\"191.6\" y2=\"178.6\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"183.4\" y1=\"85.6\" x2=\"191.6\" y2=\"91.4\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 204.0 65.0 A 28.0 28.0 0 0 0 236.0 65.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"92.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">50°</text><path d=\"M 166.5 118.6 A 20.0 20.0 0 0 1 166.5 151.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 169.0 114.9 A 24.5 24.5 0 0 1 169.0 155.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"193.0\" y=\"135.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"220.0\" y=\"24.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"302.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">F</text><text x=\"220.0\" y=\"246.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">G</text><text x=\"138.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">H</text></svg>",
+      "options": [
+        "50°",
+        "140°",
+        "120°",
+        "130°"
+      ],
+      "correct": "D",
+      "hint": "Rombning qo‘shni (bir tomoniga yopishgan) burchaklari yig‘indisi 180° ga teng.",
+      "explanation": "∠GHE = 180° − 50° = 130°."
+    },
+    {
+      "id": "uz_math6_ang_15",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "KLMN — trapetsiya (KL ∥ NM). ∠KNM = 65° bo‘lsa, ∠NKL ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"165.0,65.0 295.0,65.0 330.0,205.0 110.0,205.0\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"223.0,69.5 232.1,65.0 223.0,60.5\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"213.0,209.6 222.1,205.0 213.0,200.4\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 119.1 181.7 A 25.0 25.0 0 0 1 135.0 205.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"178.5\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">65°</text><path d=\"M 273.0 65.0 A 22.0 22.0 0 0 0 300.3 86.3\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"269.2\" y=\"98.1\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">108°</text><path d=\"M 157.0 85.5 A 22.0 22.0 0 0 0 187.0 65.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 155.3 89.7 A 26.5 26.5 0 0 0 191.5 65.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"188.7\" y=\"99.7\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"155.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">K</text><text x=\"303.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">L</text><text x=\"345.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"95.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text></svg>",
+      "options": [
+        "115°",
+        "108°",
+        "125°",
+        "65°"
+      ],
+      "correct": "A",
+      "hint": "Trapetsiyaning yon tomoniga yopishgan burchaklari yig‘indisi 180° ga teng.",
+      "explanation": "KL ∥ NM bo‘lgani uchun ∠NKL + ∠KNM = 180°. Demak, ∠NKL = 180° − 65° = 115°."
+    },
+    {
+      "id": "uz_math6_ang_16",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "KLMN — trapetsiya (KL ∥ NM). ∠KLM = 108° bo‘lsa, ∠LMN ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"165.0,65.0 295.0,65.0 330.0,205.0 110.0,205.0\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"223.0,69.5 232.1,65.0 223.0,60.5\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"213.0,209.6 222.1,205.0 213.0,200.4\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 119.1 181.7 A 25.0 25.0 0 0 1 135.0 205.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"178.5\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">65°</text><path d=\"M 273.0 65.0 A 22.0 22.0 0 0 0 300.3 86.3\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"269.2\" y=\"98.1\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">108°</text><path d=\"M 323.9 180.7 A 25.0 25.0 0 0 0 305.0 205.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 322.8 176.4 A 29.5 29.5 0 0 0 300.5 205.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"293.7\" y=\"176.7\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"155.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">K</text><text x=\"303.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">L</text><text x=\"345.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">M</text><text x=\"95.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">N</text></svg>",
+      "options": [
+        "65°",
+        "72°",
+        "82°",
+        "108°"
+      ],
+      "correct": "B",
+      "hint": "Parallel asoslar orasidagi bir tomonli ichki burchaklar yig‘indisi 180°.",
+      "explanation": "∠LMN + ∠KLM = 180°, shuning uchun ∠LMN = 180° − 108° = 72°."
+    },
+    {
+      "id": "uz_math6_ang_17",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning asosidagi burchagi 64° ga teng. Uchidagi x burchakni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,48.0 135.0,215.0 305.0,215.0\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"182.0\" y1=\"133.8\" x2=\"173.0\" y2=\"129.2\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"267.0\" y1=\"129.2\" x2=\"258.0\" y2=\"133.8\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 146.8 191.8 A 26.0 26.0 0 0 1 161.0 215.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"175.9\" y=\"189.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">64°</text><path d=\"M 208.2 71.2 A 26.0 26.0 0 0 0 231.8 71.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 206.2 75.2 A 30.5 30.5 0 0 0 233.8 75.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"95.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text></svg>",
+      "options": [
+        "64°",
+        "42°",
+        "52°",
+        "58°"
+      ],
+      "correct": "C",
+      "hint": "Asosidagi ikkala burchak ham 64° ga teng.",
+      "explanation": "x = 180° − (64° + 64°) = 180° − 128° = 52°."
+    },
+    {
+      "id": "uz_math6_ang_18",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "PQR — to‘g‘ri chiziq. ∠PQS = 90° va ∠SQT = 37° bo‘lsa, ∠TQR ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"75.0\" y1=\"198.0\" x2=\"365.0\" y2=\"198.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"198.0\" x2=\"220.0\" y2=\"62.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"198.0\" x2=\"299.4\" y2=\"92.6\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"198.0\" r=\"3.2\" fill=\"#1f2937\"/><polyline points=\"205.0,198.0 205.0,183.0 220.0,183.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.0\" stroke-linejoin=\"round\"/><path d=\"M 220.0 166.0 A 32.0 32.0 0 0 1 239.3 172.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"237.8\" y=\"144.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">37°</text><path d=\"M 235.6 177.2 A 26.0 26.0 0 0 1 246.0 198.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 238.4 173.6 A 30.5 30.5 0 0 1 250.5 198.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"262.1\" y=\"177.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"60.0\" y=\"198.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"220.0\" y=\"219.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">Q</text><text x=\"380.0\" y=\"198.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">R</text><text x=\"220.0\" y=\"46.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">S</text><text x=\"310.4\" y=\"82.6\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">T</text></svg>",
+      "options": [
+        "63°",
+        "43°",
+        "143°",
+        "53°"
+      ],
+      "correct": "D",
+      "hint": "To‘g‘ri chiziq ustidagi burchaklar yig‘indisi 180° ga teng.",
+      "explanation": "∠TQR = 180° − (90° + 37°) = 90° − 37° = 53°."
+    },
+    {
+      "id": "uz_math6_ang_19",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "ABC uchburchakning AC tomoni D nuqtagacha davom ettirilgan. ∠BAC = 48° va ∠ABC = 67° bo‘lsa, tashqi ∠BCD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"95.0,200.0 205.0,65.0 275.0,200.0\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"275.0\" y1=\"200.0\" x2=\"375.0\" y2=\"200.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M 111.4 179.8 A 26.0 26.0 0 0 1 121.0 200.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"179.4\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">48°</text><path d=\"M 190.5 82.8 A 23.0 23.0 0 0 0 215.6 85.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"200.6\" y=\"107.8\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">67°</text><path d=\"M 264.0 178.7 A 24.0 24.0 0 0 1 299.0 200.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 261.9 174.7 A 28.5 28.5 0 0 1 303.5 200.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"298.4\" y=\"161.5\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"80.0\" y=\"205.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"205.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"275.0\" y=\"218.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"388.0\" y=\"200.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "115°",
+        "65°",
+        "105°",
+        "125°"
+      ],
+      "correct": "A",
+      "hint": "Avval ∠ACB ni toping yoki uchburchak tashqi burchagi xossasidan foydalaning.",
+      "explanation": "∠ACB = 180° − (48° + 67°) = 65°. Qo‘shni burchak ∠BCD = 180° − 65° = 115° (yoki 48° + 67° = 115°)."
+    },
+    {
+      "id": "uz_math6_ang_20",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "PQRS — parallelogramm. ∠QPS = 118° bo‘lsa, ∠PQR ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"135.0,205.0 95.0,70.0 285.0,70.0 325.0,205.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M 128.2 182.0 A 24.0 24.0 0 0 1 159.0 205.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"161.3\" y=\"169.7\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">118°</text><path d=\"M 102.4 94.9 A 26.0 26.0 0 0 0 121.0 70.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 103.7 99.2 A 30.5 30.5 0 0 0 125.5 70.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"132.7\" y=\"98.1\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"122.0\" y=\"216.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">P</text><text x=\"82.0\" y=\"62.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">Q</text><text x=\"300.0\" y=\"62.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">R</text><text x=\"340.0\" y=\"216.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">S</text></svg>",
+      "options": [
+        "118°",
+        "62°",
+        "72°",
+        "52°"
+      ],
+      "correct": "B",
+      "hint": "Parallelogrammning qo‘shni burchaklari yig‘indisi 180° ga teng.",
+      "explanation": "∠PQR = 180° − 118° = 62°."
+    },
+    {
+      "id": "uz_math6_ang_21",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "ABCD — teng yonli trapetsiya (BC ∥ AD, AB = CD). ∠BAD = 74° bo‘lsa, ∠ABC ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"100.0,205.0 150.0,68.0 290.0,68.0 340.0,205.0\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"213.0,72.5 222.1,68.0 213.0,63.5\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"213.0,209.6 222.1,205.0 213.0,200.4\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"120.3\" y1=\"134.8\" x2=\"129.7\" y2=\"138.2\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"319.7\" y1=\"134.8\" x2=\"310.3\" y2=\"138.2\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 108.6 181.5 A 25.0 25.0 0 0 1 125.0 205.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"138.5\" y=\"178.1\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">74°</text><path d=\"M 142.1 89.6 A 23.0 23.0 0 0 0 173.0 68.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 140.6 93.8 A 27.5 27.5 0 0 0 177.5 68.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"174.6\" y=\"103.2\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"85.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"138.0\" y=\"54.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"302.0\" y=\"54.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"355.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "74°",
+        "116°",
+        "106°",
+        "96°"
+      ],
+      "correct": "C",
+      "hint": "BC ∥ AD bo‘lgani uchun ∠BAD + ∠ABC = 180°.",
+      "explanation": "∠ABC = 180° − 74° = 106°."
+    },
+    {
+      "id": "uz_math6_ang_22",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "O nuqtadan chiquvchi nurlar hosil qilgan burchaklar 130°, 95° va x ga teng. x ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><line x1=\"220.0\" y1=\"140.0\" x2=\"116.1\" y2=\"80.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"140.0\" x2=\"332.8\" y2=\"99.0\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"140.0\" x2=\"249.8\" y2=\"251.1\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"220.0\" cy=\"140.0\" r=\"3.2\" fill=\"#1f2937\"/><path d=\"M 199.2 128.0 A 24.0 24.0 0 0 1 242.6 131.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"223.8\" y=\"96.2\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">130°</text><path d=\"M 244.4 131.1 A 26.0 26.0 0 0 1 226.7 165.1\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"261.7\" y=\"161.7\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">95°</text><path d=\"M 226.2 163.2 A 24.0 24.0 0 0 1 199.2 128.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 227.4 167.5 A 28.5 28.5 0 0 1 195.3 125.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"185.1\" y=\"166.8\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"central\">x</text><text x=\"205.0\" y=\"150.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text></svg>",
+      "options": [
+        "125°",
+        "145°",
+        "115°",
+        "135°"
+      ],
+      "correct": "D",
+      "hint": "To‘liq burchak (O nuqta atrofidagi burchaklar yig‘indisi) 360° ga teng.",
+      "explanation": "x = 360° − (130° + 95°) = 360° − 225° = 135°."
+    },
+    {
+      "id": "uz_math6_ang_23",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "ABD va CBE — to‘g‘ri chiziqlar. ∠ABE = 50° va BC = BD bo‘lsa, ∠CDB ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"82.0,68.0 165.0,132.0 98.0,198.0\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"165.0,132.0 255.0,62.0 255.0,202.0\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"206.9\" y1=\"93.1\" x2=\"213.1\" y2=\"100.9\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"213.1\" y1=\"163.1\" x2=\"206.9\" y2=\"170.9\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 100.2 82.0 A 23.0 23.0 0 0 1 84.8 90.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"103.3\" y=\"105.4\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">52°</text><path d=\"M 95.3 176.2 A 22.0 22.0 0 0 1 113.7 182.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"111.5\" y=\"159.3\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">78°</text><path d=\"M 146.0 117.3 A 24.0 24.0 0 0 0 147.9 148.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"120.1\" y=\"134.7\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">50°</text><path d=\"M 236.8 187.9 A 23.0 23.0 0 0 1 255.0 179.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 233.3 185.1 A 27.5 27.5 0 0 1 255.0 174.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"236.1\" y=\"163.4\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"72.0\" y=\"56.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"165.0\" y=\"152.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"262.0\" y=\"48.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"262.0\" y=\"217.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"92.0\" y=\"214.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text></svg>",
+      "options": [
+        "65°",
+        "50°",
+        "78°",
+        "52°"
+      ],
+      "correct": "A",
+      "hint": "Avval vertikal burchak ∠CBD ni toping, so‘ng teng yonli △BCD dan foydalaning.",
+      "explanation": "Vertikal burchaklar teng: ∠CBD = ∠ABE = 50°. BC = BD bo‘lgani uchun △BCD teng yonli: ∠CDB = (180° − 50°) ÷ 2 = 65°."
+    },
+    {
+      "id": "uz_math6_ang_24",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "WXZ va XYZ — teng teng yonli uchburchaklar (WZ = WX = YZ = YX). ∠ZWX = 84° bo‘lsa, ∠WXY ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"220.0,42.0 312.0,135.0 220.0,228.0 128.0,135.0\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"128.0\" y1=\"135.0\" x2=\"312.0\" y2=\"135.0\" stroke=\"#0284c7\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"177.6\" y1=\"92.0\" x2=\"170.4\" y2=\"85.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"269.6\" y1=\"85.0\" x2=\"262.4\" y2=\"92.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"170.4\" y1=\"185.0\" x2=\"177.6\" y2=\"178.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"262.4\" y1=\"178.0\" x2=\"269.6\" y2=\"185.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 204.5 57.6 A 22.0 22.0 0 0 0 235.5 57.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"84.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">84°</text><path d=\"M 296.5 119.4 A 22.0 22.0 0 0 0 296.5 150.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 293.4 116.2 A 26.5 26.5 0 0 0 293.4 153.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"269.0\" y=\"135.0\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"220.0\" y=\"25.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">W</text><text x=\"330.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">X</text><text x=\"220.0\" y=\"245.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">Y</text><text x=\"110.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">Z</text></svg>",
+      "options": [
+        "84°",
+        "96°",
+        "48°",
+        "106°"
+      ],
+      "correct": "B",
+      "hint": "Avval teng yonli △WXZ dan ∠WXZ ni toping, so‘ng uni ikkilantiring.",
+      "explanation": "△WXZ da ∠WXZ = (180° − 84°) ÷ 2 = 48°. Uchburchaklar teng bo‘lgani uchun ∠YXZ = 48°, demak ∠WXY = 48° + 48° = 96°."
+    },
+    {
+      "id": "uz_math6_ang_25",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "ABCD — romb va BD uning diagonali. ∠BAD = 64° bo‘lsa, ∠ABD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"110.0,135.0 220.0,52.0 330.0,135.0 220.0,218.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"220.0\" y1=\"52.0\" x2=\"220.0\" y2=\"218.0\" stroke=\"#16a34a\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"162.0\" y1=\"89.5\" x2=\"168.0\" y2=\"97.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"89.5\" x2=\"272.0\" y2=\"97.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"180.5\" x2=\"272.0\" y2=\"172.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"162.0\" y1=\"180.5\" x2=\"168.0\" y2=\"172.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 132.4 118.1 A 28.0 28.0 0 0 1 132.4 151.9\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"161.0\" y=\"135.0\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">64°</text><path d=\"M 201.6 65.9 A 23.0 23.0 0 0 0 220.0 75.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 198.0 68.6 A 27.5 27.5 0 0 0 220.0 79.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"200.8\" y=\"90.5\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"93.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"220.0\" y=\"35.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"347.0\" y=\"135.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"220.0\" y=\"235.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "64°",
+        "116°",
+        "58°",
+        "68°"
+      ],
+      "correct": "C",
+      "hint": "Rombning barcha tomonlari teng (AB = AD), shuning uchun △ABD — teng yonli uchburchak.",
+      "explanation": "AB = AD bo‘lgani uchun △ABD teng yonli. Demak, ∠ABD = (180° − 64°) ÷ 2 = 116° ÷ 2 = 58°."
+    },
+    {
+      "id": "uz_math6_ang_26",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Rasmda ABC — teng tomonli uchburchak, ACD esa teng yonli uchburchak (AC = CD). ∠ACD = 40° bo‘lsa, ∠BAD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"160.0,145.0 220.0,41.1 280.0,145.0\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"160.0,145.0 280.0,145.0 188.1,222.1\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"185.7\" y1=\"90.5\" x2=\"194.3\" y2=\"95.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"254.3\" y1=\"90.5\" x2=\"245.7\" y2=\"95.5\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"140.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"237.3\" y1=\"187.4\" x2=\"230.8\" y2=\"179.7\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 252.0 145.0 A 28.0 28.0 0 0 0 258.6 163.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"232.1\" y=\"162.4\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">40°</text><path d=\"M 170.5 126.8 A 21.0 21.0 0 0 1 167.2 164.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 172.8 122.9 A 25.5 25.5 0 0 1 168.7 169.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"199.8\" y=\"148.5\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"142.0\" y=\"145.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"220.0\" y=\"26.1\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"296.0\" y=\"145.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"176.1\" y=\"233.1\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "110°",
+        "120°",
+        "140°",
+        "130°"
+      ],
+      "correct": "D",
+      "hint": "∠BAC va ∠CAD burchaklarni alohida topib, qo‘shing.",
+      "explanation": "Teng tomonli △ABC da ∠BAC = 60°. Teng yonli △ACD da ∠CAD = (180° − 40°) ÷ 2 = 70°. Jami: ∠BAD = 60° + 70° = 130°."
+    },
+    {
+      "id": "uz_math6_ang_27",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "ABCD — parallelogramm. ∠ABC = 115° va ∠CAD = 38° bo‘lsa, ∠BAC ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"100.0,202.0 155.0,68.0 335.0,68.0 280.0,202.0\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"100.0\" y1=\"202.0\" x2=\"335.0\" y2=\"68.0\" stroke=\"#db2777\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 146.6 88.4 A 22.0 22.0 0 0 0 177.0 68.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"178.4\" y=\"102.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">115°</text><path d=\"M 131.3 184.2 A 36.0 36.0 0 0 1 136.0 202.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"161.9\" y=\"185.6\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">38°</text><path d=\"M 110.6 176.1 A 28.0 28.0 0 0 1 124.3 188.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 112.3 171.9 A 32.5 32.5 0 0 1 128.2 185.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"134.3\" y=\"162.9\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"85.0\" y=\"210.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"145.0\" y=\"53.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"348.0\" y=\"55.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"293.0\" y=\"212.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "27°",
+        "38°",
+        "65°",
+        "37°"
+      ],
+      "correct": "A",
+      "hint": "Avval parallelogrammning ∠BAD burchagini toping (180° − 115°).",
+      "explanation": "Parallelogrammda ∠BAD = 180° − 115° = 65°. Shuning uchun ∠BAC = 65° − 38° = 27°."
+    },
+    {
+      "id": "uz_math6_ang_28",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "AB va CD to‘g‘ri chiziqlar O nuqtada kesishadi. ∠AOC = 112° va OB = OD bo‘lsa, ∠OBD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"195.0,130.0 301.0,196.2 290.8,49.7\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"101.7\" y1=\"71.7\" x2=\"301.0\" y2=\"196.2\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"110.7\" y1=\"200.7\" x2=\"290.8\" y2=\"49.7\" stroke=\"#1f2937\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.7\" y1=\"158.9\" x2=\"245.4\" y2=\"167.4\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"239.7\" y1=\"86.0\" x2=\"246.1\" y2=\"93.7\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 174.6 117.3 A 24.0 24.0 0 0 0 176.6 145.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"150.1\" y=\"133.1\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">112°</text><path d=\"M 279.0 182.5 A 26.0 26.0 0 0 1 299.2 170.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 275.1 180.1 A 30.5 30.5 0 0 1 298.9 165.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"276.3\" y=\"155.1\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"89.7\" y=\"65.7\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"315.0\" y=\"202.2\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"98.7\" y=\"208.7\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"304.8\" y=\"41.7\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><text x=\"195.0\" y=\"112.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">O</text></svg>",
+      "options": [
+        "56°",
+        "34°",
+        "68°",
+        "44°"
+      ],
+      "correct": "B",
+      "hint": "Vertikal burchak ∠BOD = ∠AOC ekanligidan va OB = OD tengligidan foydalaning.",
+      "explanation": "∠BOD = ∠AOC = 112°. △OBD teng yonli (OB = OD) bo‘lgani uchun ∠OBD = (180° − 112°) ÷ 2 = 34°."
+    },
+    {
+      "id": "uz_math6_ang_29",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "ABCD — trapetsiya (BC ∥ AD) va AB = BC. ∠ABC = 124° va ∠ACD = 82° bo‘lsa, ∠ADC ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"95.0,202.0 145.0,68.0 275.0,68.0 345.0,202.0\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"95.0\" y1=\"202.0\" x2=\"275.0\" y2=\"68.0\" stroke=\"#0284c7\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><polyline points=\"203.0,72.5 212.1,68.0 203.0,63.5\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"213.0,206.6 222.1,202.0 213.0,197.4\" fill=\"none\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"115.3\" y1=\"133.3\" x2=\"124.7\" y2=\"136.7\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"63.0\" x2=\"210.0\" y2=\"73.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 137.7 87.7 A 21.0 21.0 0 0 0 166.0 68.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"167.8\" y=\"100.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">124°</text><path d=\"M 256.6 81.7 A 23.0 23.0 0 0 0 285.6 88.4\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"265.4\" y=\"109.9\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">82°</text><path d=\"M 333.9 180.7 A 24.0 24.0 0 0 0 321.0 202.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 331.8 176.7 A 28.5 28.5 0 0 0 316.5 202.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"306.5\" y=\"178.7\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"80.0\" y=\"210.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"135.0\" y=\"53.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"285.0\" y=\"53.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"360.0\" y=\"210.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "56°",
+        "62°",
+        "70°",
+        "74°"
+      ],
+      "correct": "C",
+      "hint": "Avval teng yonli △ABC dan ∠BCA ni toping; BC ∥ AD bo‘lgani uchun ∠CAD = ∠BCA.",
+      "explanation": "△ABC da ∠BCA = (180° − 124°) ÷ 2 = 28°. Parallel chiziqlardagi almashinuvchi burchaklar teng: ∠CAD = 28°. △ACD da ∠ADC = 180° − (28° + 82°) = 70°."
+    },
+    {
+      "id": "uz_math6_ang_30",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Rasmda △ABC to‘g‘ri burchakli (∠B = 90°, ∠BAC = 36°) va △ACD teng yonli (AC = AD). ∠CAD = 48° bo‘lsa, ∠BCD ni toping.",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"270\" viewBox=\"0 0 440 270\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"268\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"2\"/><polygon points=\"130.0,142.0 224.9,73.0 275.0,142.0\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"130.0,142.0 275.0,142.0 227.0,249.8\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"214.4,80.7 222.0,91.2 232.5,83.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.0\" stroke-linejoin=\"round\"/><line x1=\"202.5\" y1=\"137.0\" x2=\"202.5\" y2=\"147.0\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><line x1=\"182.2\" y1=\"192.5\" x2=\"174.8\" y2=\"199.2\" stroke=\"#374151\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 154.3 124.4 A 30.0 30.0 0 0 1 160.0 142.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"181.4\" y=\"125.3\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">36°</text><path d=\"M 158.0 142.0 A 28.0 28.0 0 0 1 148.7 162.8\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"175.7\" y=\"162.3\" fill=\"#1d4ed8\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">48°</text><path d=\"M 262.7 125.0 A 21.0 21.0 0 0 0 266.5 161.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M 260.0 121.4 A 25.5 25.5 0 0 0 264.6 165.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><text x=\"235.2\" y=\"146.2\" fill=\"#dc2626\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15.5\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"113.0\" y=\"142.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><text x=\"224.9\" y=\"59.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><text x=\"293.0\" y=\"142.0\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><text x=\"237.0\" y=\"259.8\" fill=\"#111827\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text></svg>",
+      "options": [
+        "110°",
+        "114°",
+        "126°",
+        "120°"
+      ],
+      "correct": "D",
+      "hint": "∠ACB va ∠ACD burchaklarni alohida topib, yig‘indisini hisoblang.",
+      "explanation": "To‘g‘ri burchakli △ABC da ∠ACB = 90° − 36° = 54°. Teng yonli △ACD da ∠ACD = (180° − 48°) ÷ 2 = 66°. Jami: ∠BCD = 54° + 66° = 120°."
+    }
+  ]
+}

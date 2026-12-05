@@ -1,0 +1,460 @@
+{
+  "format": "tornado-questions",
+  "title": "Matematika: Suyuqliklar hajmini santimetr kub va metr kubda o‘lchash (5-sinf)",
+  "subject": "Matematika",
+  "grade": "5",
+  "topic": "Suyuqliklar hajmini santimetr kub va metr kubda o‘lchash",
+  "section": "current",
+  "questions": [
+    {
+      "id": "uz_math5_liq_01",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "O‘lchamlari 10 cm, 10 cm va 10 cm bo‘lgan kub shaklidagi idishning hajmi necha cm³ ga teng?",
+      "options": [
+        "1000 cm³",
+        "100 cm³",
+        "30 cm³",
+        "10 000 cm³"
+      ],
+      "correct": "A",
+      "hint": "Kub hajmini topish uchun uchta o‘lchamini ko‘paytiring: 10 × 10 × 10.",
+      "explanation": "Idish hajmi = 10 cm × 10 cm × 10 cm = 1000 cm³."
+    },
+    {
+      "id": "uz_math5_liq_02",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "1 ml suyuqlik hajmi necha santimetr kubga (cm³) teng?",
+      "options": [
+        "10 cm³",
+        "1 cm³",
+        "100 cm³",
+        "1000 cm³"
+      ],
+      "correct": "B",
+      "hint": "1000 ml = 1000 cm³ tenglikdan 1 ml ning qiymatini toping.",
+      "explanation": "1000 ml = 1000 cm³ bo‘lgani uchun 1 ml = 1 cm³."
+    },
+    {
+      "id": "uz_math5_liq_03",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "1 litr (ℓ) suyuqlik hajmi necha santimetr kubga (cm³) teng?",
+      "options": [
+        "10 cm³",
+        "100 cm³",
+        "1000 cm³",
+        "10 000 cm³"
+      ],
+      "correct": "C",
+      "hint": "1 ℓ = 1000 ml va har bir 1 ml = 1 cm³.",
+      "explanation": "1 ℓ = 1000 ml = 1000 cm³."
+    },
+    {
+      "id": "uz_math5_liq_04",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Santimetr kubda ifodalang:  9 ml = ___ cm³",
+      "options": [
+        "90 cm³",
+        "900 cm³",
+        "9000 cm³",
+        "9 cm³"
+      ],
+      "correct": "D",
+      "hint": "1 ml = 1 cm³ ekanligini eslang.",
+      "explanation": "1 ml = 1 cm³ bo‘lgani uchun 9 ml = 9 cm³."
+    },
+    {
+      "id": "uz_math5_liq_05",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Santimetr kubda ifodalang:  159 ml = ___ cm³",
+      "options": [
+        "159 cm³",
+        "1590 cm³",
+        "15,9 cm³",
+        "15 900 cm³"
+      ],
+      "correct": "A",
+      "hint": "Millilitr va santimetr kub son qiymati jihatidan teng.",
+      "explanation": "1 ml = 1 cm³ bo‘lgani uchun 159 ml = 159 cm³."
+    },
+    {
+      "id": "uz_math5_liq_06",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Santimetr kubda ifodalang:  6 ℓ = ___ cm³",
+      "options": [
+        "60 cm³",
+        "6000 cm³",
+        "600 cm³",
+        "60 000 cm³"
+      ],
+      "correct": "B",
+      "hint": "1 ℓ = 1000 cm³. Demak, 6 ni 1000 ga ko‘paytiring.",
+      "explanation": "1 ℓ = 1000 cm³ bo‘lgani uchun 6 ℓ = 6 × 1000 = 6000 cm³."
+    },
+    {
+      "id": "uz_math5_liq_07",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Millilitrlarda ifodalang:  69 cm³ = ___ ml",
+      "options": [
+        "690 ml",
+        "6 ml",
+        "69 ml",
+        "6900 ml"
+      ],
+      "correct": "C",
+      "hint": "1 cm³ = 1 ml.",
+      "explanation": "1 cm³ = 1 ml bo‘lgani uchun 69 cm³ = 69 ml."
+    },
+    {
+      "id": "uz_math5_liq_08",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Santimetr kubda ifodalang:  4 ℓ = ___ cm³",
+      "options": [
+        "40 cm³",
+        "400 cm³",
+        "40 000 cm³",
+        "4000 cm³"
+      ],
+      "correct": "D",
+      "hint": "Har bir litr 1000 cm³ ga teng.",
+      "explanation": "4 ℓ = 4 × 1000 cm³ = 4000 cm³."
+    },
+    {
+      "id": "uz_math5_liq_09",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Litrlarda ifodalang:  9000 cm³ = ___ ℓ",
+      "options": [
+        "9 ℓ",
+        "90 ℓ",
+        "900 ℓ",
+        "9000 ℓ"
+      ],
+      "correct": "A",
+      "hint": "1000 cm³ = 1 ℓ. Demak, 9000 ni 1000 ga bo‘ling.",
+      "explanation": "9000 cm³ ÷ 1000 = 9 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_10",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "1 metr kub (1 m³) idishga necha litr suv sig‘adi?",
+      "options": [
+        "100 ℓ",
+        "1000 ℓ",
+        "10 ℓ",
+        "10 000 ℓ"
+      ],
+      "correct": "B",
+      "hint": "Qirrasi 1 m (100 cm) bo‘lgan kubga 1000 ta 1 litrlik idishdagi suv sig‘adi.",
+      "explanation": "1 m³ = 1000 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_11",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Litrlarda ifodalang:  3 m³ = ___ ℓ",
+      "options": [
+        "30 ℓ",
+        "300 ℓ",
+        "3000 ℓ",
+        "30 000 ℓ"
+      ],
+      "correct": "C",
+      "hint": "1 m³ = 1000 ℓ bo‘lsa, 3 m³ ni topish uchun 3 ni 1000 ga ko‘paytiring.",
+      "explanation": "3 m³ = 3 × 1000 ℓ = 3000 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_12",
+      "type": "mc",
+      "difficulty": "easy",
+      "text": "Butilkada 500 ml suv bor. Bu suvning hajmi necha cm³ ga teng?",
+      "options": [
+        "5 cm³",
+        "50 cm³",
+        "5000 cm³",
+        "500 cm³"
+      ],
+      "correct": "D",
+      "hint": "1 ml = 1 cm³.",
+      "explanation": "500 ml = 500 cm³."
+    },
+    {
+      "id": "uz_math5_liq_13",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Santimetr kubda ifodalang:  8 ℓ 34 ml = ___ cm³",
+      "options": [
+        "8034 cm³",
+        "834 cm³",
+        "8340 cm³",
+        "80 034 cm³"
+      ],
+      "correct": "A",
+      "hint": "8 ℓ = 8000 cm³ va 34 ml = 34 cm³. Ularni qo‘shing.",
+      "explanation": "8 ℓ 34 ml = 8000 cm³ + 34 cm³ = 8034 cm³."
+    },
+    {
+      "id": "uz_math5_liq_14",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Litr va millilitrlarda ifodalang:  5004 cm³",
+      "options": [
+        "50 ℓ 4 ml",
+        "5 ℓ 4 ml",
+        "5 ℓ 40 ml",
+        "5 ℓ 400 ml"
+      ],
+      "correct": "B",
+      "hint": "5004 cm³ = 5000 cm³ + 4 cm³.",
+      "explanation": "5000 cm³ = 5 ℓ va 4 cm³ = 4 ml, demak 5004 cm³ = 5 ℓ 4 ml."
+    },
+    {
+      "id": "uz_math5_liq_15",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Litr va millilitrlarda ifodalang:  7080 cm³",
+      "options": [
+        "70 ℓ 80 ml",
+        "7 ℓ 8 ml",
+        "7 ℓ 80 ml",
+        "7 ℓ 800 ml"
+      ],
+      "correct": "C",
+      "hint": "7080 cm³ = 7000 cm³ + 80 cm³.",
+      "explanation": "7000 cm³ = 7 ℓ va 80 cm³ = 80 ml, demak 7080 cm³ = 7 ℓ 80 ml."
+    },
+    {
+      "id": "uz_math5_liq_16",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Litr va millilitrlarda ifodalang:  3105 cm³",
+      "options": [
+        "31 ℓ 5 ml",
+        "3 ℓ 15 ml",
+        "3 ℓ 150 ml",
+        "3 ℓ 105 ml"
+      ],
+      "correct": "D",
+      "hint": "3105 cm³ = 3000 cm³ + 105 cm³.",
+      "explanation": "3000 cm³ = 3 ℓ va 105 cm³ = 105 ml, demak 3105 cm³ = 3 ℓ 105 ml."
+    },
+    {
+      "id": "uz_math5_liq_17",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Santimetr kubda ifodalang:  2 ℓ 7 ml = ___ cm³",
+      "options": [
+        "2007 cm³",
+        "207 cm³",
+        "2700 cm³",
+        "2070 cm³"
+      ],
+      "correct": "A",
+      "hint": "2 ℓ = 2000 cm³, unga 7 cm³ ni qo‘shing (o‘nlik va yuzlik xonalarida 0 turadi).",
+      "explanation": "2 ℓ 7 ml = 2000 cm³ + 7 cm³ = 2007 cm³."
+    },
+    {
+      "id": "uz_math5_liq_18",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Santimetr kubda ifodalang:  4 ℓ 650 ml = ___ cm³",
+      "options": [
+        "465 cm³",
+        "4650 cm³",
+        "40 650 cm³",
+        "4065 cm³"
+      ],
+      "correct": "B",
+      "hint": "4 ℓ = 4000 cm³ va 650 ml = 650 cm³.",
+      "explanation": "4000 cm³ + 650 cm³ = 4650 cm³."
+    },
+    {
+      "id": "uz_math5_liq_19",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "1 metr kub (1 m³) necha santimetr kubga (cm³) teng?",
+      "options": [
+        "1000 cm³",
+        "10 000 cm³",
+        "1 000 000 cm³",
+        "100 000 cm³"
+      ],
+      "correct": "C",
+      "hint": "1 m = 100 cm. Kub hajmi = 100 cm × 100 cm × 100 cm.",
+      "explanation": "1 m³ = 100 × 100 × 100 = 1 000 000 cm³."
+    },
+    {
+      "id": "uz_math5_liq_20",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Metr kubda ifodalang:  5000 ℓ = ___ m³",
+      "options": [
+        "50 m³",
+        "500 m³",
+        "0,5 m³",
+        "5 m³"
+      ],
+      "correct": "D",
+      "hint": "1000 ℓ = 1 m³. 5000 ni 1000 ga bo‘ling.",
+      "explanation": "5000 ℓ ÷ 1000 = 5 m³."
+    },
+    {
+      "id": "uz_math5_liq_21",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Qaysi hajm ENG KATTA?",
+      "options": [
+        "3 ℓ 50 ml",
+        "350 cm³",
+        "3005 ml",
+        "2 ℓ 950 ml"
+      ],
+      "correct": "A",
+      "hint": "Barcha hajmlarni santimetr kubga (cm³) o‘tkazib solishtiring.",
+      "explanation": "3 ℓ 50 ml = 3050 cm³, 350 cm³, 3005 ml = 3005 cm³, 2 ℓ 950 ml = 2950 cm³. Eng kattasi: 3 ℓ 50 ml."
+    },
+    {
+      "id": "uz_math5_liq_22",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Ko‘zada 1 ℓ 400 ml sharbat bor edi. Unga yana 600 cm³ sharbat quyildi. Ko‘zada jami necha litr sharbat bo‘ldi?",
+      "options": [
+        "1 ℓ",
+        "2 ℓ",
+        "20 ℓ",
+        "1 ℓ 460 ml"
+      ],
+      "correct": "B",
+      "hint": "600 cm³ = 600 ml. 1400 ml + 600 ml ni hisoblang.",
+      "explanation": "1 ℓ 400 ml = 1400 ml. 1400 ml + 600 ml = 2000 ml = 2 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_23",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "O‘lchamlari 20 cm, 10 cm va 5 cm bo‘lgan kuboid shaklidagi idish to‘la suv bilan to‘ldirildi. Idishda necha litr suv bor?",
+      "options": [
+        "10 ℓ",
+        "100 ℓ",
+        "1 ℓ",
+        "2 ℓ"
+      ],
+      "correct": "C",
+      "hint": "Avval idishning hajmini cm³ da toping (20 × 10 × 5), keyin litrga o‘tkazing.",
+      "explanation": "Idish hajmi = 20 × 10 × 5 = 1000 cm³ = 1000 ml = 1 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_24",
+      "type": "mc",
+      "difficulty": "medium",
+      "text": "Qirrasi 2 m bo‘lgan kub shaklidagi hovuzga to‘la suv quyilsa, unga necha litr suv ketadi?",
+      "options": [
+        "8 ℓ",
+        "800 ℓ",
+        "6000 ℓ",
+        "8000 ℓ"
+      ],
+      "correct": "D",
+      "hint": "Avval kub hajmini m³ da toping (2 × 2 × 2), so‘ng 1 m³ = 1000 ℓ dan foydalaning.",
+      "explanation": "Hovuz hajmi = 2 × 2 × 2 = 8 m³. 8 m³ = 8 × 1000 ℓ = 8000 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_25",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Akvariumning bo‘yi 40 cm, eni 25 cm va balandligi 30 cm. Unga to‘la suv quyilsa, necha litr suv sig‘adi?",
+      "options": [
+        "30 ℓ",
+        "3 ℓ",
+        "300 ℓ",
+        "3000 ℓ"
+      ],
+      "correct": "A",
+      "hint": "Hajm = 40 × 25 × 30 cm³. Chiqqan natijani 1000 ga bo‘lib litrga o‘tkazing.",
+      "explanation": "Hajmi = 40 × 25 × 30 = 1000 × 30 = 30 000 cm³. 30 000 cm³ ÷ 1000 = 30 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_26",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "5 litrli idishdagi suvdan har biri 250 cm³ bo‘lgan 8 ta stakanga to‘ldirib quyildi. Idishda necha litr suv qoldi?",
+      "options": [
+        "2 ℓ",
+        "3 ℓ",
+        "4 ℓ",
+        "2 ℓ 500 ml"
+      ],
+      "correct": "B",
+      "hint": "8 ta stakanga quyilgan suv hajmini toping (8 × 250 cm³) va 5000 cm³ dan ayiring.",
+      "explanation": "Quyildi: 8 × 250 cm³ = 2000 cm³ = 2 ℓ. Qoldi: 5 ℓ − 2 ℓ = 3 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_27",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Bo‘yi 50 cm, eni 20 cm va balandligi 30 cm bo‘lgan idishning yarmigacha suv quyilgan. Idishda necha litr suv bor?",
+      "options": [
+        "30 ℓ",
+        "150 ℓ",
+        "15 ℓ",
+        "1500 ℓ"
+      ],
+      "correct": "C",
+      "hint": "Avval idishning to‘liq hajmini cm³ da toping, keyin 2 ga bo‘lib, litrga o‘tkazing.",
+      "explanation": "To‘liq hajm = 50 × 20 × 30 = 30 000 cm³ = 30 ℓ. Yarmigacha quyilgani uchun: 30 ℓ ÷ 2 = 15 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_28",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Hisoblang va javobni litr va millilitrlarda toping:  4 ℓ 250 ml + 1850 cm³",
+      "options": [
+        "5 ℓ 100 ml",
+        "6 ℓ 10 ml",
+        "5 ℓ 900 ml",
+        "6 ℓ 100 ml"
+      ],
+      "correct": "D",
+      "hint": "Hammasini millilitrga o‘tkazing: 4250 ml + 1850 ml.",
+      "explanation": "4 ℓ 250 ml = 4250 ml va 1850 cm³ = 1850 ml. Jami: 4250 + 1850 = 6100 ml = 6 ℓ 100 ml."
+    },
+    {
+      "id": "uz_math5_liq_29",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Sisternada 2 m³ suv bor edi. Bog‘ni sug‘orish uchun 650 ℓ suv ishlatildi. Sisternada necha litr suv qoldi?",
+      "options": [
+        "1350 ℓ",
+        "1450 ℓ",
+        "350 ℓ",
+        "1650 ℓ"
+      ],
+      "correct": "A",
+      "hint": "Avval 2 m³ ni litrga o‘tkazing (2 m³ = 2000 ℓ), so‘ng 650 ℓ ni ayiring.",
+      "explanation": "2 m³ = 2000 ℓ. Qolgan suv: 2000 ℓ − 650 ℓ = 1350 ℓ."
+    },
+    {
+      "id": "uz_math5_liq_30",
+      "type": "mc",
+      "difficulty": "hard",
+      "text": "Kub shaklidagi idishning qirrasi 20 cm. Unga 5 ℓ 600 ml suv quyildi. Idish to‘lishi uchun yana necha cm³ suv quyish kerak?",
+      "options": [
+        "3400 cm³",
+        "2400 cm³",
+        "1400 cm³",
+        "2600 cm³"
+      ],
+      "correct": "B",
+      "hint": "Kub hajmi = 20 × 20 × 20 cm³. Quyilgan suv = 5600 cm³. Farqini toping.",
+      "explanation": "Idish hajmi = 20 × 20 × 20 = 8000 cm³. Quyilgan suv = 5600 cm³. Yana kerak: 8000 − 5600 = 2400 cm³."
+    }
+  ]
+}

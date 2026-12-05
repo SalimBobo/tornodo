@@ -5715,9 +5715,11 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
   var HOME = 'https://tornado-math.vercel.app/';
   var PUBLIC_FILES = [
     'english_to_be_5sinf.json',
+    'geometrik_shakllardagi_burchaklar_6sinf.json',
     'kub_va_kuboid_hajmi_5sinf.json',
     'matematika_2_xonali_amallar_3sinf.json',
-    'math_two_digit_operations_3grade.json'
+    'math_two_digit_operations_3grade.json',
+    'suyuqliklar_hajmi_5sinf.json'
   ];
   var list = [];
   var loading = null;
@@ -5776,6 +5778,11 @@ body { background-color: var(--bg); background-image: var(--girih); background-s
       options: kind === 'mc' ? options : undefined,
       correctOption: kind === 'mc' ? correctOption : undefined
     };
+    if (raw.image) {
+      var image = String(raw.image).trim();
+      q.image = /^<svg/i.test(image) ?
+        'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(image) : image;
+    }
     if (raw.hint) q.hint = String(raw.hint);
     if (!raw.id || !q.text) throw new Error('Missing id or question text in ' + file);
     var problems = MTB.QuestionBank.validate(q);
